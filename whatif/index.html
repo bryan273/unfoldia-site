@@ -13,15 +13,15 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='10' fill='%231772F6'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>?</text></svg>">
 <script>/* show the clean folder address (getunfoldia.com/whatif/) even when opened as .../index.html */if(/\/index\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash);</script>
 <link rel="preload" as="font" type="font/woff2" href="static/fonts/fredoka-latin.woff2" crossorigin>
-<link rel="stylesheet" href="static/art.css?v=f5526d2652">
-<link rel="stylesheet" href="static/game.css?v=f5526d2652">
-<script src="static/engine.js?v=f5526d2652"></script>
-<script src="static/art.js?v=f5526d2652"></script>
-<script src="static/story.js?v=f5526d2652"></script>
-<script src="static/i18n4.js?v=f5526d2652"></script>
-<script>window.WHATIF_V = "f5526d2652"; window.WHATIF_AI = window.WHATIF_AI || "";</script>
-<script src="static/game.js?v=f5526d2652"></script>
-<script defer src="static/vendor/alpine.min.js?v=f5526d2652"></script>
+<link rel="stylesheet" href="static/art.css?v=633cda8596">
+<link rel="stylesheet" href="static/game.css?v=633cda8596">
+<script src="static/engine.js?v=633cda8596"></script>
+<script src="static/art.js?v=633cda8596"></script>
+<script src="static/story.js?v=633cda8596"></script>
+<script src="static/i18n4.js?v=633cda8596"></script>
+<script>window.WHATIF_V = "633cda8596"; window.WHATIF_AI = window.WHATIF_AI || "";</script>
+<script src="static/game.js?v=633cda8596"></script>
+<script defer src="static/vendor/alpine.min.js?v=633cda8596"></script>
 </head>
 <body x-data="app()" :class="'r-'+route.name">
 <a class="skip" href="#main">Skip to content</a>
@@ -238,7 +238,8 @@
             <li class="bad"><span class="rf-i">!</span><span><span class="rf-k" x-text="t('cost')"></span><span x-text="(p.costs||[])[0]"></span></span></li>
             <li class="ask"><span class="rf-i">?</span><span><span class="rf-k" x-text="t('assume')"></span><span x-text="(p.assumptions||[])[0]"></span></span></li>
           </ul>
-          <button class="btn primary block" :disabled="starting===p.id" @click="startRoad(p.id)" x-text="starting===p.id ? t('own_wait') : t('play_road')"></button>
+          <p class="banner" x-show="roadErr===p.id" x-text="t('gen_err')"></p>
+          <button class="btn primary block" :disabled="starting===p.id" @click="startRoad(p.id)" x-text="starting===p.id ? t('own_wait') : (roadErr===p.id ? t('retry') : t('play_road'))"></button>
         </div>
       </article>
     </template>
@@ -386,7 +387,16 @@
 <template x-if="route.name==='own'">
 <section class="wrap pad narrow">
   <div class="talk"><span class="talk-wi" x-html="wiIcon()"></span><p class="talk-bubble" x-text="t('own_title')"></p></div>
-  <template x-if="!own.busy">
+  <template x-if="own.stop && !own.busy">
+    <div class="card stopcard" :class="own.stop.reason" role="alert">
+      <h2 class="h3" x-text="t('stop_'+own.stop.reason+'_h')"></h2>
+      <p x-text="t('stop_'+own.stop.reason+'_p')"></p>
+      <template x-if="own.stop.reason==='crisis'"><ul class="helplines"><li x-text="t('help_1')"></li><li x-text="t('help_2')"></li><li x-text="t('help_3')"></li></ul></template>
+      <template x-if="own.stop.try && own.stop.reason!=='crisis'"><button type="button" class="chip" @click="own.q=own.stop.try; own.stop=null" x-text="own.stop.try"></button></template>
+      <div class="row between"><a class="btn ghost" href="#/" @click="own.stop=null" x-text="t('back')"></a><button type="button" class="btn primary" @click="own.stop=null" x-text="t('stop_again')"></button></div>
+    </div>
+  </template>
+  <template x-if="!own.busy && !own.stop">
     <form class="card" @submit.prevent="buildOwn()">
       <label class="sr" for="ownq" x-text="t('own_title')"></label>
       <textarea id="ownq" class="input area" rows="3" maxlength="300" x-model="own.q" :placeholder="t('own_ph')"></textarea>
