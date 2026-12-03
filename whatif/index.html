@@ -14,14 +14,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="static/img/crossing_dusk-800.jpg" media="(max-width: 800px)">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a1128'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%2338d3e8' font-family='Arial' font-weight='700'>?</text></svg>">
-<link rel="stylesheet" href="static/v3.css">
-<script src="static/engine.js"></script>
-<script src="static/scenes.js"></script>
-<script src="static/v3-i18n.js"></script>
-<script src="static/img/alt.js"></script>
-<script>window.WHATIF_API = "none";</script>
-<script src="static/v3.js"></script>
-<script defer src="static/vendor/alpine.min.js"></script>
+<link rel="stylesheet" href="static/v3.css?v=f18f2fa631">
+<script src="static/engine.js?v=f18f2fa631"></script>
+<script src="static/scenes.js?v=f18f2fa631"></script>
+<script src="static/v3-i18n.js?v=f18f2fa631"></script>
+<script src="static/img/alt.js?v=f18f2fa631"></script>
+<script>window.WHATIF_V = "f18f2fa631"; window.WHATIF_API = "none";</script>
+<script src="static/v3.js?v=f18f2fa631"></script>
+<script defer src="static/vendor/alpine.min.js?v=f18f2fa631"></script>
 </head>
 <body x-data="app()">
 <a class="skip" href="#main">Skip to content</a>
@@ -175,7 +175,7 @@
 <section class="wrap page narrow">
   <h1 x-text="t('new_h')"></h1>
   <label class="sr" for="q" x-text="t('new_h')"></label>
-  <textarea id="q" class="bigq" rows="3" x-model="draft.question" :placeholder="t('new_ph')"></textarea>
+  <textarea id="q" class="bigq" rows="2" x-model="draft.question" :placeholder="t('new_ph')"></textarea>
   <template x-if="isCustomQuestion()">
     <div class="banner info">
       <p x-text="t('custom_note')"></p>
@@ -195,7 +195,7 @@
     <template x-for="fld in visibleFields()" :key="fld.id">
       <fieldset class="field">
         <legend x-text="fld.label"></legend>
-        <p class="why" x-show="fld.why"><span class="sr" x-text="t('profile_why')+': '"></span><span x-text="fld.why"></span></p>
+        <p class="fhelp" x-show="fld.why"><span class="sr" x-text="t('profile_why')+': '"></span><span x-text="fld.why"></span></p>
         <template x-if="fld.type==='text'"><input type="text" maxlength="40" x-model="draft.profile[fld.id]" :aria-label="fld.label" :placeholder="fld.placeholder||''"></template>
         <template x-if="fld.type==='select'">
           <div class="opts">
@@ -325,6 +325,16 @@
         </div>
       </div>
 
+      <div class="hud" aria-hidden="true">
+        <template x-for="i in kase.indicators" :key="i.id">
+          <div class="hud-row">
+            <p><span x-text="i.label"></span><span><b x-text="run.vars[i.id]"></b> <em class="delta" :class="deltaOf(i.id)>0?'up':'down'" x-show="deltaOf(i.id)" x-text="deltaOf(i.id)?sign(deltaOf(i.id)):''"></em></span></p>
+            <div class="hud-track"><div class="fill" :style="'width:'+bar(run.vars[i.id])"></div></div>
+          </div>
+        </template>
+        <p class="hud-note" x-text="t('hud_note')"></p>
+      </div>
+
       <template x-if="feedback.length">
         <p class="feedback" role="status" aria-live="polite"><span x-text="t('you_chose')+': '"></span><strong x-text="f(feedbackLabel)"></strong>
           <template x-for="d in feedback" :key="d.id"><span class="fd" :class="d.v>0?'up':'down'" x-text="d.label+' '+sign(d.v)"></span></template></p>
@@ -333,6 +343,7 @@
       <template x-if="run.status==='active' && ev()">
         <div class="stage-body">
           <article class="stage-story" :key="run.eventId">
+            <p class="eyebrow chap-m" x-text="ev() ? f(ev().chapter) : ''"></p>
             <h2 x-text="f(ev().title)"></h2>
             <p class="narr" x-text="f(ev().narrative)"></p>
           </article>
