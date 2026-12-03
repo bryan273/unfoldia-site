@@ -11,16 +11,17 @@
 <meta property="og:description" content="Play a real decision before you make it. Three roads, real trade-offs, rewind any choice.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='10' fill='%231772F6'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>?</text></svg>">
+<script>/* show the clean folder address (getunfoldia.com/whatif/) even when opened as .../index.html */if(/\/index\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash);</script>
 <link rel="preload" as="font" type="font/woff2" href="static/fonts/fredoka-latin.woff2" crossorigin>
-<link rel="stylesheet" href="static/art.css?v=c9dbb7fb0e">
-<link rel="stylesheet" href="static/game.css?v=c9dbb7fb0e">
-<script src="static/engine.js?v=c9dbb7fb0e"></script>
-<script src="static/art.js?v=c9dbb7fb0e"></script>
-<script src="static/story.js?v=c9dbb7fb0e"></script>
-<script src="static/i18n4.js?v=c9dbb7fb0e"></script>
-<script>window.WHATIF_V = "c9dbb7fb0e"; window.WHATIF_AI = window.WHATIF_AI || "";</script>
-<script src="static/game.js?v=c9dbb7fb0e"></script>
-<script defer src="static/vendor/alpine.min.js?v=c9dbb7fb0e"></script>
+<link rel="stylesheet" href="static/art.css?v=f5526d2652">
+<link rel="stylesheet" href="static/game.css?v=f5526d2652">
+<script src="static/engine.js?v=f5526d2652"></script>
+<script src="static/art.js?v=f5526d2652"></script>
+<script src="static/story.js?v=f5526d2652"></script>
+<script src="static/i18n4.js?v=f5526d2652"></script>
+<script>window.WHATIF_V = "f5526d2652"; window.WHATIF_AI = window.WHATIF_AI || "";</script>
+<script src="static/game.js?v=f5526d2652"></script>
+<script defer src="static/vendor/alpine.min.js?v=f5526d2652"></script>
 </head>
 <body x-data="app()" :class="'r-'+route.name">
 <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +55,7 @@
 <template x-if="route.name==='home'">
 <div>
   <section class="hero">
-    <div class="hero-scene" x-html="sceneFor({id:'home', anim:['crossroads',{wi:true, px:560, sx:700, wx:450}]}, 'cover')"></div>
+    <div class="hero-scene" x-html="sceneFor({id:'home', anim:['crossroads',{wi:true, px:525, sx:710, wx:415}]}, 'cover')"></div>
     <div class="hero-card">
       <p class="kicker" x-text="t('hero_kicker')"></p>
       <h1 x-text="t('hero_h')"></h1>
