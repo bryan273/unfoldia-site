@@ -502,7 +502,7 @@ function app() {
         ? `https://getunfoldia.com/whatif/#/public/${k.id}`
         : (k.custom ? "https://getunfoldia.com/whatif/" : `https://getunfoldia.com/whatif/#/roads/${k.id}`);
       const metrics = (k.indicators || []).slice(0, 5).map((ind) => ({
-        id: ind.id, label: this.indLabel(ind), value: r ? (r.vars[ind.id] ?? 50) : (ind.start ?? 50),
+        id: ind.id, label: ind.label || ind.id, value: r ? (r.vars[ind.id] ?? 50) : (ind.start ?? 50),
       }));
       this.share.caseId = k.id;
       this.share.mode = end ? "result" : "ask";
