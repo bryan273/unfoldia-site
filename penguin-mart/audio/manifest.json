@@ -58,5 +58,11 @@
   "vo_cust_anomaly_hiss_kick": "vo_cust_anomaly_hiss_kick.ogg",
   "vo_cust_boss_audit_calm": "vo_cust_boss_audit_calm.ogg",
   "vo_cust_monster_scream_tall": "vo_cust_monster_scream_tall.ogg",
-  "vo_cust_monster_scream_fem": "vo_cust_monster_scream_fem.ogg"
+  "vo_cust_monster_scream_fem": "vo_cust_monster_scream_fem.ogg",
+  "breath_behind_neck": "sfx_breath_behind_neck_close.ogg",
+  "crt_static_burst": "sfx_crt_static_burst_death.ogg",
+  "jumpscare_stinger_razor": "sfx_jumpscare_stinger_razor.ogg",
+  "oden_boil_loop": "sfx_oden_boil_dark_loop.ogg",
+  "phone_ring": "sfx_phone_ring_midnight_rotary.ogg",
+  "wet_glass_knock": "sfx_wet_glass_knock_3x.ogg"
 }
