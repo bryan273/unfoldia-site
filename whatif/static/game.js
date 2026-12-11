@@ -766,10 +766,10 @@ function app() {
     zhihuRedirectUri() {
       try {
         const org = String(location.origin || "");
-        if (/getunfoldia\.com$/i.test(location.hostname || "")) return "https://getunfoldia.com/whatif/";
+        if (/getunfoldia\.com$/i.test(location.hostname || "")) return "https://unfoldialab.com/whatif/";
         if (/^https?:\/\//i.test(org)) return org + (location.pathname || "/");
       } catch (e) { /* sandbox */ }
-      return "https://getunfoldia.com/whatif/";
+      return "https://unfoldialab.com/whatif/";
     },
     zhihuDisplayName() {
       const p = this.zhAuth && this.zhAuth.profile;
@@ -1766,8 +1766,8 @@ function app() {
       const road = r ? this.pathOf(r) : null;
       const L = k.custom ? k.lang : this.lang;
       const shareUrl = (k.custom && k.visibility === "public")
-        ? `https://getunfoldia.com/whatif/#/public/${k.id}`
-        : (k.custom ? "https://getunfoldia.com/whatif/" : `https://getunfoldia.com/whatif/#/scenario/${k.id}`);
+        ? `https://unfoldialab.com/whatif/#/public/${k.id}`
+        : (k.custom ? "https://unfoldialab.com/whatif/" : `https://unfoldialab.com/whatif/#/scenario/${k.id}`);
       const metrics = (k.indicators || []).slice(0, 5).map((ind) => ({
         id: ind.id, label: ind.label || ind.id, value: r ? (r.vars[ind.id] ?? 50) : (ind.start ?? 50),
       }));
@@ -1815,8 +1815,8 @@ function app() {
       const k = this.caseById(this.share.caseId);
       if (k && k.custom) {
         this.share.opts.shareUrl = k.visibility === "public"
-          ? `https://getunfoldia.com/whatif/#/public/${k.id}`
-          : "https://getunfoldia.com/whatif/";
+          ? `https://unfoldialab.com/whatif/#/public/${k.id}`
+          : "https://unfoldialab.com/whatif/";
       }
       const { dataUrl } = window.WhatIfShare.renderCard(this.share.opts);
       this.share.dataUrl = dataUrl;
