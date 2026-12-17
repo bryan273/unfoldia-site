@@ -12,13 +12,13 @@
     <link rel="preconnect" href="https://accounts.google.com" />
     <link rel="preconnect" href="https://challenges.cloudflare.com" />
     <link rel="preload" href="/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <title>Got !T | Unfoldia Lab</title>
-    <meta name="description" content="Turn reading material into Smart Video and Smart Notes with Got !T." />
-    <link rel="canonical" href="https://unfoldialab.com/app/v/3af8ce7b-a6d6-4613-8448-b7c194c0c99f/" />
+    <title>Unfoldia Lab | Unfold ideas, yours and ours</title>
+    <meta name="description" content="Unfoldia Lab is an independent creative technology and AI innovation lab by Phan Ngoc Anh and Bryan Tjandra. Explore Got !T (Smart Video and Smart Notes), Blame Not the Beast (山海莫怪 · Shan Hai Mo Guai), What If?, Sprout, Penguin Mart, Scan to Word, and unfold your own idea with us." />
+    <link rel="canonical" href="https://unfoldialab.com/" />
     <meta property="og:site_name" content="Unfoldia Lab" />
-    <meta property="og:title" content="Got !T | Unfoldia Lab" />
-    <meta property="og:description" content="Turn reading material into Smart Video and Smart Notes with Got !T." />
-    <meta property="og:url" content="https://unfoldialab.com/app/v/3af8ce7b-a6d6-4613-8448-b7c194c0c99f/" />
+    <meta property="og:title" content="Unfoldia Lab | Unfold ideas, yours and ours" />
+    <meta property="og:description" content="Independent product and idea lab building document intelligence, AI companions, and interactive 3D worlds. Have an idea? Unfold it with us." />
+    <meta property="og:url" content="https://unfoldialab.com/" />
     <meta property="og:image" content="https://unfoldialab.com/og.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -66,19 +66,7 @@
           link.onclick = function () { link.href = retryUrl(); };
         }
         var failed = false;
-        var booted = false;
-        function isSameOriginUrl(raw) {
-          if (!raw) return true;
-          try { return new URL(raw, location.href).origin === location.origin; } catch (e) { return false; }
-        }
-        function isThirdPartyPreload(event) {
-          var p = event && event.payload;
-          var msg = typeof p === 'string' ? p : (p && typeof p.message === 'string' ? p.message : '');
-          var m = msg.match(/https?:\/\/[^\s'"()]+/i);
-          return Boolean(m && !isSameOriginUrl(m[0]));
-        }
         function recover() {
-          if (booted) return;
           failed = true;
           show();
           if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
@@ -88,8 +76,7 @@
           location.replace(retryUrl());
         }
         window.addEventListener('error', function (event) {
-          if (booted) return;
-          if (event.target instanceof HTMLScriptElement && event.target.type === 'module' && isSameOriginUrl(event.target.src)) recover();
+          if (event.target instanceof HTMLScriptElement && event.target.type === 'module') recover();
         }, true);
         window.addEventListener('vite:preloadError', function (event) {
           if (typeof navigator !== 'undefined' && navigator.onLine === false) { event.preventDefault(); return; }
@@ -98,7 +85,6 @@
         });
         var timer = setTimeout(show, 8000);
         window.addEventListener('app:booted', function () {
-          booted = true;
           clearTimeout(timer);
           if (failed) return;
           document.getElementById('boot-status').hidden = true;

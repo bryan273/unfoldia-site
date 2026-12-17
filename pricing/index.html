@@ -66,19 +66,7 @@
           link.onclick = function () { link.href = retryUrl(); };
         }
         var failed = false;
-        var booted = false;
-        function isSameOriginUrl(raw) {
-          if (!raw) return true;
-          try { return new URL(raw, location.href).origin === location.origin; } catch (e) { return false; }
-        }
-        function isThirdPartyPreload(event) {
-          var p = event && event.payload;
-          var msg = typeof p === 'string' ? p : (p && typeof p.message === 'string' ? p.message : '');
-          var m = msg.match(/https?:\/\/[^\s'"()]+/i);
-          return Boolean(m && !isSameOriginUrl(m[0]));
-        }
         function recover() {
-          if (booted) return;
           failed = true;
           show();
           if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
@@ -88,8 +76,7 @@
           location.replace(retryUrl());
         }
         window.addEventListener('error', function (event) {
-          if (booted) return;
-          if (event.target instanceof HTMLScriptElement && event.target.type === 'module' && isSameOriginUrl(event.target.src)) recover();
+          if (event.target instanceof HTMLScriptElement && event.target.type === 'module') recover();
         }, true);
         window.addEventListener('vite:preloadError', function (event) {
           if (typeof navigator !== 'undefined' && navigator.onLine === false) { event.preventDefault(); return; }
@@ -98,7 +85,6 @@
         });
         var timer = setTimeout(show, 8000);
         window.addEventListener('app:booted', function () {
-          booted = true;
           clearTimeout(timer);
           if (failed) return;
           document.getElementById('boot-status').hidden = true;
