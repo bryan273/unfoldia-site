@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the Water Cycle Works</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b111e;color:#f1f5f9;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;min-height:100vh}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 14px}
+.shell{width:min(100%,1280px);display:flex;flex-direction:column;gap:8px}
+.topbar{display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);border-radius:12px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0f172a;padding:5px 11px;border-radius:8px;font-size:12px;font-weight:800}
+.deck-title{font-size:14px;font-weight:700;color:#f8fafc;margin-right:auto}
+.btn{appearance:none;cursor:pointer;border:1px solid rgba(148,163,184,.3);background:#1e293b;color:#e2e8f0;padding:7px 13px;border-radius:8px;font:600 12.5px/1.2 inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:#334155}
+.btn-primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.stage-outer{width:100%;margin:0 auto;aspect-ratio:16/9;background:#0f172a;border-radius:14px;overflow:hidden;border:1px solid rgba(148,163,184,.22);box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative}
+@media (min-height:500px) and (min-width:640px){.stage-outer{max-width:min(100%,calc((100dvh - 244px) * 16 / 9))}}
+.deck-stage{width:1280px;height:720px;transform-origin:0 0;position:absolute;top:0;left:0;overflow:hidden}
+.deck-stage section.slide{display:none}
+.deck-stage section.slide.on{display:block}
+.bottombar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px;background:rgba(15,23,42,.88);border:1px solid rgba(148,163,184,.2);border-radius:12px}
+.dots{display:flex;gap:7px;align-items:center}
+.dots button{width:10px;height:10px;border-radius:99px;border:0;background:rgba(148,163,184,.4);cursor:pointer;padding:0;transition:width .15s}
+.dots button.on{width:26px;background:#38bdf8}
+.notes-box{padding:12px 16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);border-radius:12px;font-size:13.5px;line-height:1.5;color:#cbd5e1}
+.notes-box b{color:#7dd3fc;margin-right:8px}
+</style>
+<style id="deck-authored-css">
+
+:root{--mist:#F2F9FD;--ink:#0B2D48;--blue:#0284C7;--gold:#E59400;--green:#15803D;--muted:#42647A}*{box-sizing:border-box}.deck-stage{margin:0;background:#DDEBF3;color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}section.slide{width:1280px;height:720px;box-sizing:border-box;overflow:hidden;position:relative;background:var(--mist);margin:0 auto 22px;isolation:isolate}.head{position:absolute;left:64px;top:43px;right:64px}.eyebrow{margin:0 0 9px;color:#006A9D;font-size:15px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}h1,h2,p{margin:0}h2{font-size:51px;line-height:1.08;letter-spacing:-.045em}.deck{margin-top:12px;font-size:21px;line-height:1.35;color:var(--muted)}.art{position:absolute;left:64px;top:203px;width:1152px;height:438px;display:block}footer{position:absolute;left:64px;right:64px;bottom:22px;padding-top:11px;border-top:1px solid #B8D3E2;color:#3D6076;display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:.06em}svg text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:var(--ink)}svg .label{font-size:20px;font-weight:780}svg .caption{font-size:16px;fill:#355B72}svg .micro{font-size:14px;font-weight:800;letter-spacing:.12em}svg .white{fill:#fff}svg .soft{fill:#D7F1FF}svg .blue{fill:#006A9D}svg .green{fill:#146C37}svg .gold{fill:#8A5100}svg .round{stroke-linecap:round;stroke-linejoin:round}.cover{background:#0B2D48!important;color:#fff}.hero-copy{position:absolute;left:64px;top:140px;width:540px;z-index:1}.hero-copy .eyebrow{color:#81DAFF;margin-bottom:23px}.hero-copy h1{font-size:86px;line-height:.99;letter-spacing:-.062em}.hero-copy p:not(.eyebrow){font-size:23px;line-height:1.42;color:#D4ECF7;margin-top:25px;max-width:490px}.hero-art{position:absolute;left:610px;top:52px;width:614px;height:580px}.cover footer{border-color:#547689;color:#C2DDEA}.cover .driver{display:inline-block;margin:26px 8px 0 0;border:1px solid #55788D;border-radius:20px;padding:7px 13px;font-size:14px;font-weight:750;color:#E8F8FF}.slide.condense{background:linear-gradient(180deg,#F2F9FD,#E7F5FC)}.slide.collect{background:#EDF8F4}.slide.summary{background:#E9F5FC}@media print{@page{size:1280px 720px;margin:0}.deck-stage{background:white}section.slide{margin:0;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}section.slide:last-child{break-after:auto}}
+
+/* Ensure active slide visibility regardless of authored display mode */
+.deck-stage section.slide:not(.on){display:none !important}
+.deck-stage section.slide.on{width:1280px !important;height:720px !important;overflow:hidden !important;margin:0 !important}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <span class="brand">Got !T · unfoldialab.com</span>
+    <span class="deck-title">How the Water Cycle Works</span>
+    <button class="btn" id="btn-notes">Speaker Notes</button>
+    <a class="btn btn-primary" href="/examples/ppt/ex-ppt-water-cycle.pptx" download="ex-ppt-water-cycle.pptx">Download .pptx</a>
+  </div>
+  <div class="stage-outer" id="outer">
+    <div class="deck-stage" id="stage">
+      <section data-idx="0" class="slide cover" data-title="How the Water Cycle Works" data-notes="Ask learners where a drop in their glass might have been before. Earth neither makes new water nor loses much to space, so the same supply keeps circulating between ocean, air, and land.">
+<div class='hero-copy'><p class='eyebrow'>Earth science / 01</p><h1>How the<br>Water Cycle<br>Works</h1><p>The same water keeps moving between the ocean, the air, and the land.</p><span class='driver'>Sunlight lifts water as vapour</span><span class='driver'>Gravity brings water down</span></div>
+<svg class='hero-art' viewBox='0 0 614 580' role='img' aria-label='A circular landscape showing clouds, rain, mountains, rivers, and the ocean'>
+<defs><linearGradient id='heroSky' x2='0' y2='1' gradientUnits='objectBoundingBox'><stop stop-color='#D9F6FF'/><stop offset='1' stop-color='#7ACFEF'/></linearGradient><linearGradient id='heroSea' x2='0' y2='1' gradientUnits='objectBoundingBox'><stop stop-color='#029BD8'/><stop offset='1' stop-color='#075182'/></linearGradient><clipPath id='heroClip'><circle cx='307' cy='286' r='230'/></clipPath><marker id='heroArrow' markerWidth='7' markerHeight='7' refX='5' refY='3' orient='auto'><path d='M0 0L6 3L0 6Z' fill='#9CDEFA'/></marker></defs>
+<circle cx='307' cy='286' r='258' fill='none' stroke='#416A83' stroke-width='1.5' stroke-dasharray='3 8'/><circle cx='307' cy='286' r='240' fill='#184765'/>
+<g clip-path='url(#heroClip)'><circle cx='307' cy='286' r='230' fill='url(#heroSky)'/><circle cx='187' cy='181' r='47' fill='#FFD36E'/><circle cx='187' cy='181' r='58' fill='none' stroke='#FFF0C4' stroke-width='3'/><path d='M80 363L216 292L268 316L393 183L536 350L570 436H64Z' fill='#256C83'/><path d='M345 234L393 183L443 242L405 229L393 244L376 225Z' fill='#F2F9FD'/><path d='M76 389Q187 328 269 357T428 343Q486 319 543 354L567 516H69Z' fill='#2C925C'/><path d='M60 411Q150 364 219 390T357 407Q441 370 553 387V540H53Z' fill='url(#heroSea)'/><path d='M431 305Q465 337 410 360T349 409' fill='none' stroke='#B2EEFF' stroke-width='12' class='round'/><path d='M113 442q54-15 108 0m38 33q65-15 130 0m17-40q42-12 84 0' fill='none' stroke='#7ADDF8' stroke-width='3' class='round'/><path d='M276 175a23 23 0 0 1 22-24 39 39 0 0 1 70-14 26 26 0 1 1 15 47H285a10 10 0 0 1-9-9Z' fill='#FFF'/><path d='M428 257l-8 16m28-9-8 16m31-5-8 16' stroke='#C4F4FF' stroke-width='5' class='round'/><path d='M138 373q-16-18 0-36t0-35m38 59q-16-18 0-36t0-35' fill='none' stroke='#E3FAFF' stroke-width='4' stroke-dasharray='4 8' class='round'/><path d='M485 364l14-34 14 34zm-26 9 11-26 11 26z' fill='#12603B'/></g>
+<path d='M63 349A251 251 0 0 1 138 98M468 92A251 251 0 0 1 558 297M475 472A251 251 0 0 1 207 518' fill='none' stroke='#9CDEFA' stroke-width='3' marker-end='url(#heroArrow)' class='round'/><g><rect x='258' y='72' width='98' height='32' rx='16' fill='#0B2D48'/><text x='307' y='94' text-anchor='middle' class='micro white'>AIR</text><rect x='460' y='308' width='95' height='32' rx='16' fill='#0B2D48'/><text x='507' y='330' text-anchor='middle' class='micro white'>LAND</text><rect x='244' y='472' width='126' height='32' rx='16' fill='#0B2D48'/><text x='307' y='494' text-anchor='middle' class='micro white'>OCEAN</text></g>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>01 / 07</span></footer>
+</section>
+<section data-idx="1" class="slide" data-title="Where Earth's water is stored" data-notes="Each square represents one litre in an imaginary 100-litre sample of all Earth's water. The three pale squares are all the fresh water, not just the much smaller amount in lakes, rivers, soil, and air.">
+<header class='head'><p class='eyebrow'>The water budget / 02</p><h2>Most of Earth’s water is salty</h2><p class='deck'>Out of every 100 litres on Earth, about 97 are salty ocean water.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='A 100-square chart with 97 blue ocean squares and three pale fresh water squares'>
+<defs><pattern id='litres' width='34' height='34' patternUnits='userSpaceOnUse'><rect width='28' height='28' rx='6' fill='#0284C7'/></pattern></defs>
+<rect x='0' y='0' width='460' height='430' rx='30' fill='#E2F2FA'/><text x='60' y='40' class='micro blue'>1 SQUARE = 1 LITRE</text><svg x='60' y='58' width='340' height='340' viewBox='0 0 340 340' aria-hidden='true'><rect width='340' height='340' fill='url(#litres)'/><g fill='#D1E9F8' stroke='#5689A5' stroke-width='1.5'><rect x='238.75' y='306.75' width='26.5' height='26.5' rx='5'/><rect x='272.75' y='306.75' width='26.5' height='26.5' rx='5'/><rect x='306.75' y='306.75' width='26.5' height='26.5' rx='5'/></g></svg>
+<rect x='485' y='0' width='667' height='200' rx='30' fill='#0B2D48'/><text x='518' y='117' class='white' font-size='90' font-weight='850'>97</text><text x='521' y='157' class='micro soft'>LITRES</text><text x='694' y='89' class='label white'>Salty ocean water</text><text x='694' y='121' class='caption soft'>The ocean holds almost all of it.</text><path d='M960 150q29-21 58 0t58 0t58 0m-142 23q25-15 50 0t50 0' fill='none' stroke='#57BCE4' stroke-width='4' class='round'/>
+<rect x='485' y='216' width='667' height='214' rx='30' fill='#E5F2F9' stroke='#BCD8E8'/><text x='519' y='332' font-size='90' font-weight='850'>3</text><text x='521' y='372' class='micro blue'>LITRES</text><text x='694' y='269' class='label'>Fresh water</text><text x='694' y='303' class='caption'>Most is locked in ice caps and glaciers.</text><text x='694' y='332' class='caption'>Only a small share is active in lakes,</text><text x='694' y='355' class='caption'>rivers, soil, and air.</text><path d='M1013 399l39-55 24 34 15-20 31 41Z' fill='#A6D1E7'/><path d='M1036 366l16-22 16 22-10-4-6 6-6-6z' fill='white'/>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>02 / 07</span></footer>
+</section>
+<section data-idx="2" class="slide" data-title="Evaporation and transpiration" data-notes="Point out that water vapour is invisible: the dashed arrows show its movement, not what it looks like. Salt stays in the ocean, while plants draw liquid water through their roots and release vapour through leaf pores.">
+<header class='head'><p class='eyebrow'>Into the air / 03</p><h2>Water enters the air in two ways</h2><p class='deck'>It evaporates from water surfaces and escapes through tiny pores in leaves.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='Split diagram showing evaporation from seawater and transpiration through a plant'>
+<defs><marker id='evArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#007AAE'/></marker><marker id='rootArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#15803D'/></marker></defs>
+<rect x='0' y='0' width='562' height='430' rx='28' fill='#E2F4FD'/><rect x='590' y='0' width='562' height='430' rx='28' fill='#E5F4E9'/>
+<text x='27' y='36' class='micro blue'>01 / OCEAN SURFACE</text><text x='27' y='72' class='label'>Evaporation</text><text x='27' y='101' class='caption'>Sunlight warms the ocean surface.</text><text x='617' y='36' class='micro green'>02 / LEAF PORES</text><text x='617' y='72' class='label'>Transpiration</text><text x='617' y='101' class='caption'>Plants draw water up from the soil.</text>
+<circle cx='103' cy='183' r='36' fill='#FFCB63'/><path d='M103 132v-13m0 128v-13m51-51h13m-128 0h13m87-36 10-10m-92 92 10-10' stroke='#E59400' stroke-width='3' class='round'/><path d='M147 207l64 69m-9-3 9 3-2-10' fill='none' stroke='#B56F00' stroke-width='3' class='round'/>
+<path d='M20 303q70-26 140 0t140 0t140 0t102 0v76a24 24 0 0 1-24 24H44a24 24 0 0 1-24-24Z' fill='#0284C7'/><path d='M32 322q60-15 120 0t120 0' fill='none' stroke='#B7EBFF' stroke-width='3' class='round'/><g fill='none' stroke='#007AAE' stroke-width='3' stroke-dasharray='5 7' marker-end='url(#evArrow)' class='round'><path d='M268 280q-24-28 0-55t0-59'/><path d='M334 281q-24-24 0-54t0-44'/></g><text x='371' y='195' class='caption'>Invisible</text><text x='371' y='217' class='caption'>water vapour</text><g fill='#E3F7FF'><path d='M317 347l6 6-6 6-6-6zm38 15 5 5-5 5-5-5zm-66 9 5 5-5 5-5-5z'/></g><text x='373' y='371' class='label white'>Salt stays behind</text>
+<path d='M610 315q120-18 233 0t289 0v64a24 24 0 0 1-24 24H634a24 24 0 0 1-24-24Z' fill='#E4CCA8'/><path d='M865 321Q852 265 867 190' fill='none' stroke='#146C37' stroke-width='10' class='round'/><path d='M861 255q-59 2-86-51 62-10 86 51zm4-25q17-64 86-63-22 57-86 63z' fill='#15803D'/><path d='M865 320q-7 34-52 47m52-47q9 32 51 48m-51-45-1 57' fill='none' stroke='#90683E' stroke-width='4' class='round'/><path d='M842 363q20-26 20-66l3-31' fill='none' stroke='#15803D' stroke-width='3' marker-end='url(#rootArrow)' class='round'/><g fill='none' stroke='#007AAE' stroke-width='3' stroke-dasharray='5 7' marker-end='url(#evArrow)' class='round'><path d='M930 194q38-13 49-46'/><path d='M959 211q39-12 55-45'/></g><text x='1010' y='139' class='caption'>Vapour</text><text x='1010' y='160' class='caption'>leaves pores</text><text x='635' y='365' class='label'>Roots take up water</text>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>03 / 07</span></footer>
+</section>
+<section data-idx="3" class="slide condense" data-title="Condensation builds clouds" data-notes="As moist air rises and cools, less water can remain as vapour. Water condenses onto tiny particles such as dust, salt, or smoke, forming the droplets that make the cloud visible.">
+<header class='head'><p class='eyebrow'>In the atmosphere / 04</p><h2>Cooling air makes clouds</h2><p class='deck'>As moist air rises and cools, some of its water vapour turns back into liquid.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='Three stages of condensation: rising air cools, droplets form around particles, and billions of droplets make a cloud'>
+<defs><linearGradient id='coolBand' x1='0' x2='1' y1='1' y2='0' gradientUnits='objectBoundingBox'><stop stop-color='#FFF0CD'/><stop offset='.48' stop-color='#DFF5FE'/><stop offset='1' stop-color='#B7DFF4'/></linearGradient><marker id='cloudArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#006A9D'/></marker></defs>
+<rect x='0' y='0' width='1152' height='281' rx='30' fill='url(#coolBand)'/><path d='M26 244Q283 182 454 188T1126 84' fill='none' stroke='#FFF' stroke-width='2' stroke-dasharray='6 9'/><path d='M26 266Q283 211 454 217T1126 115' fill='none' stroke='#FFF' stroke-width='2' stroke-dasharray='6 9'/>
+<path d='M133 225q60-14 60-109' fill='none' stroke='#006A9D' stroke-width='5' marker-end='url(#cloudArrow)' class='round'/><path d='M109 218q21-7 34-23m-47 6q16-5 29-17' fill='none' stroke='#C78615' stroke-width='3' class='round'/><text x='42' y='254' class='micro gold'>WARM, MOIST AIR</text><text x='119' y='88' class='micro blue'>COOLER AIR</text>
+<path d='M284 139H432m283 0h111' stroke='#006A9D' stroke-width='3' stroke-dasharray='5 8' marker-end='url(#cloudArrow)' class='round'/>
+<circle cx='575' cy='133' r='82' fill='#F4FCFF' stroke='#80BFD9' stroke-width='2'/><circle cx='575' cy='133' r='45' fill='#97DAF5' stroke='#0284C7' stroke-width='2'/><path d='M548 121q9-20 29-19' fill='none' stroke='#EDFCFF' stroke-width='6' class='round'/><circle cx='575' cy='133' r='8' fill='#9C671D'/><path d='M579 134l44 37h52' fill='none' stroke='#517A91' stroke-width='1.5'/><text x='622' y='195' class='caption'>Tiny particle</text><text x='545' y='244' class='micro blue'>MAGNIFIED</text>
+<path d='M852 186a31 31 0 0 1 30-33 49 49 0 0 1 92-22 42 42 0 0 1 61 28 27 27 0 0 1 8 53H878a26 26 0 0 1-26-26Z' fill='#FFF'/><g fill='#36A2CC'><circle cx='894' cy='181' r='4'/><circle cx='917' cy='158' r='4'/><circle cx='938' cy='181' r='5'/><circle cx='944' cy='139' r='4'/><circle cx='967' cy='163' r='4'/><circle cx='990' cy='187' r='4'/><circle cx='1009' cy='162' r='4'/><circle cx='1031' cy='184' r='5'/></g><text x='903' y='244' class='micro blue'>VISIBLE CLOUD</text>
+<g><rect x='0' y='298' width='368' height='125' rx='20' fill='white'/><rect x='392' y='298' width='368' height='125' rx='20' fill='white'/><rect x='784' y='298' width='368' height='125' rx='20' fill='white'/><text x='22' y='334' class='label'>01  Air rises and cools</text><text x='22' y='365' class='caption'>Less water can stay in vapour form.</text><text x='414' y='334' class='label'>02  Droplets form</text><text x='414' y='365' class='caption'>Vapour condenses around specks</text><text x='414' y='389' class='caption'>of dust, salt, or smoke.</text><text x='806' y='334' class='label'>03  A cloud appears</text><text x='806' y='365' class='caption'>Billions of droplets make it visible.</text></g>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>04 / 07</span></footer>
+</section>
+<section data-idx="4" class="slide" data-title="Precipitation falls as rain or snow" data-notes="The dots illustrate merging, not a literal count: one raindrop can contain about a million cloud droplets' worth of water. Depending on the temperature of the air it falls through, precipitation can reach the ground as rain or snow.">
+<header class='head'><p class='eyebrow'>Back to Earth / 05</p><h2>Gravity pulls rain and snow down</h2><p class='deck'>In clouds, tiny droplets can bump into one another and merge into larger drops.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='Panel showing tiny cloud droplets combining into a raindrop alongside a panel comparing rain and snow'>
+<defs><marker id='fallArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#77D8FB'/></marker><path id='flake' d='M0-13v26M-11-6.5l22 13m0-13-22 13M-4-10l4 4 4-4m-8 20 4-4 4 4' fill='none' stroke='#096D9C' stroke-width='2' stroke-linecap='round'/></defs>
+<rect x='0' y='0' width='672' height='430' rx='30' fill='#0B2D48'/><text x='29' y='42' class='micro soft'>FROM CLOUD DROPLETS TO A RAINDROP</text>
+<g fill='#8ADFFF'><circle cx='87' cy='119' r='5'/><circle cx='112' cy='140' r='6'/><circle cx='76' cy='159' r='4'/><circle cx='147' cy='112' r='4'/><circle cx='157' cy='169' r='6'/><circle cx='114' cy='186' r='5'/><circle cx='175' cy='139' r='5'/><circle cx='136' cy='148' r='4'/><circle cx='194' cy='174' r='4'/><circle cx='202' cy='125' r='5'/><circle cx='228' cy='151' r='6'/><circle cx='149' cy='195' r='4'/></g>
+<path d='M262 154h169' fill='none' stroke='#77D8FB' stroke-width='3' marker-end='url(#fallArrow)' class='round'/><text x='281' y='134' class='caption soft'>Bump and merge</text><path d='M521 87c-11 24-48 56-48 86a48 48 0 0 0 96 0c0-30-37-62-48-86Z' fill='#50C9F8'/><path d='M496 167q-5 20 11 27' fill='none' stroke='#D7F7FF' stroke-width='5' class='round'/>
+<path d='M30 243H642' stroke='#3C657E'/><text x='31' y='276' class='micro soft'>ONE RAINDROP CAN HOLD THE WATER FROM</text><text x='27' y='355' class='white' font-size='72' font-weight='850' letter-spacing='-3'>≈ 1 million</text><text x='32' y='395' class='label soft'>cloud droplets</text>
+<rect x='692' y='0' width='460' height='207' rx='28' fill='#DDF2FB'/><rect x='692' y='222' width='460' height='208' rx='28' fill='#E5EDF9'/>
+<path d='M724 82a17 17 0 0 1 16-17 27 27 0 0 1 49-7 19 19 0 1 1 8 37h-60a13 13 0 0 1-13-13Z' fill='#FFF'/><path d='M750 113l-7 16m29-16-7 16m29-16-7 16m-26 11-7 16m29-16-7 16' stroke='#0284C7' stroke-width='4' class='round'/><path d='M725 171h90' stroke='#0284C7' stroke-width='3' class='round'/><text x='843' y='76' class='label'>Rain</text><text x='843' y='108' class='caption'>Liquid drops reach the ground</text><text x='843' y='132' class='caption'>when the air is warm enough.</text>
+<path d='M724 304a17 17 0 0 1 16-17 27 27 0 0 1 49-7 19 19 0 1 1 8 37h-60a13 13 0 0 1-13-13Z' fill='#FFF'/><use href='#flake' x='748' y='338'/><use href='#flake' x='788' y='343'/><use href='#flake' x='767' y='365'/><path d='M725 394q20-14 45 0 22-14 45 0' fill='none' stroke='#7199BF' stroke-width='3' class='round'/><text x='843' y='298' class='label'>Snow</text><text x='843' y='330' class='caption'>Ice crystals reach the ground</text><text x='843' y='354' class='caption'>when the air stays cold enough.</text>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>05 / 07</span></footer>
+</section>
+<section data-idx="5" class="slide collect" data-title="Collection, run-off, and groundwater" data-notes="Trace the fast surface route from the slope to the river and sea, then follow the slow route through soil and rock. Mountain snow stores water until it melts, often in spring.">
+<header class='head'><p class='eyebrow'>Across the landscape / 06</p><h2>Water takes different routes back</h2><p class='deck'>Some flows over land, some seeps underground, and some stays frozen until spring.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='Landscape cutaway showing mountain snow storage, surface run-off to the sea, and slow groundwater movement through soil and rock'>
+<defs><clipPath id='landClip'><rect width='1152' height='430' rx='30'/></clipPath><marker id='landArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#006B9F'/></marker><marker id='aquaArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#B5EDFF'/></marker></defs>
+<g clip-path='url(#landClip)'><rect width='1152' height='430' fill='#DDF3FC'/><circle cx='1052' cy='77' r='38' fill='#FFD783'/><path d='M0 218L99 170 224 39 326 156 370 124 502 218Z' fill='#487C8E'/><path d='M158 108l66-69 65 75-38-9-14 13-21-21-24 14z' fill='#FAFDFF'/><path d='M0 212Q117 172 215 177T407 207Q495 234 588 219T775 239Q845 256 919 244L1007 237 1152 235V430H0Z' fill='#CBA982'/><path d='M0 287q141-29 294 8t290 4 280-5q152 15 288-17v153H0Z' fill='#A98261'/><path d='M0 395q138-31 304-7t280-7 282-7q143 1 286-20v76H0Z' fill='#876954'/><path d='M0 214Q117 174 215 179T407 209Q495 236 588 221T775 241Q845 258 919 246' fill='none' stroke='#258354' stroke-width='12' class='round'/><path d='M905 243q69-25 139-13t108-4v204H972q-17-64-67-187Z' fill='#0284C7'/><path d='M943 260q37-10 74 0t74 0m-95 33q31-10 62 0t62 0' fill='none' stroke='#8DE5FB' stroke-width='3' class='round'/>
+<path d='M278 151q36 39 92 53t91 26q54 13 116 2t136 9 152 14l51-7' fill='none' stroke='#DFF7FD' stroke-width='11' class='round'/><path d='M278 151q36 39 92 53t91 26q54 13 116 2t136 9 152 14l51-7' fill='none' stroke='#006B9F' stroke-width='4' marker-end='url(#landArrow)' class='round'/>
+<path d='M478 247q-7 31 11 64m58-61q-12 33 7 58' fill='none' stroke='#006B9F' stroke-width='3' stroke-dasharray='5 6' marker-end='url(#landArrow)' class='round'/><path d='M464 350q50-20 106-12t133 10q94-1 161-23l81-13' fill='none' stroke='#B5EDFF' stroke-width='11' opacity='.35' class='round'/><path d='M464 350q50-20 106-12t133 10q94-1 161-23l81-13' fill='none' stroke='#B5EDFF' stroke-width='3' stroke-dasharray='6 8' marker-end='url(#aquaArrow)' class='round'/></g>
+<rect x='330' y='33' width='246' height='64' rx='16' fill='#FFF'/><text x='347' y='60' class='label'>Mountain snow</text><text x='347' y='82' class='caption'>Stores water until spring melt</text><path d='M330 70h-26l-28 20' fill='none' stroke='#42647A' stroke-width='2' class='round'/><rect x='589' y='135' width='266' height='66' rx='16' fill='#FFF'/><text x='607' y='162' class='label'>Surface run-off</text><text x='607' y='185' class='caption'>Flows into rivers and the sea</text><path d='M695 201v27' stroke='#42647A' stroke-width='2'/>
+<rect x='98' y='311' width='304' height='74' rx='17' fill='#F8F0E6'/><text x='116' y='339' class='label'>Groundwater</text><text x='116' y='364' class='caption'>Moves slowly through soil and rock</text><path d='M402 347h50' stroke='#0B2D48' stroke-width='2'/><text x='1026' y='361' class='micro white'>SEA</text><text x='573' y='288' class='caption' style='fill:#0B2D48'>Water seeps in</text>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>06 / 07</span></footer>
+</section>
+<section data-idx="6" class="slide summary" data-title="The water cycle repeats" data-notes="Have learners trace one possible route for a drop and name what powers each part of the journey. Remind them that a drop can pause in snow or groundwater before rejoining a faster route.">
+<header class='head'><p class='eyebrow'>The closed loop / 07</p><h2>The same water goes round again</h2><p class='deck'>Sunlight powers evaporation. Gravity pulls precipitation down and keeps water flowing downhill.</p></header>
+<svg class='art' viewBox='0 0 1152 438' role='img' aria-label='Four stages arranged in a clockwise loop from evaporation and transpiration to condensation, precipitation, and collection'>
+<defs><marker id='loopArrow' markerWidth='8' markerHeight='8' refX='6' refY='4' orient='auto'><path d='M0 0L8 4L0 8Z' fill='#0284C7'/></marker></defs>
+<rect x='0' y='0' width='484' height='175' rx='25' fill='#FFF4DC'/><rect x='668' y='0' width='484' height='175' rx='25' fill='#D9EFFA'/><rect x='668' y='252' width='484' height='175' rx='25' fill='#E1EBF9'/><rect x='0' y='252' width='484' height='175' rx='25' fill='#DBF1E5'/>
+<g fill='none' stroke='#0284C7' stroke-width='4' marker-end='url(#loopArrow)' class='round'><path d='M503 87h143'/><path d='M910 189v46'/><path d='M649 339H506'/><path d='M242 239v-46'/></g>
+<rect x='319' y='198' width='514' height='31' rx='15.5' fill='#0B2D48'/><text x='576' y='219' text-anchor='middle' class='micro white'>OCEAN → AIR → LAND → OCEAN</text>
+<circle cx='73' cy='85' r='43' fill='#FFE6AC'/><circle cx='64' cy='78' r='15' fill='#E59400'/><path d='M46 108q14-8 27 0t27 0m-11-13q-9-9 0-19t0-14' fill='none' stroke='#0079AD' stroke-width='3' class='round'/><text x='134' y='44' class='micro gold'>01 / RISE</text><text x='134' y='80' class='label'>Evaporation + transpiration</text><text x='134' y='112' class='caption'>Water enters the air as vapour.</text>
+<circle cx='741' cy='85' r='43' fill='#BDE5F7'/><path d='M709 89a11 11 0 0 1 11-11 18 18 0 0 1 33-5 12 12 0 1 1 7 22h-45a6 6 0 0 1-6-6Z' fill='white'/><text x='802' y='44' class='micro blue'>02 / COOL</text><text x='802' y='80' class='label'>Condensation</text><text x='802' y='112' class='caption'>Vapour forms cloud droplets.</text>
+<circle cx='741' cy='337' r='43' fill='#C9DDF5'/><path d='M711 325a11 11 0 0 1 11-11 16 16 0 0 1 29-4 11 11 0 1 1 8 21h-42a6 6 0 0 1-6-6Z' fill='white'/><path d='M725 340l-5 11m22-11-5 11m22-11-5 11' stroke='#0284C7' stroke-width='3' class='round'/><text x='802' y='296' class='micro blue'>03 / FALL</text><text x='802' y='332' class='label'>Precipitation</text><text x='802' y='364' class='caption'>Rain or snow falls to Earth.</text>
+<circle cx='73' cy='337' r='43' fill='#BFE6CF'/><path d='M38 350l24-28 17 20 12-13 17 21Z' fill='#15803D'/><path d='M86 341q-11 4-10 8t-13 9' fill='none' stroke='#0279B0' stroke-width='4' class='round'/><text x='134' y='296' class='micro green'>04 / RETURN</text><text x='134' y='332' class='label'>Collection</text><text x='134' y='364' class='caption'>Water gathers in rivers and seas,</text><text x='134' y='388' class='caption'>seeps underground, or stays as snow.</text>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>07 / 07</span></footer>
+</section>
+    </div>
+  </div>
+  <div class="bottombar">
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn" id="prev">Prev</button>
+      <button class="btn" id="next">Next</button>
+      <span id="counter" style="font-size:13px;font-weight:700;color:#cbd5e1;margin-left:6px">1 / 7</span>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="notes-box" id="notes-box"><b>Speaker Notes:</b><span id="notes-text"></span></div>
+</div>
+<script>
+const NOTES = [{"title": "How the Water Cycle Works", "notes": "Ask learners where a drop in their glass might have been before. Earth neither makes new water nor loses much to space, so the same supply keeps circulating between ocean, air, and land."}, {"title": "Where Earth's water is stored", "notes": "Each square represents one litre in an imaginary 100-litre sample of all Earth's water. The three pale squares are all the fresh water, not just the much smaller amount in lakes, rivers, soil, and air."}, {"title": "Evaporation and transpiration", "notes": "Point out that water vapour is invisible: the dashed arrows show its movement, not what it looks like. Salt stays in the ocean, while plants draw liquid water through their roots and release vapour through leaf pores."}, {"title": "Condensation builds clouds", "notes": "As moist air rises and cools, less water can remain as vapour. Water condenses onto tiny particles such as dust, salt, or smoke, forming the droplets that make the cloud visible."}, {"title": "Precipitation falls as rain or snow", "notes": "The dots illustrate merging, not a literal count: one raindrop can contain about a million cloud droplets' worth of water. Depending on the temperature of the air it falls through, precipitation can reach the ground as rain or snow."}, {"title": "Collection, run-off, and groundwater", "notes": "Trace the fast surface route from the slope to the river and sea, then follow the slow route through soil and rock. Mountain snow stores water until it melts, often in spring."}, {"title": "The water cycle repeats", "notes": "Have learners trace one possible route for a drop and name what powers each part of the journey. Remind them that a drop can pause in snow or groundwater before rejoining a faster route."}];
+const slides = Array.from(document.querySelectorAll('.deck-stage section.slide'));
+const dotsEl = document.getElementById('dots');
+const counterEl = document.getElementById('counter');
+const notesText = document.getElementById('notes-text');
+const notesBox = document.getElementById('notes-box');
+let cur = 0;
+
+function fitStage() {
+  const outer = document.getElementById('outer');
+  const stage = document.getElementById('stage');
+  const s = outer.clientWidth / 1280;
+  stage.style.transform = 'scale(' + s + ')';
+}
+function show(i) {
+  cur = Math.max(0, Math.min(slides.length - 1, i));
+  slides.forEach((el, k) => el.classList.toggle('on', k === cur));
+  Array.from(dotsEl.children).forEach((d, k) => d.classList.toggle('on', k === cur));
+  counterEl.textContent = (cur + 1) + ' / ' + slides.length;
+  notesText.textContent = (NOTES[cur] && NOTES[cur].notes) || '';
+}
+slides.forEach((_, k) => {
+  const b = document.createElement('button');
+  b.addEventListener('click', () => show(k));
+  dotsEl.appendChild(b);
+});
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+document.getElementById('btn-notes').addEventListener('click', () => { notesBox.hidden = !notesBox.hidden; });
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') show(cur + 1);
+  if (e.key === 'ArrowLeft') show(cur - 1);
+});
+window.addEventListener('resize', fitStage);
+fitStage();
+show(0);
+</script>
+</body>
+</html>
