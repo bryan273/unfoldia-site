@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why Airplane Wings Generate Lift</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b111e;color:#f1f5f9;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;min-height:100vh}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 14px}
+.shell{width:min(100%,1280px);display:flex;flex-direction:column;gap:8px}
+.topbar{display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);border-radius:12px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0f172a;padding:5px 11px;border-radius:8px;font-size:12px;font-weight:800}
+.deck-title{font-size:14px;font-weight:700;color:#f8fafc;margin-right:auto}
+.btn{appearance:none;cursor:pointer;border:1px solid rgba(148,163,184,.3);background:#1e293b;color:#e2e8f0;padding:7px 13px;border-radius:8px;font:600 12.5px/1.2 inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{background:#334155}
+.btn-primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.stage-outer{width:100%;margin:0 auto;aspect-ratio:16/9;background:#0f172a;border-radius:14px;overflow:hidden;border:1px solid rgba(148,163,184,.22);box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative}
+@media (min-height:500px) and (min-width:640px){.stage-outer{max-width:min(100%,calc((100dvh - 244px) * 16 / 9))}}
+.deck-stage{width:1280px;height:720px;transform-origin:0 0;position:absolute;top:0;left:0;overflow:hidden}
+.deck-stage section.slide{display:none}
+.deck-stage section.slide.on{display:block}
+.bottombar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px;background:rgba(15,23,42,.88);border:1px solid rgba(148,163,184,.2);border-radius:12px}
+.dots{display:flex;gap:7px;align-items:center}
+.dots button{width:10px;height:10px;border-radius:99px;border:0;background:rgba(148,163,184,.4);cursor:pointer;padding:0;transition:width .15s}
+.dots button.on{width:26px;background:#38bdf8}
+.notes-box{padding:12px 16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);border-radius:12px;font-size:13.5px;line-height:1.5;color:#cbd5e1}
+.notes-box b{color:#7dd3fc;margin-right:8px}
+</style>
+<style id="deck-authored-css">
+
+:root{--sky:#F3F8FE;--ink:#0F2942;--blue:#1D63B8;--warm:#E05A2B;--white:#FFFFFF;--muted:#48647E;--line:#D4E4F4}
+*{box-sizing:border-box}.deck-stage{margin:0;background:#DCE8F4;font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+section.slide{width:1280px; height:720px; box-sizing:border-box; overflow:hidden; position:relative;background:var(--sky);margin:0 auto 24px}
+section.cover{background:#0F2942;color:#FFFFFF}section.white{background:#FFFFFF}
+header{position:absolute;left:68px;top:51px;z-index:1}.eyebrow{font-size:14px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--blue);margin:0 0 15px}.cover .eyebrow{color:#A9D5FF}
+h1,h2,p{margin:0}h1{font-size:76px;line-height:.98;letter-spacing:-4px}h2{font-size:49px;line-height:1.06;letter-spacing:-1.8px}.deck{font-size:21px;line-height:1.38;color:var(--muted);margin-top:12px}.cover header{top:140px}.cover .deck{color:#D4E8FA;max-width:452px;margin-top:27px;font-size:23px}
+.art{position:absolute;display:block}svg text{font-family:Arial,Helvetica,sans-serif}.label{font-size:17px;font-weight:700;fill:#0F2942}.small{font-size:15px;fill:#48647E}.tag{font-size:14px;letter-spacing:1.6px;font-weight:800;fill:#1D63B8}.lite{fill:#FFFFFF}.orange{fill:#B94520}.flow{fill:none;stroke:#1D63B8;stroke-width:2.6;stroke-linecap:round}.hair{fill:none;stroke:#8EABC6;stroke-width:1.5}.wing{fill:#FFFFFF;stroke:#0F2942;stroke-width:3;stroke-linejoin:round}
+footer{position:absolute;left:68px;right:68px;bottom:24px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.6px}.cover footer{color:#BDD7ED;border-color:#41617E}
+.side{position:absolute;left:68px;top:246px;width:289px}.side strong{display:block;font-size:30px;line-height:1.1;letter-spacing:-.6px;margin-bottom:12px}.side p{font-size:19px;line-height:1.42;color:var(--muted);margin-bottom:28px}.side .accent{color:var(--blue)}
+.band{position:absolute;left:68px;right:68px;bottom:76px;border-left:5px solid var(--warm);background:#E8F2FC;border-radius:0 12px 12px 0;padding:14px 20px;font-size:20px;line-height:1.3}.cover .index{position:absolute;left:68px;bottom:101px;color:#A9D5FF;font-size:14px;font-weight:700;letter-spacing:2px}
+@page{size:1280px 720px;margin:0}@media print{.deck-stage{background:#FFFFFF}section.slide{margin:0;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}section.slide:last-of-type{break-after:auto}}
+
+/* Ensure active slide visibility regardless of authored display mode */
+.deck-stage section.slide:not(.on){display:none !important}
+.deck-stage section.slide.on{width:1280px !important;height:720px !important;overflow:hidden !important;margin:0 !important}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <span class="brand">Got !T · unfoldialab.com</span>
+    <span class="deck-title">Why Airplane Wings Generate Lift</span>
+    <button class="btn" id="btn-notes">Speaker Notes</button>
+    <a class="btn btn-primary" href="/examples/ppt/ex-ppt-airplane-lift.pptx" download="ex-ppt-airplane-lift.pptx">Download .pptx</a>
+  </div>
+  <div class="stage-outer" id="outer">
+    <div class="deck-stage" id="stage">
+      <section data-idx="0" class="slide cover" data-title="Why Airplane Wings Generate Lift" data-notes="Ask the audience to follow the air past the wing. The wake bends downward while the air exerts an upward force on the wing.">
+<header><p class="eyebrow">Flight mechanics / 01</p><h1>Why airplane<br>wings generate<br>lift</h1><p class="deck">A wing turns air downward. The air pushes the wing upward.</p></header>
+<svg class="art" style="left:548px;top:49px" width="669" height="598" viewBox="0 0 669 598" role="img" aria-label="Airfoil with an upward lift arrow and a descending wake">
+<defs><radialGradient id="halo"><stop stop-color="#2864A2"/><stop offset="1" stop-color="#112E4B"/></radialGradient><linearGradient id="coverWing" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#AAD0F4"/></linearGradient><marker id="cArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#91C7F7"/></marker><marker id="cLift" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF8A5E"/></marker></defs>
+<circle cx="339" cy="289" r="249" fill="url(#halo)"/><g fill="none" stroke="#507CA5" opacity=".45"><circle cx="339" cy="289" r="249"/><circle cx="339" cy="289" r="213"/><circle cx="339" cy="289" r="173"/><path d="M89 289H589M339 39V539" stroke-dasharray="4 8"/></g>
+<g fill="none" stroke="#91C7F7" stroke-width="3" marker-end="url(#cArrow)"><path d="M24 210C155 210 233 144 345 168S508 277 642 331"/><path d="M24 255C158 255 206 177 337 194S501 311 642 364"/><path d="M24 300C156 300 206 202 328 219S486 340 642 397"/><path d="M24 361C152 361 210 330 319 345S490 398 642 439"/><path d="M24 404C156 404 206 373 319 387S499 433 642 480"/></g>
+<path d="M156 308C170 263 235 236 319 244C387 250 450 294 523 334C442 322 365 321 291 320C224 320 174 328 156 308Z" fill="url(#coverWing)" stroke="#FFFFFF" stroke-width="2.5"/><path d="M178 309L492 331" stroke="#5686B1" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M319 295V96" stroke="#FF8A5E" stroke-width="7" marker-end="url(#cLift)"/><text x="340" y="107" class="label" fill="#FFFFFF" style="fill:#FFFFFF">Lift</text><text x="481" y="518" class="label lite">Downward wake</text><path d="M582 496L607 472" stroke="#A9D5FF" stroke-width="1.5"/>
+</svg>
+<p class="index">AIRFOIL GEOMETRY / PRESSURE / MOMENTUM</p>
+<footer><span>Got !T · unfoldialab.com</span><span>01 / 07</span></footer>
+</section>
+<section data-idx="1" class="slide" data-title="Shape and angle of attack" data-notes="Angle of attack is measured from the incoming airflow to the chord, not from the horizon. This cambered example shows 8°; the angle in cruise varies with the aircraft and its flight condition.">
+<header><p class="eyebrow">01 / Geometry</p><h2>Shape the wing. Then set its angle.</h2><p class="deck">Camber describes the wing’s curvature. Angle of attack describes how it meets the air.</p></header>
+<div class="side"><strong class="accent">Camber</strong><p>The dashed centerline curves between the upper and lower surfaces.</p><strong>Angle of attack</strong><p>Measure it between the straight chord line and the incoming airflow.</p></div>
+<svg class="art" style="left:382px;top:218px" width="826" height="380" viewBox="0 0 826 380" role="img" aria-label="Cambered airfoil showing the chord line and an eight-degree angle of attack">
+<defs><marker id="gFlow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1D63B8"/></marker><linearGradient id="gPanel" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F0FC"/></linearGradient></defs>
+<rect x="1" y="1" width="824" height="378" rx="23" fill="url(#gPanel)" stroke="#D4E4F4"/>
+<text x="29" y="38" class="tag">SIDE VIEW / 8° EXAMPLE</text>
+<g class="flow" marker-end="url(#gFlow)"><path d="M33 160H139"/><path d="M33 190H139"/><path d="M33 220H139"/></g><text x="30" y="254" class="small">Incoming airflow</text>
+<path d="M187 190C208 130 298 112 395 130C510 150 622 220 723 265C618 245 499 235 395 221C292 208 221 229 187 190Z" class="wing"/>
+<path d="M187 190C303 149 408 169 522 205S657 247 723 265" fill="none" stroke="#1D63B8" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path d="M187 190L723 265" stroke="#0F2942" stroke-width="1.7" stroke-dasharray="5 5"/><path d="M187 190H744" stroke="#E05A2B" stroke-width="1.7" stroke-dasharray="3 6"/>
+<path d="M480 190A293 293 0 0 1 477 231" fill="none" stroke="#E05A2B" stroke-width="3"/><text x="493" y="219" class="label orange">8°</text>
+<path d="M315 83H372L399 171M483 293L447 227" class="hair"/><text x="213" y="88" class="label">Mean camber line</text><text x="488" y="310" class="label">Chord line</text>
+<path d="M187 193L169 288H110M723 268L747 311H782" class="hair"/><circle cx="187" cy="190" r="4" fill="#0F2942"/><circle cx="723" cy="265" r="4" fill="#0F2942"/><text x="45" y="315" class="small">Leading edge</text><text x="680" y="337" class="small">Trailing edge</text>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>02 / 07</span></footer>
+</section>
+<section data-idx="2" class="slide white" data-title="Downwash and Newton’s third law" data-notes="Follow the air from left to right: it leaves with net downward momentum. The wing pushes the air down, and by Newton’s third law the air pushes the wing up with an equal and opposite force.">
+<header><p class="eyebrow">02 / Momentum</p><h2>The wing sends air downward.</h2><p class="deck">As air passes over and under the wing, both streams turn into a downward wake.</p></header>
+<svg class="art" style="left:68px;top:192px" width="1144" height="377" viewBox="0 0 1144 377" role="img" aria-label="Broad stream of incoming air turning downward behind a wing, with an upward lift arrow">
+<defs><linearGradient id="mPanel"><stop stop-color="#F3F8FE"/><stop offset="1" stop-color="#E5F1FE"/></linearGradient><marker id="mFlow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1D63B8"/></marker><marker id="mLift" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.8" markerHeight="4.8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#E05A2B"/></marker></defs>
+<rect width="1144" height="377" rx="21" fill="url(#mPanel)"/>
+<path d="M47 119C210 119 294 82 420 93C603 110 673 187 1086 256L1086 337C879 316 755 278 596 265C380 248 260 264 47 267Z" fill="#D3E8FC"/>
+<g class="flow" marker-end="url(#mFlow)"><path d="M47 119C210 119 294 82 420 93C603 110 673 187 1086 256"/><path d="M47 153C218 153 297 108 423 118C584 130 669 214 1086 281"/><path d="M47 186C230 186 300 132 426 140C583 149 667 236 1086 308"/><path d="M47 232C236 232 308 209 421 208C632 207 726 271 1086 327"/><path d="M47 267C260 264 380 248 596 265C755 278 879 316 1086 351"/></g>
+<path d="M315 185C344 151 397 147 450 154C520 162 579 194 641 218C567 205 491 201 432 196C372 193 334 200 315 185Z" class="wing"/>
+<path d="M451 180V49" stroke="#E05A2B" stroke-width="6" marker-end="url(#mLift)"/><text x="472" y="52" class="label orange">Lift on the wing</text>
+<text x="47" y="87" class="tag">INCOMING AIR</text><text x="858" y="173" class="tag">DOWNWASH</text><path d="M924 184L967 229" class="hair"/>
+</svg>
+<p class="band"><strong>Newton’s third law:</strong> The wing pushes air down. The air pushes back up with an equal force.</p>
+<footer><span>Got !T · unfoldialab.com</span><span>03 / 07</span></footer>
+</section>
+<section data-idx="3" class="slide" data-title="Flow speed and static pressure" data-notes="For steady, low-speed flow with negligible friction and height change, Bernoulli’s relation links higher speed to lower static pressure along a streamline. Air traveling above and below the wing does not have to meet again at the trailing edge.">
+<header><p class="eyebrow">03 / Pressure</p><h2>Faster flow above means lower pressure.</h2><p class="deck">In this lifting flow, streamlines bunch over the upper surface as the air accelerates.</p></header>
+<svg class="art" style="left:68px;top:207px" width="1144" height="363" viewBox="0 0 1144 363" role="img" aria-label="Airfoil with tightly spaced upper streamlines and pressure callouts above and below">
+<defs><linearGradient id="pField" x2="0" y2="1"><stop stop-color="#D8EBFF"/><stop offset=".56" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FCECE5"/></linearGradient><marker id="pBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1D63B8"/></marker><marker id="pWarm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#E05A2B"/></marker></defs>
+<rect x="0" y="1" width="742" height="361" rx="20" fill="url(#pField)" stroke="#D4E4F4"/>
+<text x="25" y="35" class="tag">STREAMLINE VIEW</text>
+<g class="flow" marker-end="url(#pBlue)"><path d="M28 87C135 87 194 41 312 44C460 48 547 115 708 158"/><path d="M28 133C136 133 201 57 315 59C461 62 552 142 708 182"/><path d="M28 179C134 179 205 73 319 74C466 76 557 168 708 206"/><path d="M28 234C150 234 212 213 319 224C485 240 580 243 708 263"/><path d="M28 292C154 292 210 269 327 275C472 282 588 293 708 318"/></g>
+<path d="M170 197C201 125 260 98 326 98C421 98 494 150 595 210C503 195 433 198 346 201C260 201 195 220 170 197Z" class="wing"/>
+<g stroke="#E05A2B" stroke-width="3" marker-end="url(#pWarm)"><path d="M271 254V213"/><path d="M352 266V210"/><path d="M433 266V208"/></g>
+<rect x="770" y="1" width="374" height="169" rx="19" fill="#DCEEFF"/><text x="797" y="41" class="tag">ABOVE THE WING</text><text x="797" y="95" font-size="29" font-weight="800" fill="#0F2942">Lower static pressure</text><text x="797" y="131" class="small">Faster flow, especially near the front.</text>
+<rect x="770" y="191" width="374" height="171" rx="19" fill="#FCECE5"/><text x="797" y="231" class="tag orange">BELOW THE WING</text><text x="797" y="285" font-size="29" font-weight="800" fill="#0F2942">Higher static pressure</text><text x="797" y="321" class="small">Slower flow relative to the upper side.</text>
+</svg>
+<p class="band"><strong>Bernoulli’s relation:</strong> Along a streamline, higher speed corresponds to lower static pressure in steady, low-speed flow.</p>
+<footer><span>Got !T · unfoldialab.com</span><span>04 / 07</span></footer>
+</section>
+<section data-idx="4" class="slide white" data-title="The critical angle and stall" data-notes="The curve is illustrative: the critical angle depends on the wing, its configuration, and flow conditions. A stall is caused by exceeding that angle, not by reaching one universal airspeed.">
+<header><p class="eyebrow">04 / Stall</p><h2>Lift rises with angle, until the wing stalls.</h2><p class="deck">Past a critical angle, the flow separates over much of the wing and lift drops.</p></header>
+<svg class="art" style="left:68px;top:211px" width="1144" height="420" viewBox="0 0 1144 420" role="img" aria-label="Illustrative lift coefficient curve peaking at 15 degrees, alongside attached and stalled airfoil flow diagrams">
+<defs><linearGradient id="sArea" x2="0" y2="1"><stop stop-color="#BEDDFF"/><stop offset="1" stop-color="#EDF6FF"/></linearGradient></defs>
+<rect x="0" y="0" width="676" height="414" rx="21" fill="#F3F8FE"/>
+<text x="27" y="37" class="tag">ILLUSTRATIVE LIFT CURVE</text>
+<rect x="463" y="66" width="151" height="266" fill="#FCECE5"/>
+<g stroke="#D4E4F4"><path d="M104 332H614M104 249H614M104 166H614M104 83H614"/></g>
+<path d="M104 296C225 250 337 153 416 105C437 91 451 83 463 83V332H104Z" fill="url(#sArea)"/>
+<path d="M104 332V65M104 332H615" stroke="#0F2942" stroke-width="2"/>
+<path d="M104 296C225 250 337 153 416 105C437 91 451 83 463 83" fill="none" stroke="#1D63B8" stroke-width="5"/><path d="M463 83C489 83 486 149 523 173S574 192 614 203" fill="none" stroke="#E05A2B" stroke-width="5"/>
+<path d="M463 83V332" stroke="#9D492E" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="463" cy="83" r="6" fill="#E05A2B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="477" y="61" class="label orange">Critical angle</text><text x="512" y="235" class="label orange">Stall region</text>
+<g class="small" text-anchor="middle"><text x="104" y="353">0°</text><text x="224" y="353">5°</text><text x="344" y="353">10°</text><text x="463" y="353">15°</text><text x="583" y="353">20°</text></g>
+<g class="small" text-anchor="end"><text x="91" y="337">0</text><text x="91" y="254">0.5</text><text x="91" y="171">1.0</text><text x="91" y="88">1.5</text></g>
+<text x="359" y="386" class="label" text-anchor="middle">Angle of attack</text><text transform="translate(38 259) rotate(-90)" class="label">Lift coefficient</text>
+<rect x="698" y="0" width="446" height="181" rx="19" fill="#EAF4FF"/><text x="722" y="34" class="tag">BEFORE STALL / ATTACHED FLOW</text>
+<g transform="translate(726 51)"><path d="M0 40C104 40 100 2 178 8S283 70 392 84M0 62C100 62 109 22 179 25S285 88 392 105" class="flow"/><path d="M84 88C124 48 171 43 223 59S278 86 316 100C237 93 149 104 84 88Z" class="wing"/></g>
+<rect x="698" y="197" width="446" height="217" rx="19" fill="#FCECE5"/><text x="722" y="232" class="tag orange">AFTER STALL / SEPARATED FLOW</text>
+<g transform="translate(726 246)"><path d="M0 32C110 32 99 2 165 6S286 61 392 69M0 55C104 55 115 19 161 22S256 77 393 88" class="flow"/><path d="M91 64C140 42 186 56 224 86S278 126 313 144C208 116 136 103 91 64Z" class="wing"/><g fill="none" stroke="#E05A2B" stroke-width="3" stroke-linecap="round"><path d="M212 58C243 44 263 75 243 83C226 89 223 74 234 73"/><path d="M274 88C303 67 330 101 307 109C293 114 287 104 296 100"/><path d="M327 110C350 92 369 120 351 128C338 134 335 123 343 122"/></g></g>
+</svg>
+<footer><span>Got !T · unfoldialab.com</span><span>05 / 07</span></footer>
+</section>
+<section data-idx="5" class="slide" data-title="One force, two perspectives" data-notes="The pressure pattern explains where the wing feels the force. The downward momentum in the wake explains what that same interaction does to the air; these are not separate sources of lift.">
+<header><p class="eyebrow">05 / Synthesis</p><h2>One lift force, seen two ways.</h2><p class="deck">Pressure tells us how the force acts on the wing. Momentum tells us what happens to the air.</p></header>
+<svg class="art" style="left:68px;top:209px" width="1144" height="363" viewBox="0 0 1144 363" role="img" aria-label="Side by side views of pressure acting on the wing and downward momentum in the wake">
+<defs><marker id="tBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1D63B8"/></marker><marker id="tWarm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#E05A2B"/></marker></defs>
+<rect x="0" y="0" width="544" height="362" rx="20" fill="#FFFFFF" stroke="#D4E4F4"/><rect x="600" y="0" width="543" height="362" rx="20" fill="#E3F0FE"/>
+<text x="29" y="40" class="tag">AT THE WING</text><text x="29" y="79" font-size="31" font-weight="800" fill="#0F2942">Pressure adds up</text>
+<text x="630" y="40" class="tag">IN THE WAKE</text><text x="630" y="79" font-size="31" font-weight="800" fill="#0F2942">Air gains downward momentum</text>
+<path d="M83 210C109 167 174 159 234 164C307 168 377 211 457 232C368 225 299 224 226 223C150 221 107 230 83 210Z" class="wing"/>
+<g stroke="#1D63B8" stroke-width="2.5" marker-end="url(#tBlue)"><path d="M170 130L177 158"/><path d="M240 126V154"/><path d="M307 138L298 170"/></g>
+<g stroke="#E05A2B" stroke-width="3.4" marker-end="url(#tWarm)"><path d="M170 281V232"/><path d="M241 285V232"/><path d="M312 286V234"/><path d="M371 286V237"/></g>
+<text x="29" y="323" class="label">Higher pressure below pushes up more</text><text x="29" y="345" class="small">than lower pressure above pushes down.</text>
+<g class="flow" marker-end="url(#tBlue)"><path d="M634 153C713 153 739 115 814 131S944 194 1095 233"/><path d="M634 180C718 180 744 139 819 151S944 216 1095 256"/><path d="M634 220C719 220 747 207 822 212S949 244 1095 282"/></g>
+<path d="M735 194C768 163 809 166 845 178S902 203 935 216C865 206 799 210 735 194Z" class="wing"/>
+<path d="M989 169L1049 220" stroke="#E05A2B" stroke-width="4" marker-end="url(#tWarm)"/>
+<text x="630" y="323" class="label">The wing pushes air down.</text><text x="630" y="345" class="small">The air exerts an upward reaction on the wing.</text>
+<circle cx="572" cy="181" r="22" fill="#0F2942"/><path d="M562 177H582M562 185H582" stroke="#FFFFFF" stroke-width="2"/>
+</svg>
+<p class="band"><strong>The key connection:</strong> The same pressure forces that lift the wing turn the air downward.</p>
+<footer><span>Got !T · unfoldialab.com</span><span>06 / 07</span></footer>
+</section>
+<section data-idx="6" class="slide white" data-title="How it all fits together" data-notes="Trace the chain from geometry to pressure and then to lift and downwash. To check understanding, ask what changes when the angle of attack passes the critical angle.">
+<header><p class="eyebrow">06 / Takeaway</p><h2>From wing shape to lift</h2><p class="deck">Follow the airflow from the leading edge to the wake.</p></header>
+<svg class="art" style="left:68px;top:224px" width="1144" height="331" viewBox="0 0 1144 331" role="img" aria-label="Three-step recap connecting airfoil geometry, the pressure difference, and upward lift with downward wake">
+<defs><marker id="rBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1D63B8"/></marker><marker id="rWarm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#E05A2B"/></marker><linearGradient id="rBg"><stop stop-color="#F3F8FE"/><stop offset="1" stop-color="#DFEEFE"/></linearGradient></defs>
+<rect width="1144" height="330" rx="22" fill="url(#rBg)"/><path d="M382 34V290M758 34V290" stroke="#BCD3EB" stroke-width="1.5" stroke-dasharray="4 7"/>
+<g fill="#1D63B8"><circle cx="44" cy="45" r="16"/><circle cx="423" cy="45" r="16"/><circle cx="799" cy="45" r="16"/></g><g text-anchor="middle" class="label lite"><text x="44" y="51">1</text><text x="423" y="51">2</text><text x="799" y="51">3</text></g>
+<g font-size="25" font-weight="800" fill="#0F2942"><text x="70" y="54">Wing geometry</text><text x="449" y="54">Pressure difference</text><text x="825" y="54">Lift and downwash</text></g>
+<path d="M102 167C147 109 206 125 291 189C211 175 142 189 102 167Z" class="wing"/><path d="M102 167H311M102 167L291 189" stroke="#1D63B8" stroke-width="1.8" stroke-dasharray="4 5"/><path d="M268 167A166 166 0 0 1 267 186" fill="none" stroke="#E05A2B" stroke-width="3"/><path d="M35 167H86" class="flow" marker-end="url(#rBlue)"/>
+<path d="M473 173C521 124 578 130 670 180C588 170 517 195 473 173Z" class="wing"/><path d="M443 139C514 139 520 97 586 112S679 161 710 163M443 158C510 157 518 113 583 125S677 176 710 180" class="flow"/><g stroke="#E05A2B" stroke-width="3" marker-end="url(#rWarm)"><path d="M527 226V193"/><path d="M568 225V190"/><path d="M612 221V184"/></g>
+<g class="flow" marker-end="url(#rBlue)"><path d="M794 154C867 154 879 113 940 131S1031 180 1105 199"/><path d="M794 192C862 192 884 183 940 189S1027 209 1105 228"/></g><path d="M848 175C889 141 943 153 994 192C926 179 888 189 848 175Z" class="wing"/><path d="M918 166V94" stroke="#E05A2B" stroke-width="5" marker-end="url(#rWarm)"/>
+<g font-size="19" fill="#0F2942"><text x="28" y="270">Camber and angle of attack</text><text x="28" y="297">shape the airflow.</text><text x="406" y="270">Lower pressure above and higher</text><text x="406" y="297">pressure below create a net force.</text><text x="782" y="270">The wing lifts as the air leaves</text><text x="782" y="297">with downward momentum.</text></g>
+</svg>
+<p class="band"><strong>The limit:</strong> Beyond the critical angle, the flow separates and the wing loses lift.</p>
+<footer><span>Got !T · unfoldialab.com</span><span>07 / 07</span></footer>
+</section>
+    </div>
+  </div>
+  <div class="bottombar">
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn" id="prev">Prev</button>
+      <button class="btn" id="next">Next</button>
+      <span id="counter" style="font-size:13px;font-weight:700;color:#cbd5e1;margin-left:6px">1 / 7</span>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="notes-box" id="notes-box"><b>Speaker Notes:</b><span id="notes-text"></span></div>
+</div>
+<script>
+const NOTES = [{"title": "Why Airplane Wings Generate Lift", "notes": "Ask the audience to follow the air past the wing. The wake bends downward while the air exerts an upward force on the wing."}, {"title": "Shape and angle of attack", "notes": "Angle of attack is measured from the incoming airflow to the chord, not from the horizon. This cambered example shows 8°; the angle in cruise varies with the aircraft and its flight condition."}, {"title": "Downwash and Newton’s third law", "notes": "Follow the air from left to right: it leaves with net downward momentum. The wing pushes the air down, and by Newton’s third law the air pushes the wing up with an equal and opposite force."}, {"title": "Flow speed and static pressure", "notes": "For steady, low-speed flow with negligible friction and height change, Bernoulli’s relation links higher speed to lower static pressure along a streamline. Air traveling above and below the wing does not have to meet again at the trailing edge."}, {"title": "The critical angle and stall", "notes": "The curve is illustrative: the critical angle depends on the wing, its configuration, and flow conditions. A stall is caused by exceeding that angle, not by reaching one universal airspeed."}, {"title": "One force, two perspectives", "notes": "The pressure pattern explains where the wing feels the force. The downward momentum in the wake explains what that same interaction does to the air; these are not separate sources of lift."}, {"title": "How it all fits together", "notes": "Trace the chain from geometry to pressure and then to lift and downwash. To check understanding, ask what changes when the angle of attack passes the critical angle."}];
+const slides = Array.from(document.querySelectorAll('.deck-stage section.slide'));
+const dotsEl = document.getElementById('dots');
+const counterEl = document.getElementById('counter');
+const notesText = document.getElementById('notes-text');
+const notesBox = document.getElementById('notes-box');
+let cur = 0;
+
+function fitStage() {
+  const outer = document.getElementById('outer');
+  const stage = document.getElementById('stage');
+  const s = outer.clientWidth / 1280;
+  stage.style.transform = 'scale(' + s + ')';
+}
+function show(i) {
+  cur = Math.max(0, Math.min(slides.length - 1, i));
+  slides.forEach((el, k) => el.classList.toggle('on', k === cur));
+  Array.from(dotsEl.children).forEach((d, k) => d.classList.toggle('on', k === cur));
+  counterEl.textContent = (cur + 1) + ' / ' + slides.length;
+  notesText.textContent = (NOTES[cur] && NOTES[cur].notes) || '';
+}
+slides.forEach((_, k) => {
+  const b = document.createElement('button');
+  b.addEventListener('click', () => show(k));
+  dotsEl.appendChild(b);
+});
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+document.getElementById('btn-notes').addEventListener('click', () => { notesBox.hidden = !notesBox.hidden; });
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') show(cur + 1);
+  if (e.key === 'ArrowLeft') show(cur - 1);
+});
+window.addEventListener('resize', fitStage);
+fitStage();
+show(0);
+</script>
+</body>
+</html>
