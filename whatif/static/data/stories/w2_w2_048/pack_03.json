@@ -888,8 +888,7 @@
               "setFlags": [],
               "nextNodeId": null
             }
-          ],
-          "cgId": "CG_W2_W2_048_END1"
+          ]
         },
         {
           "sceneId": "ch35.s02",
@@ -1184,8 +1183,7 @@
               "setFlags": [],
               "nextNodeId": null
             }
-          ],
-          "cgId": "CG_W2_W2_048_END2"
+          ]
         },
         {
           "sceneId": "ch35.s03",
@@ -1462,8 +1460,7 @@
               "setFlags": [],
               "nextNodeId": null
             }
-          ],
-          "cgId": "CG_W2_W2_048_END3"
+          ]
         },
         {
           "sceneId": "ch35.s04",
@@ -1736,8 +1733,7 @@
               "setFlags": [],
               "nextNodeId": null
             }
-          ],
-          "cgId": "CG_W2_W2_048_END4"
+          ]
         },
         {
           "sceneId": "ch35.s05",
@@ -1903,8 +1899,7 @@
               "setFlags": {},
               "nextNodeId": null
             }
-          ],
-          "cgId": "CG_W2_W2_048_END5"
+          ]
         },
         {
           "sceneId": "ch35.s06",
