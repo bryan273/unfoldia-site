@@ -936,10 +936,93 @@ function cleanDeltaUnderscores(s) {
   return s.replace(/(\([+-][^)]+\))/g, (grp) => grp.replace(/_/g, " "));
 }
 
+function normalizeW2Gameplay(gp, nodeId, localeMap, extraStatLabels) {
+  if (!gp || typeof gp !== "object") return gp;
+  if (!localeMap["ui.confirm"]) localeMap["ui.confirm"] = "Xác nhận";
+  const out = { ...gp };
+  if (typeof out.title === "string") {
+    out.titleKey = out.titleKey || `${nodeId}.gp.ttl`;
+    localeMap[out.titleKey] = out.title;
+  }
+  if (typeof out.prompt === "string") {
+    out.promptKey = out.promptKey || `${nodeId}.gp.prm`;
+    localeMap[out.promptKey] = out.prompt;
+  }
+  if (out.gauges && typeof out.gauges === "object") {
+    for (const k of Object.keys(out.gauges)) {
+      if (!extraStatLabels[k]) extraStatLabels[k] = VI_STAT_LABELS[k] || k.replaceAll("_", " ");
+    }
+  }
+  if (Array.isArray(out.rounds)) {
+    out.rounds = out.rounds.map((r, idx) => {
+      const nr = { ...r };
+      if (typeof nr.prompt === "string") {
+        nr.promptKey = nr.promptKey || `${nodeId}.gp.r${idx + 1}.prm`;
+        localeMap[nr.promptKey] = nr.prompt;
+      }
+      return nr;
+    });
+  }
+  for (const listKey of ["items", "tactics", "exhibits"]) {
+    if (Array.isArray(out[listKey])) {
+      out[listKey] = out[listKey].map((it, idx) => {
+        const nit = { ...it };
+        const iid = nit.id || `${listKey}_${idx + 1}`;
+        if (typeof nit.label === "string") {
+          nit.labelKey = nit.labelKey || `${nodeId}.gp.${iid}.lbl`;
+          localeMap[nit.labelKey] = nit.label;
+        }
+        if (typeof nit.detail === "string") {
+          nit.detailKey = nit.detailKey || `${nodeId}.gp.${iid}.dtl`;
+          localeMap[nit.detailKey] = nit.detail;
+        }
+        return nit;
+      });
+    }
+  }
+  return out;
+}
+
 function normalizeChoiceEffects(c, meta, extraStatLabels) {
-  const sd = c.statDeltas;
-  if (!sd || typeof sd !== "object" || Array.isArray(sd)) return c;
+  let sd = c.statDeltas && typeof c.statDeltas === "object" && !Array.isArray(c.statDeltas) ? { ...c.statDeltas } : {};
   let nextRel = c.relDeltas && typeof c.relDeltas === "object" ? { ...c.relDeltas } : {};
+  let nextFlags = c.setFlags && typeof c.setFlags === "object" && !Array.isArray(c.setFlags) ? { ...c.setFlags } : null;
+  let mutated = false;
+
+  // Recover authored inline [Stat +/-N] & Flag: X=true from raw label before cleanChoiceDisplayText strips them
+  if (typeof c.label === "string" && !Object.keys(sd).length && !Object.keys(nextRel).length) {
+    const schemaStats = Array.isArray(meta?.statsSchema) ? meta.statsSchema : [];
+    for (const m of c.label.matchAll(/\[\s*([^\]\n]{2,64}?)\s*([+-]\d+)%?\s*\]/gu)) {
+      const rawName = m[1].trim();
+      const val = Number(m[2]);
+      if (!Number.isFinite(val) || !val) continue;
+      const normRaw = stripViAccents(rawName);
+      if (/hao\s*cam|thien\s*cam|tin\s*tuong|niem\s*tin/i.test(normRaw)) {
+        const axis = /tin\s*tuong|niem\s*tin/i.test(normRaw) ? "Trust" : "Affection";
+        const npc = matchAliasToCastNpc(rawName, meta?.cast || []) || (meta?.cast || [])[0];
+        if (npc) {
+          nextRel[npc.id] = { ...(nextRel[npc.id] || {}), [axis]: val };
+          mutated = true;
+          continue;
+        }
+      }
+      const hitStat = schemaStats.find(
+        (st) =>
+          st?.id &&
+          (stripViAccents(st.labelVi || "").includes(normRaw) ||
+            normRaw.includes(stripViAccents(st.labelVi || "")) ||
+            stripViAccents(st.id).replaceAll("_", " ") === normRaw),
+      );
+      const targetStat = hitStat?.id || (/tinh\s*tao|sanity/i.test(normRaw) ? (schemaStats[0]?.id || "Court_Power") : (schemaStats[1]?.id || schemaStats[0]?.id || "Truth_Progress"));
+      sd[targetStat] = (sd[targetStat] || 0) + val;
+      mutated = true;
+    }
+    for (const fm of c.label.matchAll(/\bFlag\s*:\s*([A-Z][A-Z0-9_]{2,})(?:\s*=\s*(true|false))?/gi)) {
+      nextFlags = { ...(nextFlags || {}), [fm[1].toUpperCase()]: (fm[2] || "true").toLowerCase() !== "false" };
+      mutated = true;
+    }
+  }
+
   let relMutated = false;
 
   for (const [k, delta] of Object.entries(sd)) {
@@ -982,7 +1065,15 @@ function normalizeChoiceEffects(c, meta, extraStatLabels) {
     }
   }
 
-  return relMutated ? { ...c, relDeltas: nextRel } : c;
+  if (relMutated || mutated) {
+    return {
+      ...c,
+      statDeltas: sd,
+      relDeltas: nextRel,
+      ...(nextFlags ? { setFlags: nextFlags } : {}),
+    };
+  }
+  return c;
 }
 
 function scoreBgLocationText(rawDesc, meta, bgEntries, manifestAssets) {
@@ -1402,8 +1493,10 @@ function normalizeChapterIntoLocale(ch, localeMap, meta, extraStatLabels = {}, m
           briefKey,
         };
       });
+      const gameplay = nd.gameplay ? normalizeW2Gameplay(nd.gameplay, nd.nodeId, localeMap, extraStatLabels) : undefined;
       return {
         ...nd,
+        ...(gameplay ? { gameplay } : {}),
         ...(stageCue ? { stageCue } : {}),
         ...(sfxId ? { sfxId } : {}),
         textKey,

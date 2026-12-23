@@ -1279,44 +1279,53 @@ html[data-motion="off"] .wi3 .s03-stage .s03-actor img {
     drop-shadow(0 12px 22px rgba(5, 8, 16, .75));
 }
 
+.wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer img,
+.wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="reaction"] img {
+  top: auto;
+  bottom: 0%;
+  left: 50%;
+  width: min(45vw, 470px, 60cqh);
+  mask-image: linear-gradient(#000 90%, transparent 100%);
+}
 .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="close"] img {
   top: auto;
-  bottom: -8%;
+  bottom: -1%;
   left: 48%;
-  width: min(52vw, 560px, 70cqh);
+  width: min(47vw, 485px, 62cqh);
   mask-image: linear-gradient(#000 90%, transparent 100%);
 }
 .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="medium"] img,
 .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-pose="enter"] img {
   top: auto;
-  bottom: -6%;
+  bottom: 0%;
   left: 54%;
-  width: min(48vw, 525px, 66cqh);
+  width: min(44vw, 465px, 60cqh);
   mask-image: linear-gradient(#000 90%, transparent 100%);
 }
 .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img {
   top: auto;
-  bottom: -6%;
+  bottom: 0%;
   left: clamp(30%, calc(50% - 19dvh + var(--s03-bond-shift, 0%)), 37%);
-  width: min(46vw, 515px, 65cqh);
+  width: min(42vw, 455px, 59cqh);
   mask-image: linear-gradient(#000 90%, transparent 100%);
 }
 .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
   top: auto;
-  bottom: -6%;
+  bottom: 0%;
   left: clamp(63%, calc(50% + 19dvh - var(--s03-bond-shift, 0%)), 70%);
-  width: min(46vw, 515px, 65cqh);
+  width: min(42vw, 455px, 59cqh);
   mask-image: linear-gradient(#000 90%, transparent 100%);
 }
 .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"][data-shot="reaction"] .s03-sprite .layer img {
-  bottom: -7%;
-  width: min(50vw, 548px, 68cqh);
+  bottom: 0%;
+  width: min(44vw, 470px, 60cqh);
 }
+.wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage .s03-sprite .layer img,
 .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img,
 .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
   top: auto;
-  bottom: -4%;
-  width: min(44vw, 488px, 63cqh);
+  bottom: -3%;
+  width: min(44vw, 472px, 61cqh);
 }
 /* 3-Actor Trio Stage ([data-group="three"]) for W2 2:3 cutouts */
 .wi3.s03-episode[data-w2="true"] .s03-stage[data-group="three"] .s03-ensemble img {
@@ -1359,53 +1368,68 @@ html[data-motion="off"] .wi3 .s03-stage .s03-actor img {
 }
 
 @media (max-width: 759px) {
+  .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer img,
+  .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="reaction"] img {
+    top: auto;
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
+    left: 50%;
+    width: min(76vw, 326px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
+    mask-image: linear-gradient(#000 80%, transparent 98%);
+  }
   .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="close"] img {
     top: auto;
-    bottom: clamp(-14px, calc(var(--s03-reader-height, 210px) - 210px), 130px);
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
     left: 50%;
-    width: min(92vw, 388px, 55cqh);
+    width: min(80vw, 340px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
     mask-image: linear-gradient(#000 80%, transparent 98%);
   }
   .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-shot="medium"] img,
   .wi3.s03-episode[data-w2="true"] .s03-stage .s03-sprite .layer[data-pose="enter"] img {
     top: auto;
-    bottom: clamp(-10px, calc(var(--s03-reader-height, 210px) - 205px), 135px);
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
     left: 52%;
-    width: min(86vw, 368px, 52cqh);
+    width: min(74vw, 320px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
     mask-image: linear-gradient(#000 80%, transparent 98%);
   }
   .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img {
     top: auto;
-    bottom: clamp(-10px, calc(var(--s03-reader-height, 210px) - 205px), 135px);
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
     left: calc(26% + var(--s03-bond-shift, 0%));
-    width: min(82vw, 352px, 50cqh);
+    width: min(70vw, 304px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
     mask-image: linear-gradient(#000 80%, transparent 98%);
   }
   .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
     top: auto;
-    bottom: clamp(-10px, calc(var(--s03-reader-height, 210px) - 205px), 135px);
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
     left: calc(74% - var(--s03-bond-shift, 0%));
-    width: min(82vw, 352px, 50cqh);
+    width: min(70vw, 304px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
     mask-image: linear-gradient(#000 80%, transparent 98%);
   }
   .wi3.s03-episode[data-w2="true"] .s03-stage[data-composition="dialogue-two"][data-shot="reaction"] .s03-sprite .layer img {
-    bottom: clamp(-12px, calc(var(--s03-reader-height, 210px) - 205px), 135px);
-    left: 72%;
-    width: min(86vw, 370px, 52cqh);
+    bottom: max(-6px, calc(var(--s03-reader-height, 210px) - 108px));
+    left: 73%;
+    width: min(72vw, 312px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 210px) + 74px) * 0.65));
+  }
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage:not([data-composition="dialogue-two"]):not([data-group="three"]) .s03-sprite .layer img {
+    top: auto;
+    bottom: max(12px, calc(var(--s03-reader-height, 260px) - 96px));
+    left: 50%;
+    width: min(60vw, 250px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 260px) + 64px) * 0.65));
+    mask-image: linear-gradient(#000 72%, transparent 96%);
   }
   .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img {
     top: auto;
-    bottom: clamp(10px, calc(var(--s03-reader-height, 260px) - 200px), 150px);
-    left: 25%;
-    width: min(76vw, 326px, 47cqh);
-    mask-image: linear-gradient(#000 76%, transparent 97%);
+    bottom: max(12px, calc(var(--s03-reader-height, 260px) - 96px));
+    left: 26%;
+    width: min(56vw, 240px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 260px) + 64px) * 0.65));
+    mask-image: linear-gradient(#000 72%, transparent 96%);
   }
   .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
     top: auto;
-    bottom: clamp(10px, calc(var(--s03-reader-height, 260px) - 200px), 150px);
-    left: 75%;
-    width: min(76vw, 326px, 47cqh);
-    mask-image: linear-gradient(#000 76%, transparent 97%);
+    bottom: max(12px, calc(var(--s03-reader-height, 260px) - 96px));
+    left: 74%;
+    width: min(56vw, 240px, calc((100dvh - var(--s03-hud-height, 52px) - var(--s03-reader-height, 260px) + 64px) * 0.65));
+    mask-image: linear-gradient(#000 72%, transparent 96%);
   }
   .wi3.s03-episode[data-w2="true"] .s03-stage[data-group="three"] .s03-ensemble img {
     top: auto;
@@ -1522,7 +1546,7 @@ html[data-motion="off"] .wi3 .s03-stage .s03-actor img {
   bottom: 16%;
   width: min(37vw, 338px, 55cqh);
 }
-/* Desktop 4-5 option Crossroads modal: compact options & lift actors cleanly above the reader card so faces stay uncovered */
+/* Desktop choice modal (2-5 options): flank & lift actors cleanly around/above the reader card so faces stay 100% uncovered */
 @media (min-width: 760px) {
   .wi3.s03-episode[data-w2="true"] .s03-choices:has(> li:nth-child(5)) {
     gap: 6px;
@@ -1533,18 +1557,28 @@ html[data-motion="off"] .wi3 .s03-stage .s03-actor img {
     font-size: 14.2px;
     line-height: 1.38;
   }
-  .wi3.s03-episode[data-w2="true"][data-state="decision"]:has(.s03-choices > li:nth-child(4)) .s03-stage[data-group="three"] .s03-ensemble img {
-    bottom: clamp(148px, calc(var(--s03-reader-height, 360px) - 140px), 360px);
-    width: min(30vw, 292px, 46cqh);
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage:not([data-composition="dialogue-two"]):not([data-group="three"]) .s03-sprite .layer img {
+    left: clamp(18%, 20vw, 24%);
+    bottom: clamp(88px, calc(var(--s03-reader-height, 340px) - 160px), 310px);
+    width: min(34vw, 340px, 52cqh);
   }
-  .wi3.s03-episode[data-w2="true"][data-state="decision"]:has(.s03-choices > li:nth-child(4)) .s03-stage[data-group="three"] .s03-sprite .layer img {
-    bottom: clamp(156px, calc(var(--s03-reader-height, 360px) - 132px), 372px);
-    width: min(33vw, 314px, 49cqh);
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img {
+    left: clamp(15%, 18vw, 22%);
+    bottom: clamp(88px, calc(var(--s03-reader-height, 340px) - 160px), 310px);
+    width: min(33vw, 332px, 50cqh);
   }
-  .wi3.s03-episode[data-w2="true"][data-state="decision"]:has(.s03-choices > li:nth-child(4)) .s03-stage[data-composition="dialogue-two"] .s03-ensemble .left img,
-  .wi3.s03-episode[data-w2="true"][data-state="decision"]:has(.s03-choices > li:nth-child(4)) .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
-    bottom: clamp(148px, calc(var(--s03-reader-height, 360px) - 140px), 360px);
-    width: min(36vw, 340px, 50cqh);
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-composition="dialogue-two"] .s03-sprite .layer img {
+    left: clamp(78%, 82vw, 85%);
+    bottom: clamp(88px, calc(var(--s03-reader-height, 340px) - 160px), 310px);
+    width: min(33vw, 332px, 50cqh);
+  }
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-group="three"] .s03-ensemble img {
+    bottom: clamp(132px, calc(var(--s03-reader-height, 360px) - 140px), 340px);
+    width: min(29vw, 286px, 46cqh);
+  }
+  .wi3.s03-episode[data-w2="true"][data-state="decision"] .s03-stage[data-group="three"] .s03-sprite .layer img {
+    bottom: clamp(148px, calc(var(--s03-reader-height, 360px) - 128px), 360px);
+    width: min(32vw, 308px, 48cqh);
   }
 }
 /* W2 Decision Receipt 3-column stat baseline alignment & head-and-shoulders thumb crop */

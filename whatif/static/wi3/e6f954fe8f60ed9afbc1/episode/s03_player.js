@@ -360,6 +360,12 @@ export async function mountS03(host, route, ctx) {
     if (!w2State) return baseL;
     return {
       ...baseL,
+      t(key, vars) {
+        if (key && !vars && graph?.statLabels && Object.hasOwn(graph.statLabels, key)) {
+          return graph.statLabels[key];
+        }
+        return baseL.t(key, vars);
+      },
       text(key, vars) {
         if (key && Object.hasOwn(w2State.localeMap, key)) {
           let out = w2State.localeMap[key];
