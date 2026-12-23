@@ -3,14 +3,14 @@
   "synthetic": false,
   "storyId": "w2_w2_029",
   "version": "p5-3-w2029-38ch-director-v1",
-  "generatedAtTZ": "2026-12-23T13:57:29+08:00",
+  "generatedAtTZ": "2026-12-22T15:58:34+08:00",
   "assets": {
     "MC_F01": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp?h=cf97983c35d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "cf97983c35d3229fe666344b0ccbf3b51ebaaf0e3ba39ea52dd97583f77f8a2b",
       "bytes": 60724,
       "width": 828,
@@ -19,16 +19,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F01_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp?h=cf97983c35d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "cf97983c35d3229fe666344b0ccbf3b51ebaaf0e3ba39ea52dd97583f77f8a2b",
       "bytes": 60724,
       "width": 828,
@@ -37,16 +35,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F01_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_warm.webp?h=ea3c50502b3c",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "ea3c50502b3ca06a25c1231902460117218dc1e88b68636e881d597eca7e9651",
       "bytes": 63140,
       "width": 828,
@@ -55,16 +51,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_WARM",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_WARM"
     },
     "MC_F01_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp?h=c539ea00a8e4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "c539ea00a8e43abe591d6d12e4f36f681a2dc4b439ac8d393d3e5047cc15fff3",
       "bytes": 61112,
       "width": 828,
@@ -73,16 +67,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_COLD",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_COLD"
     },
     "MC_F01_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp?h=c539ea00a8e4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "c539ea00a8e43abe591d6d12e4f36f681a2dc4b439ac8d393d3e5047cc15fff3",
       "bytes": 61112,
       "width": 828,
@@ -91,16 +83,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F01_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_shocked.webp?h=38169ee8c194",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "38169ee8c1941c531bf8cd2adaf5e9c90b3b29b44f5896dfd9352133ee9f0ba1",
       "bytes": 61250,
       "width": 828,
@@ -109,16 +99,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_SHOCKED",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_SHOCKED"
     },
     "MC_F01_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F01_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_vulnerable.webp?h=69445e9552ab",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "69445e9552abe65e3d9af113962c68accbbcd208bde24d51027471ed78a01c6b",
       "bytes": 61454,
       "width": 828,
@@ -127,16 +115,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_VULNERABLE",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_VULNERABLE"
     },
     "MC_F02": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -145,16 +131,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F02_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -163,16 +147,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F02_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -181,16 +163,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -199,16 +179,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -217,16 +195,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -235,16 +211,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F02_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -253,16 +227,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -271,16 +243,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F03_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -289,16 +259,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F03_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -307,16 +275,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -325,16 +291,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -343,16 +307,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -361,16 +323,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F03_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -379,16 +339,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -397,16 +355,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F04_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -415,16 +371,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F04_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -433,16 +387,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -451,16 +403,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -469,16 +419,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -487,16 +435,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_F04_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -505,16 +451,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -523,16 +467,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M01_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -541,16 +483,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M01_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -559,16 +499,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -577,16 +515,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -595,16 +531,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -613,16 +547,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M01_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -631,16 +563,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -649,16 +579,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M02_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -667,16 +595,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M02_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -685,16 +611,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -703,16 +627,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -721,16 +643,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -739,16 +659,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M02_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -757,16 +675,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -775,16 +691,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M03_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -793,16 +707,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M03_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -811,16 +723,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -829,16 +739,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -847,16 +755,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -865,16 +771,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M03_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -883,16 +787,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -901,16 +803,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M04_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -919,16 +819,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M04_warm": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -937,16 +835,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_cold": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -955,16 +851,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_angry": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -973,16 +867,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -991,16 +883,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "MC_M04_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -1009,16 +899,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "COVER": {
       "storyId": "w2_w2_029",
       "assetId": "COVER",
       "type": "cover",
-      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
+      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
       "contentHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
       "bytes": 103580,
       "width": 1344,
@@ -1026,18 +914,15 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-COVER",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke modern medical romance cover",
-      "thumbHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
-      "thumbBytes": 103580
+      "origin": "Pass 5.3 W2-029 bespoke modern medical romance cover"
     },
     "COVER_W2": {
       "storyId": "w2_w2_029",
       "assetId": "COVER_W2",
-      "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
+      "type": "cover",
+      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
       "contentHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
-      "thumbHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
       "bytes": 103580,
       "width": 1344,
       "height": 756,
@@ -1049,11 +934,10 @@
     "COVER_S03": {
       "storyId": "w2_w2_029",
       "assetId": "COVER_S03",
-      "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp?h=6ed7a385ed37",
+      "type": "cover",
+      "url": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/COVER.webp",
       "contentHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
-      "thumbHash": "6ed7a385ed371d536ba57a55bd70ac89e264eff2a53e149e32fc8a895832996a",
       "bytes": 103580,
       "width": 1344,
       "height": 756,
@@ -1066,8 +950,8 @@
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1075,16 +959,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_W2029_03_APARTMENT_1802_CANDLELIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_03_APARTMENT_1802_CANDLELIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
       "contentHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
       "bytes": 134784,
       "width": 1344,
@@ -1092,16 +974,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_03_APARTMENT_1802_CANDLELIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)",
-      "thumbHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
-      "thumbBytes": 134784
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)"
     },
     "BG_W2029_05_HOSPITAL_CORRIDOR_DAY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1109,16 +989,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_W2029_06_BALCONY_18F_STARRY_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1126,16 +1004,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_ART_EXHIBITION_LIGHT_FOREST": {
       "storyId": "w2_w2_029",
       "assetId": "BG_ART_EXHIBITION_LIGHT_FOREST",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1143,16 +1019,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_APARTMENT_1802_BALCONY_SUNRISE": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_1802_BALCONY_SUNRISE",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1160,16 +1034,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_APARTMENT_1802_RAINY_BALCONY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_1802_RAINY_BALCONY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1177,16 +1049,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_APARTMENT_1802_WARM_KITCHEN_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_1802_WARM_KITCHEN_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
       "contentHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
       "bytes": 134784,
       "width": 1344,
@@ -1194,16 +1064,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_03_APARTMENT_1802_CANDLELIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)",
-      "thumbHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
-      "thumbBytes": 134784
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)"
     },
     "BG_APARTMENT_1802_WINTER_HOTPOT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_1802_WINTER_HOTPOT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1211,16 +1079,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_APARTMENT_BALCONY_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_BALCONY_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1228,16 +1094,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_APARTMENT_HALLWAY_1801_1802_EVENING": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_HALLWAY_1801_1802_EVENING",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1245,16 +1109,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_APARTMENT_HALLWAY_STORM_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_HALLWAY_STORM_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1262,16 +1124,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_APARTMENT_LOBBY_DUSK": {
       "storyId": "w2_w2_029",
       "assetId": "BG_APARTMENT_LOBBY_DUSK",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
       "contentHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
       "bytes": 134784,
       "width": 1344,
@@ -1279,16 +1139,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_03_APARTMENT_1802_CANDLELIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)",
-      "thumbHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
-      "thumbBytes": 134784
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)"
     },
     "BG_ARCHITECTURE_STUDIO_SUNLIT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_ARCHITECTURE_STUDIO_SUNLIT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1296,16 +1154,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_BALCONY_1801_1802_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_BALCONY_1801_1802_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1313,16 +1169,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_BALCONY_1802_AFTER_RAIN_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_BALCONY_1802_AFTER_RAIN_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1330,16 +1184,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_BALCONY_MORNING_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_BALCONY_MORNING_SUNLIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp?h=019846df9259",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_06_BALCONY_18F_STARRY_NIGHT.webp",
       "contentHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
       "bytes": 138462,
       "width": 1344,
@@ -1347,16 +1199,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_06_BALCONY_18F_STARRY_NIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)",
-      "thumbHash": "019846df92593dc822fd34ed7b4e2e3494b12208ef85e31cd8f6929b47874ee5",
-      "thumbBytes": 138462
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_06_BALCONY_18F_STARRY_NIGHT)"
     },
     "BG_BOARDROOM_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_BOARDROOM_SUNLIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1364,16 +1214,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_CAR_INTERIOR_DAWN_LIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_CAR_INTERIOR_DAWN_LIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1381,16 +1229,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_CAR_INTERIOR_FLASHLIGHT_NIGHT_MIST": {
       "storyId": "w2_w2_029",
       "assetId": "BG_CAR_INTERIOR_FLASHLIGHT_NIGHT_MIST",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1398,16 +1244,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_CAR_INTERIOR_WARM_FLASHLIGHT_CLOSEUP": {
       "storyId": "w2_w2_029",
       "assetId": "BG_CAR_INTERIOR_WARM_FLASHLIGHT_CLOSEUP",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp?h=85bd8210d21e",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_03_APARTMENT_1802_CANDLELIGHT.webp",
       "contentHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
       "bytes": 134784,
       "width": 1344,
@@ -1415,16 +1259,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_03_APARTMENT_1802_CANDLELIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)",
-      "thumbHash": "85bd8210d21e6cbd820f9e427cd593ae0c54c33691329257c110ca40809db1c7",
-      "thumbBytes": 134784
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_03_APARTMENT_1802_CANDLELIGHT)"
     },
     "BG_DOCTOR_LOUNGE_MIDNIGHT_WINDOW": {
       "storyId": "w2_w2_029",
       "assetId": "BG_DOCTOR_LOUNGE_MIDNIGHT_WINDOW",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1432,16 +1274,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_DOCTOR_LOUNGE_NIGHT_RAIN": {
       "storyId": "w2_w2_029",
       "assetId": "BG_DOCTOR_LOUNGE_NIGHT_RAIN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1449,16 +1289,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_GALLERY_COURTYARD_GARDEN": {
       "storyId": "w2_w2_029",
       "assetId": "BG_GALLERY_COURTYARD_GARDEN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1466,16 +1304,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_HALLWAY_FLOOR_18_DIM": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HALLWAY_FLOOR_18_DIM",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1483,16 +1319,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_HEALING_CENTER_ATRIUM_DAY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HEALING_CENTER_ATRIUM_DAY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1500,16 +1334,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HEALING_GALLERY_HALL_MORNING": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HEALING_GALLERY_HALL_MORNING",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1517,16 +1349,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_HOSPITAL_CORRIDOR_DAWN_GRAY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_CORRIDOR_DAWN_GRAY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1534,16 +1364,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_CORRIDOR_MORNING_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_CORRIDOR_MORNING_SUNLIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1551,16 +1379,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_EMERGENCY_CORRIDOR_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_EMERGENCY_CORRIDOR_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1568,16 +1394,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_ER_STORM_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_ER_STORM_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1585,16 +1409,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_OR_CORRIDOR_DAWN": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_OR_CORRIDOR_DAWN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1602,16 +1424,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_PEDIATRIC_CORRIDOR_DAY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_PEDIATRIC_CORRIDOR_DAY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1619,16 +1439,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_ROOFTOP_GARDEN_SUN": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_ROOFTOP_GARDEN_SUN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1636,16 +1454,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_SKY_GARDEN_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_SKY_GARDEN_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1653,16 +1469,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_HOSPITAL_WAITING_BENCH_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_HOSPITAL_WAITING_BENCH_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1670,16 +1484,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_MERGED_APARTMENT_1802_MORNING": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MERGED_APARTMENT_1802_MORNING",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1687,16 +1499,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_MISTY_MOUNTAIN_CLINIC_DAY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MISTY_MOUNTAIN_CLINIC_DAY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1704,16 +1514,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_MOUNTAIN_CLINIC_PARKING_DUSK": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MOUNTAIN_CLINIC_PARKING_DUSK",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1721,16 +1529,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_MOUNTAIN_PASS_RESCUE_FLASHLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MOUNTAIN_PASS_RESCUE_FLASHLIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1738,16 +1544,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_MOUNTAIN_PASS_SUNRISE_CLOUDS": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MOUNTAIN_PASS_SUNRISE_CLOUDS",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1755,16 +1559,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_MOUNTAIN_PASS_TRAFFIC_JAM_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_MOUNTAIN_PASS_TRAFFIC_JAM_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1772,16 +1574,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_OPERATING_ROOM_BRIGHT_FOCUS": {
       "storyId": "w2_w2_029",
       "assetId": "BG_OPERATING_ROOM_BRIGHT_FOCUS",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1789,16 +1589,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_OPERATING_ROOM_DAWN_RELIEF": {
       "storyId": "w2_w2_029",
       "assetId": "BG_OPERATING_ROOM_DAWN_RELIEF",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1806,16 +1604,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_SCRUB_ROOM_WINDOW_NIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_SCRUB_ROOM_WINDOW_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1823,16 +1619,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_SOLO_DESIGN_ATELIER_SUNSET": {
       "storyId": "w2_w2_029",
       "assetId": "BG_SOLO_DESIGN_ATELIER_SUNSET",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1840,16 +1634,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_SUNLIT_ART_ATELIER_LOFT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_SUNLIT_ART_ATELIER_LOFT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp?h=0e3ba3d83250",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_05_HOSPITAL_CORRIDOR_DAY.webp",
       "contentHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
       "bytes": 105748,
       "width": 1344,
@@ -1857,16 +1649,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_05_HOSPITAL_CORRIDOR_DAY",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)",
-      "thumbHash": "0e3ba3d83250aeba29e23e13b3002dcde8e9d397e1dc77b3dbb1b6846e39c7a8",
-      "thumbBytes": 105748
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_05_HOSPITAL_CORRIDOR_DAY)"
     },
     "BG_THAM_DUC_GALLERY": {
       "storyId": "w2_w2_029",
       "assetId": "BG_THAM_DUC_GALLERY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1874,16 +1664,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_W2029_02_CORRIDOR_18F_DARK": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_02_CORRIDOR_18F_DARK",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1891,16 +1679,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "BG_W2029_04_ART_GALLERY_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2029_04_ART_GALLERY_SUNLIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp?h=74883c0c9cfc",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_ART_EXHIBITION_LIGHT_FOREST.webp",
       "contentHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
       "bytes": 194866,
       "width": 1344,
@@ -1908,16 +1694,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_ART_EXHIBITION_LIGHT_FOREST",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)",
-      "thumbHash": "74883c0c9cfca2bf0ca1d61e87cf937c17f211771919982397a6cff53eb8dd72",
-      "thumbBytes": 194866
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_ART_EXHIBITION_LIGHT_FOREST)"
     },
     "BG_W2_029_01": {
       "storyId": "w2_w2_029",
       "assetId": "BG_W2_029_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1925,16 +1709,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "B_n__n_nh__C_n_H__1802": {
       "storyId": "w2_w2_029",
       "assetId": "B_n__n_nh__C_n_H__1802",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1942,16 +1724,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "Ban_c_ng_r_ng_r_i_c_a_C_n_H__1802_v_o_l_c_11_gi____m": {
       "storyId": "w2_w2_029",
       "assetId": "Ban_c_ng_r_ng_r_i_c_a_C_n_H__1802_v_o_l_c_11_gi____m",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1959,16 +1739,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "C_a_ph_ng_ti_p_d_n_m__ra": {
       "storyId": "w2_w2_029",
       "assetId": "C_a_ph_ng_ti_p_d_n_m__ra",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1976,16 +1754,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "H_nh_lang_t_ng_18_s_ng_s_m": {
       "storyId": "w2_w2_029",
       "assetId": "H_nh_lang_t_ng_18_s_ng_s_m",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -1993,16 +1769,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "Ph_ng_kh_ch__m_c_ng_nh_ng_h_i_b_a_b_n_s_ch_y_khoa_c_a_C_n_H__1802_v_o_bu_i_t_i": {
       "storyId": "w2_w2_029",
       "assetId": "Ph_ng_kh_ch__m_c_ng_nh_ng_h_i_b_a_b_n_s_ch_y_khoa_c_a_C_n_H__1802_v_o_bu_i_t_i",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -2010,16 +1784,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "Ph_ng_ti_p_d_n_chuy_n_m_n_t_ng_2_B_nh_vi_n_Trung___ng": {
       "storyId": "w2_w2_029",
       "assetId": "Ph_ng_ti_p_d_n_chuy_n_m_n_t_ng_2_B_nh_vi_n_Trung___ng",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -2027,16 +1799,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "S_nh_ch_nh_r_ng_l_n_c_a_B_nh_vi_n_Trung___ng_v_o_bu_i_s_ng": {
       "storyId": "w2_w2_029",
       "assetId": "S_nh_ch_nh_r_ng_l_n_c_a_B_nh_vi_n_Trung___ng_v_o_bu_i_s_ng",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp?h=e3ad90b2c37a",
+      "url": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN.webp",
       "contentHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
       "bytes": 115620,
       "width": 1344,
@@ -2044,16 +1814,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)",
-      "thumbHash": "e3ad90b2c37a8dead9c2d9baddcfac4fb227a3069f3a919aefa87a4c4d976580",
-      "thumbBytes": 115620
+      "origin": "Pass 5.3 W2-029 bespoke BG (BG_W2029_01_APARTMENT_1802_BLACKOUT_RAIN)"
     },
     "CG_W2029_01_HALLWAY_FLASHLIGHT_MEET": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_01_HALLWAY_FLASHLIGHT_MEET",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_01_HALLWAY_FLASHLIGHT_MEET.webp?h=9caba8de9ac7",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_01_HALLWAY_FLASHLIGHT_MEET.webp?h=9caba8de9ac7",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_01_HALLWAY_FLASHLIGHT_MEET.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_01_HALLWAY_FLASHLIGHT_MEET.webp",
       "contentHash": "9caba8de9ac7739f64dcad9d4d3ce9446bb2e69016b4e1ae26342d14ea3a580c",
       "bytes": 70560,
       "width": 1344,
@@ -2061,16 +1829,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_01_HALLWAY_FLASHLIGHT_MEET",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_01_HALLWAY_FLASHLIGHT_MEET)",
-      "thumbHash": "9caba8de9ac7739f64dcad9d4d3ce9446bb2e69016b4e1ae26342d14ea3a580c",
-      "thumbBytes": 70560
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_01_HALLWAY_FLASHLIGHT_MEET)"
     },
     "CG_W2029_02_CANDLELIGHT_BANDAGING": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_02_CANDLELIGHT_BANDAGING",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2078,16 +1844,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_CH16_BALCONY_EMBRACE": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_CH16_BALCONY_EMBRACE",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_CH16_BALCONY_EMBRACE.webp?h=c14551c122b8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_CH16_BALCONY_EMBRACE.webp?h=c14551c122b8",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_CH16_BALCONY_EMBRACE.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_CH16_BALCONY_EMBRACE.webp",
       "contentHash": "c14551c122b8cfc9d7e6644d29e53acc98dc2321eec05ff8b8d768d86d65092d",
       "bytes": 145762,
       "width": 1344,
@@ -2095,16 +1859,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_CH16_BALCONY_EMBRACE",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_CH16_BALCONY_EMBRACE)",
-      "thumbHash": "c14551c122b8cfc9d7e6644d29e53acc98dc2321eec05ff8b8d768d86d65092d",
-      "thumbBytes": 145762
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_CH16_BALCONY_EMBRACE)"
     },
     "CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN.webp?h=880bc2f4c14c",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN.webp?h=880bc2f4c14c",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN.webp",
       "contentHash": "880bc2f4c14c0228a4afbfead4fff6b8f21e23a6c294e46171f85755cf202146",
       "bytes": 152830,
       "width": 1344,
@@ -2112,16 +1874,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN)",
-      "thumbHash": "880bc2f4c14c0228a4afbfead4fff6b8f21e23a6c294e46171f85755cf202146",
-      "thumbBytes": 152830
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_06_CO_NAM_CHAU_APARTMENT_DAWN)"
     },
     "CG_W2029_END1_SHARED_HEARTBEAT": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_END1_SHARED_HEARTBEAT",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END1_SHARED_HEARTBEAT.webp?h=38d47e2dc1ca",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END1_SHARED_HEARTBEAT.webp?h=38d47e2dc1ca",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END1_SHARED_HEARTBEAT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END1_SHARED_HEARTBEAT.webp",
       "contentHash": "38d47e2dc1ca4cddc20c343d02dd593a1474405514052b93175e2e6988c1efcd",
       "bytes": 181722,
       "width": 1344,
@@ -2129,16 +1889,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END1_SHARED_HEARTBEAT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END1_SHARED_HEARTBEAT)",
-      "thumbHash": "38d47e2dc1ca4cddc20c343d02dd593a1474405514052b93175e2e6988c1efcd",
-      "thumbBytes": 181722
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END1_SHARED_HEARTBEAT)"
     },
     "CG_W2029_END2_ETERNAL_CANVAS": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_END2_ETERNAL_CANVAS",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp?h=4df74968dc67",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp?h=4df74968dc67",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp",
       "contentHash": "4df74968dc67e6f2eeb0b5a929b7fd6939a00b3c07761a85827924bbdfecd87e",
       "bytes": 153676,
       "width": 1344,
@@ -2146,16 +1904,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END2_ETERNAL_CANVAS",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END2_ETERNAL_CANVAS)",
-      "thumbHash": "4df74968dc67e6f2eeb0b5a929b7fd6939a00b3c07761a85827924bbdfecd87e",
-      "thumbBytes": 153676
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END2_ETERNAL_CANVAS)"
     },
     "CG_W2029_END3_ER_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_END3_ER_SUNLIGHT",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END3_ER_SUNLIGHT.webp?h=5e38d38f9a0e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END3_ER_SUNLIGHT.webp?h=5e38d38f9a0e",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END3_ER_SUNLIGHT.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END3_ER_SUNLIGHT.webp",
       "contentHash": "5e38d38f9a0e9fef878a72d6e71253d5b0018223457d16154d6849e49107700c",
       "bytes": 198436,
       "width": 1344,
@@ -2163,16 +1919,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END3_ER_SUNLIGHT",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END3_ER_SUNLIGHT)",
-      "thumbHash": "5e38d38f9a0e9fef878a72d6e71253d5b0018223457d16154d6849e49107700c",
-      "thumbBytes": 198436
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END3_ER_SUNLIGHT)"
     },
     "CG_W2029_END4_HEALING_DESIGNER": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_END4_HEALING_DESIGNER",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp?h=58139051cc6a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp?h=58139051cc6a",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp",
       "contentHash": "58139051cc6a8720b99b422e47ca6fa7252623757a31a26d5e13b2ef0e2f9240",
       "bytes": 186330,
       "width": 1344,
@@ -2180,16 +1934,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END4_HEALING_DESIGNER",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END4_HEALING_DESIGNER)",
-      "thumbHash": "58139051cc6a8720b99b422e47ca6fa7252623757a31a26d5e13b2ef0e2f9240",
-      "thumbBytes": 186330
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END4_HEALING_DESIGNER)"
     },
     "CG_W2029_END5_TWO_DOORS_18F": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_END5_TWO_DOORS_18F",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END5_TWO_DOORS_18F.webp?h=afaaa9b72ebc",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END5_TWO_DOORS_18F.webp?h=afaaa9b72ebc",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END5_TWO_DOORS_18F.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END5_TWO_DOORS_18F.webp",
       "contentHash": "afaaa9b72ebc2b523c627818db7fdf9125d58db14d4da2b378b7d6b57b68d05f",
       "bytes": 89250,
       "width": 1344,
@@ -2197,16 +1949,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END5_TWO_DOORS_18F",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END5_TWO_DOORS_18F)",
-      "thumbHash": "afaaa9b72ebc2b523c627818db7fdf9125d58db14d4da2b378b7d6b57b68d05f",
-      "thumbBytes": 89250
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END5_TWO_DOORS_18F)"
     },
     "CG_W2029_02": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_02",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2214,16 +1964,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_03_BALCONY_PORTRAIT_SKETCH": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_03_BALCONY_PORTRAIT_SKETCH",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2231,16 +1979,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_03_MORNING_BALCONY_SUNLIGHT": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_03_MORNING_BALCONY_SUNLIGHT",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2248,16 +1994,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_05_CO_NAM_CHAU_SLEEP_SHOULDER": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_05_CO_NAM_CHAU_SLEEP_SHOULDER",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2265,16 +2009,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_06_A": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_06_A",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2282,16 +2024,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_06_B": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_06_B",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2299,16 +2039,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_06_THAM_DUC_MORNING_WALK": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_06_THAM_DUC_MORNING_WALK",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp?h=4df74968dc67",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp?h=4df74968dc67",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END2_ETERNAL_CANVAS.webp",
       "contentHash": "4df74968dc67e6f2eeb0b5a929b7fd6939a00b3c07761a85827924bbdfecd87e",
       "bytes": 153676,
       "width": 1344,
@@ -2316,16 +2054,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END2_ETERNAL_CANVAS",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END2_ETERNAL_CANVAS)",
-      "thumbHash": "4df74968dc67e6f2eeb0b5a929b7fd6939a00b3c07761a85827924bbdfecd87e",
-      "thumbBytes": 153676
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END2_ETERNAL_CANVAS)"
     },
     "CG_W2029_10A": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_10A",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2333,16 +2069,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_10B": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_10B",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2350,16 +2084,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_10C": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_10C",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2367,16 +2099,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_10D": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_10D",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2384,16 +2114,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_10E": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_10E",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp?h=0e45cc2af693",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_02_CANDLELIGHT_BANDAGING.webp",
       "contentHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
       "bytes": 123880,
       "width": 1344,
@@ -2401,16 +2129,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_02_CANDLELIGHT_BANDAGING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)",
-      "thumbHash": "0e45cc2af69380caadac635740d7c5c5db9a3ebb7afd24e3c0313aaddbc89bcc",
-      "thumbBytes": 123880
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_02_CANDLELIGHT_BANDAGING)"
     },
     "CG_W2029_HEALING_EXHIBITION_HALL": {
       "storyId": "w2_w2_029",
       "assetId": "CG_W2029_HEALING_EXHIBITION_HALL",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp?h=58139051cc6a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp?h=58139051cc6a",
+      "url": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/CG_W2029_END4_HEALING_DESIGNER.webp",
       "contentHash": "58139051cc6a8720b99b422e47ca6fa7252623757a31a26d5e13b2ef0e2f9240",
       "bytes": 186330,
       "width": 1344,
@@ -2418,16 +2144,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_029-CG_W2029_END4_HEALING_DESIGNER",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END4_HEALING_DESIGNER)",
-      "thumbHash": "58139051cc6a8720b99b422e47ca6fa7252623757a31a26d5e13b2ef0e2f9240",
-      "thumbBytes": 186330
+      "origin": "Pass 5.3 W2-029 bespoke single-plate CG (CG_W2029_END4_HEALING_DESIGNER)"
     },
     "co_nam_chau_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_neutral.webp?h=a996b5ad443b",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "a996b5ad443b346bf640f52f40b87e10fca4da88aabbfe1f657339db7ae078a7",
       "bytes": 53494,
       "width": 828,
@@ -2436,16 +2160,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau_warm": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_warm.webp?h=2b0b13172b38",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "2b0b13172b3876a7f7712934fbc9e526ec2a1ec6dad6e390b85f1a59ada038b5",
       "bytes": 53846,
       "width": 828,
@@ -2454,16 +2176,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau_cold": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_cold.webp?h=c5af270121f3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "c5af270121f35701d6d7ac112ced47d7632485343716a5776c7da7e9af15d0d6",
       "bytes": 53500,
       "width": 828,
@@ -2472,16 +2192,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau_angry": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_angry.webp?h=b5c1ba07f883",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "b5c1ba07f883ec95d5448b4a285bddf25b38d505368dd2b507406608b018156f",
       "bytes": 55932,
       "width": 828,
@@ -2490,16 +2208,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_shocked.webp?h=bb25d193d64e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "bb25d193d64e245d29a22efbbc06f1cdb865eb578c0a5bb443496bc85bf12afc",
       "bytes": 56242,
       "width": 828,
@@ -2508,16 +2224,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_vulnerable.webp?h=dc419fe548ff",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "dc419fe548ff9aed349a2b48eb0b2f07abf31c608c520ce886bc58b36e93236e",
       "bytes": 56554,
       "width": 828,
@@ -2526,16 +2240,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "co_nam_chau": {
       "storyId": "w2_w2_029",
       "assetId": "co_nam_chau",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_neutral.webp?h=a996b5ad443b",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp?h=100aed3aca8a",
+      "url": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/co_nam_chau_thumb.webp",
       "contentHash": "a996b5ad443b346bf640f52f40b87e10fca4da88aabbfe1f657339db7ae078a7",
       "bytes": 53494,
       "width": 828,
@@ -2544,16 +2256,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-co_nam_chau_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (co_nam_chau/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "100aed3aca8ab1ff802bc678e9fe8410f68b1bfc270481a52c5b58ca14d48b5a",
-      "thumbBytes": 14546
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_neutral.webp?h=35dcb80c50b3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "35dcb80c50b35f0bc1e04fd608a25085e0d7cd2fadab5ece3a9d0aa8ef8f1750",
       "bytes": 47992,
       "width": 828,
@@ -2562,16 +2272,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_warm": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_warm.webp?h=e8dcdb63b860",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "e8dcdb63b8601b44f38935347ac3d828b3047b82b5c6c8031813844af41acf60",
       "bytes": 48236,
       "width": 828,
@@ -2580,16 +2288,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_cold": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_cold.webp?h=537ba7d41a8c",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "537ba7d41a8c1e77b15145ca77aec20ae0993df2558a76364ca606e0714fd2cb",
       "bytes": 47550,
       "width": 828,
@@ -2598,16 +2304,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_angry": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_angry.webp?h=57d44e42e2c0",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "57d44e42e2c00c98cd2cfe8781d531bda864bbc92b4a24207eda953419184e15",
       "bytes": 48908,
       "width": 828,
@@ -2616,16 +2320,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_shocked.webp?h=03fb72025848",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "03fb72025848bfc3a0f80e85d12e1fecfa26276bc7faa005e3f1670e7837c3f9",
       "bytes": 49598,
       "width": 828,
@@ -2634,16 +2336,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_vulnerable.webp?h=b081bac1c9ae",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "b081bac1c9aeef07ae1a1760fc16e79f7beea5caf66c31e5ed8826cbe0c394c3",
       "bytes": 49696,
       "width": 828,
@@ -2652,16 +2352,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "tham_duc": {
       "storyId": "w2_w2_029",
       "assetId": "tham_duc",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_neutral.webp?h=35dcb80c50b3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp?h=d32fd18362d8",
+      "url": "static/assets/w2_pass5/w2_w2_029/tham_duc_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/tham_duc_thumb.webp",
       "contentHash": "35dcb80c50b35f0bc1e04fd608a25085e0d7cd2fadab5ece3a9d0aa8ef8f1750",
       "bytes": 47992,
       "width": 828,
@@ -2670,16 +2368,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-tham_duc_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (tham_duc/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "d32fd18362d8f36b6ed8b2ad7c01c6a77b8a6598bbce3c2b29b07626281d58a7",
-      "thumbBytes": 15660
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_neutral": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_neutral.webp?h=55833a4890b1",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "55833a4890b12b5f48be32aab921a1a9445f8d18461cde3e08375c2968b7ffef",
       "bytes": 54052,
       "width": 828,
@@ -2688,16 +2384,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_warm": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_warm.webp?h=5a89074d63f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "5a89074d63f8bc708775c44f1e4e1d16a70dea890d5b5831bcfe728b17ab3a2a",
       "bytes": 54622,
       "width": 828,
@@ -2706,16 +2400,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_cold": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_cold.webp?h=b22359884629",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "b223598846293af08e471fafefce9498729ddb09e26d9a1bc81a8f3cade13b4d",
       "bytes": 53708,
       "width": 828,
@@ -2724,16 +2416,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_angry": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_angry.webp?h=f7065d6513b4",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "f7065d6513b4ebc78836bc688388922b63e7d7679e245b28397ad51f1e42e769",
       "bytes": 54320,
       "width": 828,
@@ -2742,16 +2432,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_shocked": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_shocked.webp?h=1ae6d987bd45",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "1ae6d987bd45fe3d0e2d9b4309eb02a48bce884e68f083aca9ea460c1fe5bf2b",
       "bytes": 54088,
       "width": 828,
@@ -2760,16 +2448,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe_vulnerable": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_vulnerable.webp?h=8424a8776e75",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "8424a8776e7500132f3a4a7f240f1c689e852bc970fac4f967f2a8223060f7df",
       "bytes": 54888,
       "width": 828,
@@ -2778,16 +2464,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lam_khe": {
       "storyId": "w2_w2_029",
       "assetId": "lam_khe",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_neutral.webp?h=55833a4890b1",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp?h=42025c2f9c5e",
+      "url": "static/assets/w2_pass5/w2_w2_029/lam_khe_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_029/lam_khe_thumb.webp",
       "contentHash": "55833a4890b12b5f48be32aab921a1a9445f8d18461cde3e08375c2968b7ffef",
       "bytes": 54052,
       "width": 828,
@@ -2796,9 +2480,7 @@
       "rightsId": "rights-pass5-3-local-w2_w2_029-lam_khe_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 W2-029 sliced 6-in-1 expression (lam_khe/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "42025c2f9c5e4559024ea367c0fbdc2ce3d258710b2d644cd27e9a7db5b4f98b",
-      "thumbBytes": 15042
+      "expressionStatus": "FINAL_EXPRESSION"
     }
   },
   "entries": []

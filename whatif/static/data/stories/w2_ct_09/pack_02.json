@@ -14171,18 +14171,9 @@
                   "brief": "",
                   "coinCost": 0,
                   "unlockCgId": null,
-                  "statDeltas": {
-                    "Merchant_Reputation": 6,
-                    "Treasury_Capital": 5
-                  },
+                  "statDeltas": {},
                   "relDeltas": {},
-                  "setFlags": {
-                    "ACT2_CAPITAL_TONGBAO_ESTABLISHED": true,
-                    "ACT2_HONGMEN_BANQUET_CRUSHED": true,
-                    "ACT2_THUONG_UNG_PAST_REVEALED": true,
-                    "ACT2_SU_MANOR_AND_MINE_SEIZED": true,
-                    "ACT2_WAR_TREASURY_SUMMONS": true
-                  },
+                  "setFlags": {},
                   "conditions": null,
                   "outcomeNodeIds": [
                     "ch29.s05.n008"
@@ -14196,21 +14187,9 @@
                   "brief": "",
                   "coinCost": 0,
                   "unlockCgId": null,
-                  "statDeltas": {
-                    "Exoneration_Ledger": 6
-                  },
-                  "relDeltas": {
-                    "ta_can_ngon": {
-                      "Trust": 5
-                    }
-                  },
-                  "setFlags": {
-                    "ACT2_CAPITAL_TONGBAO_ESTABLISHED": true,
-                    "ACT2_HONGMEN_BANQUET_CRUSHED": true,
-                    "ACT2_THUONG_UNG_PAST_REVEALED": true,
-                    "ACT2_SU_MANOR_AND_MINE_SEIZED": true,
-                    "ACT2_WAR_TREASURY_SUMMONS": true
-                  },
+                  "statDeltas": {},
+                  "relDeltas": {},
+                  "setFlags": {},
                   "conditions": null,
                   "outcomeNodeIds": [
                     "ch29.s05.n009"
@@ -14224,21 +14203,16 @@
                   "brief": "",
                   "coinCost": 0,
                   "unlockCgId": null,
-                  "statDeltas": {
-                    "Exoneration_Ledger": 6,
-                    "Merchant_Reputation": 5
-                  },
+                  "statDeltas": {},
                   "relDeltas": {},
-                  "setFlags": {
-                    "ACT2_CAPITAL_TONGBAO_ESTABLISHED": true,
-                    "ACT2_HONGMEN_BANQUET_CRUSHED": true,
-                    "ACT2_THUONG_UNG_PAST_REVEALED": true,
-                    "ACT2_SU_MANOR_AND_MINE_SEIZED": true,
-                    "ACT2_WAR_TREASURY_SUMMONS": true
-                  },
+                  "setFlags": {},
                   "conditions": null,
                   "outcomeNodeIds": [
-                    "ch29.s05.n010"
+                    "ch29.s05.n010",
+                    "ch29.s05.n011",
+                    "ch29.s05.n012",
+                    "ch29.s05.n013",
+                    "ch29.s05.n014"
                   ],
                   "nextNodeId": null
                 }
@@ -14246,13 +14220,7 @@
               "conditions": null,
               "statDeltas": {},
               "relDeltas": {},
-              "setFlags": {
-                "ACT2_CAPITAL_TONGBAO_ESTABLISHED": true,
-                "ACT2_HONGMEN_BANQUET_CRUSHED": true,
-                "ACT2_THUONG_UNG_PAST_REVEALED": true,
-                "ACT2_SU_MANOR_AND_MINE_SEIZED": true,
-                "ACT2_WAR_TREASURY_SUMMONS": true
-              },
+              "setFlags": [],
               "nextNodeId": null
             },
             {
@@ -14328,33 +14296,12 @@
               "nextNodeId": null
             },
             {
-              "nodeId": "ch29.s05.n011",
-              "chapter": 29,
-              "sceneId": "ch29.s05",
-              "type": "narration",
-              "speakerId": null,
-              "text": "",
-              "bgId": "BG_CT09_33_IMPERIAL_PALACE_SNOW_SUMMONS",
-              "bgmId": "BGM_CT09_ACT2_FINALE_IMPERIAL_GAMBIT",
-              "cgId": null,
-              "sfxId": null,
-              "spriteExpression": "vulnerable",
-              "choices": [],
-              "conditions": {
-                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
-              },
-              "statDeltas": {},
-              "relDeltas": {},
-              "setFlags": {},
-              "nextNodeId": null
-            },
-            {
               "nodeId": "ch29.s05.n012",
               "chapter": 29,
               "sceneId": "ch29.s05",
               "type": "narration",
               "speakerId": null,
-              "text": "",
+              "text": "Cờ cốt truyện chính đã mở khóa: ACT2_CAPITAL_TONGBAO_ESTABLISHED (Tiến vào Kinh Thành & khai mở Thông Bảo Tiền Trang áp đảo Đông Thị), ACT2_HONGMEN_BANQUET_CRUSHED (Đập tan bẫy ngân phiếu giả & áp chế cha con Tần Quốc Công ngay tại tiệc Hồng Môn), ACT2_THUONG_UNG_PAST_REVEALED (Hé lộ thân phận cựu Bách Hộ Cẩm Y Vệ Lục Ưng & nhận Biên Bản Kiểm Kho Gốc 5 năm trước), ACT2_SU_MANOR_AND_MINE_SEIZED (Giăng bẫy tài chính đoạt lại hoàn toàn Tô Phủ & bằng chứng Mỏ Sắt Lậu Vân Châu), ACT2_WAR_TREASURY_SUMMONS (Chiến sự Bắc Cương bùng nổ làm lộ Quốc Khố trống rỗng, Hoàng Đế triệu kiến khẩn cấp MC & Tạ Cẩn Ngôn trong đêm).",
               "bgId": "BG_CT09_33_IMPERIAL_PALACE_SNOW_SUMMONS",
               "bgmId": "BGM_CT09_ACT2_FINALE_IMPERIAL_GAMBIT",
               "cgId": null,
@@ -14362,11 +14309,14 @@
               "spriteExpression": "neutral",
               "choices": [],
               "conditions": {
-                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+                "branchOf": {
+                  "choiceId": "ch29.s05.n007",
+                  "optionId": "ch29.s05.n007.c_c"
+                }
               },
               "statDeltas": {},
               "relDeltas": {},
-              "setFlags": {},
+              "setFlags": [],
               "nextNodeId": null
             },
             {
@@ -14375,7 +14325,7 @@
               "sceneId": "ch29.s05",
               "type": "narration",
               "speakerId": null,
-              "text": "",
+              "text": "CG đã mở khóa trong cụm chương 25–29: & (Chương 29 - Bước lên bậc thềm Dưỡng Tâm Điện giữa đêm tuyết Phong Hỏa Đài).",
               "bgId": "BG_CT09_33_IMPERIAL_PALACE_SNOW_SUMMONS",
               "bgmId": "BGM_CT09_ACT2_FINALE_IMPERIAL_GAMBIT",
               "cgId": null,
@@ -14383,11 +14333,14 @@
               "spriteExpression": "vulnerable",
               "choices": [],
               "conditions": {
-                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+                "branchOf": {
+                  "choiceId": "ch29.s05.n007",
+                  "optionId": "ch29.s05.n007.c_c"
+                }
               },
               "statDeltas": {},
               "relDeltas": {},
-              "setFlags": {},
+              "setFlags": [],
               "nextNodeId": null
             },
             {
@@ -14396,7 +14349,7 @@
               "sceneId": "ch29.s05",
               "type": "narration",
               "speakerId": null,
-              "text": "",
+              "text": "Nhá hàng Hồi 3 (Chặng Kết - Bàn Tính Định Giang Sơn & Đỉnh Vinh Quang Thương Khố): Bên trong Dưỡng Tâm Điện đêm tuyết, cuộc đàm phán trực diện với bậc Đế Vương đa nghi sẽ diễn ra khốc liệt nhường nào? Khi Tần Quốc Công bị dồn vào bước đường cùng cấu kết tàn quân Cẩm Y Vệ của Triệu Khuông mưu đồ đốt kho cướp lương trên tuyến đường ra Nhạn Môn Quan, bạn sẽ cùng Tạ Cẩn Ngôn, Mộ Dung Sách, Thương Ưng xoay chuyển càn khôn ra sao để chạm tới ngôi vị Thiên Hạ Đệ Nhất Hoàng Thương và mở khóa 6 Ending rực rỡ nhất?",
               "bgId": "BG_CT09_33_IMPERIAL_PALACE_SNOW_SUMMONS",
               "bgmId": "BGM_CT09_ACT2_FINALE_IMPERIAL_GAMBIT",
               "cgId": null,
@@ -14404,11 +14357,14 @@
               "spriteExpression": "vulnerable",
               "choices": [],
               "conditions": {
-                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+                "branchOf": {
+                  "choiceId": "ch29.s05.n007",
+                  "optionId": "ch29.s05.n007.c_c"
+                }
               },
               "statDeltas": {},
               "relDeltas": {},
-              "setFlags": {},
+              "setFlags": [],
               "nextNodeId": null
             }
           ]

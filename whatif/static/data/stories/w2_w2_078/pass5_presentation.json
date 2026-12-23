@@ -3,15 +3,15 @@
   "synthetic": false,
   "storyId": "w2_w2_078",
   "version": "p5-3-078-director-v1",
-  "generatedAtTZ": "2026-12-23T13:57:29+08:00",
+  "generatedAtTZ": "2026-12-23T04:08:08+08:00",
   "mcPresetSource": "w2_s05",
   "assets": {
     "MC_F01": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp?h=cf97983c35d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "cf97983c35d3229fe666344b0ccbf3b51ebaaf0e3ba39ea52dd97583f77f8a2b",
       "bytes": 60724,
       "width": 828,
@@ -20,16 +20,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F01_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp?h=cf97983c35d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "cf97983c35d3229fe666344b0ccbf3b51ebaaf0e3ba39ea52dd97583f77f8a2b",
       "bytes": 60724,
       "width": 828,
@@ -38,16 +36,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F01_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_warm.webp?h=ea3c50502b3c",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "ea3c50502b3ca06a25c1231902460117218dc1e88b68636e881d597eca7e9651",
       "bytes": 63140,
       "width": 828,
@@ -56,16 +52,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_WARM",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_WARM"
     },
     "MC_F01_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp?h=c539ea00a8e4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "c539ea00a8e43abe591d6d12e4f36f681a2dc4b439ac8d393d3e5047cc15fff3",
       "bytes": 61112,
       "width": 828,
@@ -74,16 +68,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_COLD",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_COLD"
     },
     "MC_F01_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp?h=c539ea00a8e4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "c539ea00a8e43abe591d6d12e4f36f681a2dc4b439ac8d393d3e5047cc15fff3",
       "bytes": 61112,
       "width": 828,
@@ -92,16 +84,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F01_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_shocked.webp?h=38169ee8c194",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "38169ee8c1941c531bf8cd2adaf5e9c90b3b29b44f5896dfd9352133ee9f0ba1",
       "bytes": 61250,
       "width": 828,
@@ -110,16 +100,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_SHOCKED",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_SHOCKED"
     },
     "MC_F01_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F01_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F01_vulnerable.webp?h=69445e9552ab",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp?h=9b56fffcd230",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F01_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F01_thumb.webp",
       "contentHash": "69445e9552abe65e3d9af113962c68accbbcd208bde24d51027471ed78a01c6b",
       "bytes": 61454,
       "width": 828,
@@ -128,16 +116,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_VULNERABLE",
-      "thumbHash": "9b56fffcd230c1485dd842a683863c3b21b5c1ed9050ae5b00a1c0eb39862e90",
-      "thumbBytes": 11060
+      "expressionStatus": "FINAL_VULNERABLE"
     },
     "MC_F02": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -146,16 +132,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F02_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -164,16 +148,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F02_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -182,16 +164,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -200,16 +180,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -218,16 +196,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -236,16 +212,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F02_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F02_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp?h=b83160220a49",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp?h=323dc6d8d04c",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F02_thumb.webp",
       "contentHash": "b83160220a49a7236bdee8f396566019b594318d7e69dae6b8d06174eab338e7",
       "bytes": 82240,
       "width": 828,
@@ -254,16 +228,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "323dc6d8d04c6139bc70c832733edf8f8aad65dc091b03157a8618a31a266599",
-      "thumbBytes": 13180
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -272,16 +244,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F03_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -290,16 +260,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F03_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -308,16 +276,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -326,16 +292,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -344,16 +308,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -362,16 +324,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F03_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F03_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp?h=62381b359c68",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp?h=f7b9d557c7a9",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F03_thumb.webp",
       "contentHash": "62381b359c68c8a835198fe4e30f0bdda8459ccd607573f02cdb46efd323be15",
       "bytes": 76694,
       "width": 828,
@@ -380,16 +340,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "f7b9d557c7a96375e395f44f0dd0e240836ffbc42d753e0c693e829365d6f67b",
-      "thumbBytes": 12866
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -398,16 +356,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F04_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -416,16 +372,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_F04_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -434,16 +388,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -452,16 +404,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -470,16 +420,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -488,16 +436,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_F04_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_F04_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp?h=6bb7dfd294e1",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp?h=64426f807757",
+      "url": "static/assets/w2_pass5/w2_s05/MC_F04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_F04_thumb.webp",
       "contentHash": "6bb7dfd294e1abe9d9bfcd0fabb80245d45d769d5fef67e6dd98cbd5fa297245",
       "bytes": 56592,
       "width": 828,
@@ -506,16 +452,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_F04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "64426f80775798c63ed151e3d03f7166340b05c343b960e4f178a5e9db7fe18d",
-      "thumbBytes": 11364
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -524,16 +468,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M01_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -542,16 +484,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M01_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -560,16 +500,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -578,16 +516,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -596,16 +532,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -614,16 +548,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M01_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M01_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp?h=017e889727f8",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp?h=d27bb8644e56",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M01_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M01_thumb.webp",
       "contentHash": "017e889727f8896127b1e321ed44fd70cb6c73f271f030ebdeb1ad4e31e5b229",
       "bytes": 53780,
       "width": 828,
@@ -632,16 +564,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M01",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "d27bb8644e56085d23567c34a0bce40636726841a9b15a207525a00411c2ff93",
-      "thumbBytes": 11006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -650,16 +580,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M02_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -668,16 +596,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M02_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -686,16 +612,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -704,16 +628,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -722,16 +644,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -740,16 +660,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M02_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M02_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp?h=41b810d3e5a4",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp?h=404fdb330510",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M02_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M02_thumb.webp",
       "contentHash": "41b810d3e5a4c63cd023e0c8fbab48e299f3d16aed5fc04d9c47308033681033",
       "bytes": 59588,
       "width": 828,
@@ -758,16 +676,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M02",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "404fdb330510f5076b04a37f414d7ac4ae680bdca11cab7145af34bbb94601d2",
-      "thumbBytes": 10778
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -776,16 +692,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M03_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -794,16 +708,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M03_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -812,16 +724,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -830,16 +740,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -848,16 +756,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -866,16 +772,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M03_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M03_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp?h=7970f01321e9",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp?h=b1e1ffebc2ef",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M03_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M03_thumb.webp",
       "contentHash": "7970f01321e9c67554a08d15e76658669118118fa636f753c339714309ba381e",
       "bytes": 64980,
       "width": 828,
@@ -884,16 +788,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M03",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b1e1ffebc2ef3e5d7c522d7e89e66b223fe75d2b4469b538fe10c88b049e3ab8",
-      "thumbBytes": 12006
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -902,16 +804,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M04_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_neutral",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -920,16 +820,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "FINAL_NEUTRAL",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "FINAL_NEUTRAL"
     },
     "MC_M04_warm": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_warm",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -938,16 +836,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_cold": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_cold",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -956,16 +852,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_angry": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_angry",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -974,16 +868,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_shocked",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -992,16 +884,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "MC_M04_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "MC_M04_vulnerable",
       "type": "mc",
-      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp?h=aaa8cc04a879",
-      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp?h=b99cb498d843",
+      "url": "static/assets/w2_pass5/w2_s05/MC_M04_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_s05/MC_M04_thumb.webp",
       "contentHash": "aaa8cc04a879b37588b17b746b3e6b49145b5f5d6fd63fbfdd32cc7817e2a658",
       "bytes": 92402,
       "width": 828,
@@ -1010,16 +900,14 @@
       "rightsId": "rights-pass5-1-local-w2_s05-MC_M04",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.1 S05 character cutout (flood-keyed, visually inspected)",
-      "expressionStatus": "MAPPED_VERIFIED_EXPR",
-      "thumbHash": "b99cb498d843de819cd4d0afa2562d87b066193e6bcae5864bef9b3ef0e1fd92",
-      "thumbBytes": 14266
+      "expressionStatus": "MAPPED_VERIFIED_EXPR"
     },
     "COVER": {
       "storyId": "w2_w2_078",
       "assetId": "COVER",
       "type": "cover",
-      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
+      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
       "contentHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
       "bytes": 150766,
       "width": 1344,
@@ -1027,18 +915,15 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-COVER",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 face-locked cover",
-      "thumbHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
-      "thumbBytes": 150766
+      "origin": "Pass 5.3 w2_w2_078 face-locked cover"
     },
     "COVER_W2": {
       "storyId": "w2_w2_078",
       "assetId": "COVER_W2",
-      "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
+      "type": "cover",
+      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
       "contentHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
-      "thumbHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
       "bytes": 150766,
       "width": 1344,
       "height": 756,
@@ -1050,11 +935,10 @@
     "COVER_S03": {
       "storyId": "w2_w2_078",
       "assetId": "COVER_S03",
-      "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp?h=6a6554bdfe2f",
+      "type": "cover",
+      "url": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/COVER.webp",
       "contentHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
-      "thumbHash": "6a6554bdfe2fafcfb9f7d2f67bdf2af5e86f99a35f35d4704ef1f235095f7ec8",
       "bytes": 150766,
       "width": 1344,
       "height": 756,
@@ -1067,8 +951,8 @@
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1076,16 +960,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_02": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_02",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1093,16 +975,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "BG_W2078_03": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_03",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1110,16 +990,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "BG_W2078_04": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_04",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1127,16 +1005,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_05_FROZEN_TAIL_CAR_DOOR": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1144,16 +1020,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "CG_W2078_02": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_02",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -1161,16 +1035,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_04": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_04",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_04.webp?h=508b8baa6769",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_04.webp?h=508b8baa6769",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_04.webp",
       "contentHash": "508b8baa67690b6e8145340c5f4b5c51f5eef9254d88d33f44d40040e22d83fe",
       "bytes": 180338,
       "width": 1344,
@@ -1178,16 +1050,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_04)",
-      "thumbHash": "508b8baa67690b6e8145340c5f4b5c51f5eef9254d88d33f44d40040e22d83fe",
-      "thumbBytes": 180338
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_04)"
     },
     "CG_W2078_SECRET_ORDER": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_SECRET_ORDER",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_SECRET_ORDER.webp?h=365b0fc10476",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_SECRET_ORDER.webp?h=365b0fc10476",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_SECRET_ORDER.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_SECRET_ORDER.webp",
       "contentHash": "365b0fc10476f7dd6edb4a88b401fec6e8ce9791787d289f5027847d4b9d7c38",
       "bytes": 160504,
       "width": 1344,
@@ -1195,16 +1065,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_SECRET_ORDER",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_SECRET_ORDER)",
-      "thumbHash": "365b0fc10476f7dd6edb4a88b401fec6e8ce9791787d289f5027847d4b9d7c38",
-      "thumbBytes": 160504
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_SECRET_ORDER)"
     },
     "CG_W2078_TAIL_UPRISING": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_TAIL_UPRISING",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_TAIL_UPRISING.webp?h=9a54f93366a3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_TAIL_UPRISING.webp?h=9a54f93366a3",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_TAIL_UPRISING.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_TAIL_UPRISING.webp",
       "contentHash": "9a54f93366a3e7ee05b72a6efd1b09c367683b5a54b30591f65427cf3af3a783",
       "bytes": 220732,
       "width": 1344,
@@ -1212,16 +1080,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_TAIL_UPRISING",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_TAIL_UPRISING)",
-      "thumbHash": "9a54f93366a3e7ee05b72a6efd1b09c367683b5a54b30591f65427cf3af3a783",
-      "thumbBytes": 220732
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_TAIL_UPRISING)"
     },
     "CG_W2_W2_078_END1": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2_W2_078_END1",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END1.webp?h=67c05304135a",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END1.webp?h=67c05304135a",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END1.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END1.webp",
       "contentHash": "67c05304135ac51d1dc229bc4563efe219e281405f345c06c8ac208ae07f517f",
       "bytes": 185794,
       "width": 1344,
@@ -1229,16 +1095,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2_W2_078_END1",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END1)",
-      "thumbHash": "67c05304135ac51d1dc229bc4563efe219e281405f345c06c8ac208ae07f517f",
-      "thumbBytes": 185794
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END1)"
     },
     "CG_W2_W2_078_END2": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2_W2_078_END2",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END2.webp?h=4aa5385799ee",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END2.webp?h=4aa5385799ee",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END2.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END2.webp",
       "contentHash": "4aa5385799eef700e9518bd57d50a9e996e39c363edfd4977af7cf845cd34a73",
       "bytes": 169504,
       "width": 1344,
@@ -1246,16 +1110,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2_W2_078_END2",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END2)",
-      "thumbHash": "4aa5385799eef700e9518bd57d50a9e996e39c363edfd4977af7cf845cd34a73",
-      "thumbBytes": 169504
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END2)"
     },
     "CG_W2_W2_078_END3": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2_W2_078_END3",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END3.webp?h=ebf8e464647d",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END3.webp?h=ebf8e464647d",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END3.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END3.webp",
       "contentHash": "ebf8e464647d0d8d81e2c72eb17e18ae93c96c21d8f2cacb8a74b1bc99341b50",
       "bytes": 212942,
       "width": 1344,
@@ -1263,16 +1125,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2_W2_078_END3",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END3)",
-      "thumbHash": "ebf8e464647d0d8d81e2c72eb17e18ae93c96c21d8f2cacb8a74b1bc99341b50",
-      "thumbBytes": 212942
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END3)"
     },
     "CG_W2_W2_078_END4": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2_W2_078_END4",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END4.webp?h=cd31e3112317",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END4.webp?h=cd31e3112317",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END4.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END4.webp",
       "contentHash": "cd31e31123175a2cba3db68d9090f0facfcbd10514dbb68bd3857d3a25783a84",
       "bytes": 191168,
       "width": 1344,
@@ -1280,16 +1140,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2_W2_078_END4",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END4)",
-      "thumbHash": "cd31e31123175a2cba3db68d9090f0facfcbd10514dbb68bd3857d3a25783a84",
-      "thumbBytes": 191168
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END4)"
     },
     "CG_W2_W2_078_END5": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2_W2_078_END5",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END5.webp?h=ee1d0e6744e4",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END5.webp?h=ee1d0e6744e4",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END5.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2_W2_078_END5.webp",
       "contentHash": "ee1d0e6744e46350bf3e6e5acf001144ec85a96ba6b9e867d70a6aaf635666ce",
       "bytes": 207928,
       "width": 1344,
@@ -1297,16 +1155,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2_W2_078_END5",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END5)",
-      "thumbHash": "ee1d0e6744e46350bf3e6e5acf001144ec85a96ba6b9e867d70a6aaf635666ce",
-      "thumbBytes": 207928
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2_W2_078_END5)"
     },
     "BG_BLACK_FADE": {
       "storyId": "w2_w2_078",
       "assetId": "BG_BLACK_FADE",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1314,16 +1170,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_CUA_SO_QUAN_SAT_TAU_TUYET_01": {
       "storyId": "w2_w2_078",
       "assetId": "BG_CUA_SO_QUAN_SAT_TAU_TUYET_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1331,16 +1185,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_TOA_HOC_VIEN_TAU_BOC_THEP_01": {
       "storyId": "w2_w2_078",
       "assetId": "BG_TOA_HOC_VIEN_TAU_BOC_THEP_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1348,16 +1200,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_TOA_LUU_TRU_KHO_LANH_01": {
       "storyId": "w2_w2_078",
       "assetId": "BG_TOA_LUU_TRU_KHO_LANH_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1365,16 +1215,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_TOA_NHA_KINH_TAU_BOC_THEP_01": {
       "storyId": "w2_w2_078",
       "assetId": "BG_TOA_NHA_KINH_TAU_BOC_THEP_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1382,16 +1230,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_06_SUPPLY_CAR_STORAGE": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_06_SUPPLY_CAR_STORAGE",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1399,16 +1245,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_07_WATER_FILTRATION_CAR": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_07_WATER_FILTRATION_CAR",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1416,16 +1260,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_08_ARMORED_CORRIDOR_BATTLE": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_08_ARMORED_CORRIDOR_BATTLE",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1433,16 +1275,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_09": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_09",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1450,16 +1290,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_10": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_10",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1467,16 +1305,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_11": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_11",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1484,16 +1320,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "BG_W2078_12": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_12",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1501,16 +1335,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "BG_W2078_13_ARMORED_TRAIN_FIRST_CLASS": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_13_ARMORED_TRAIN_FIRST_CLASS",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1518,16 +1350,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_14_LUXURY_DINING_CAR": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_14_LUXURY_DINING_CAR",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1535,16 +1365,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_15_ENGINE_ROOM_STEAM": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_15_ENGINE_ROOM_STEAM",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1552,16 +1380,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_16_ENGINEER_OFFICE_NIGHT": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_16_ENGINEER_OFFICE_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1569,16 +1395,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "BG_W2078_AVALANCHE_DECOUPLING": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_AVALANCHE_DECOUPLING",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1586,16 +1410,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "BG_W2078_BLIZZARD_TRAIN_CORRIDOR": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_BLIZZARD_TRAIN_CORRIDOR",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1603,16 +1425,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "BG_W2078_BOILER_ROOM_NIGHT": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_BOILER_ROOM_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1620,16 +1440,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_CENTRAL_CAR_ASSEMBLY": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_CENTRAL_CAR_ASSEMBLY",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1637,16 +1455,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_DAWN_SNOW_HORIZON": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_DAWN_SNOW_HORIZON",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1654,16 +1470,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "BG_W2078_ENGINE_COOLING_CORRIDOR_RED_STEAM": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_ENGINE_COOLING_CORRIDOR_RED_STEAM",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1671,16 +1485,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_ENGINE_CORE_COOLING_REPAIR_PANEL": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_ENGINE_CORE_COOLING_REPAIR_PANEL",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1688,16 +1500,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_FIRST_CLASS_ARCHIVE_COLD": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_FIRST_CLASS_ARCHIVE_COLD",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1705,16 +1515,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "BG_W2078_FREEZER_CAR_BATTLE": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_FREEZER_CAR_BATTLE",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1722,16 +1530,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_FROZEN_TRAIN_CAR_ROOF_BLIZZARD": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_FROZEN_TRAIN_CAR_ROOF_BLIZZARD",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1739,16 +1545,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_LOCOMOTIVE_HEAD_CABIN": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_LOCOMOTIVE_HEAD_CABIN",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1756,16 +1560,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "BG_W2078_PERPETUAL_ENGINE_CORE_RED_OVERLOAD": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_PERPETUAL_ENGINE_CORE_RED_OVERLOAD",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1773,16 +1575,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "BG_W2078_TRAIN_COUPLING_BLIZZARD": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_TRAIN_COUPLING_BLIZZARD",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1790,16 +1590,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2078_TRAIN_MAP_CAR_NIGHT": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2078_TRAIN_MAP_CAR_NIGHT",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1807,16 +1605,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "BG_W2_078_01": {
       "storyId": "w2_w2_078",
       "assetId": "BG_W2_078_01",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1824,16 +1620,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "Bu_ng_l_i___u_t_u_b_c_th_p": {
       "storyId": "w2_w2_078",
       "assetId": "Bu_ng_l_i___u_t_u_b_c_th_p",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1841,16 +1635,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "Bu_ng_l_i___u_t_u_b_c_th_p_n_ng_c_p": {
       "storyId": "w2_w2_078",
       "assetId": "Bu_ng_l_i___u_t_u_b_c_th_p_n_ng_c_p",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp?h=6936a2fa6da8",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_02.webp",
       "contentHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
       "bytes": 131526,
       "width": 1344,
@@ -1858,16 +1650,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)",
-      "thumbHash": "6936a2fa6da85b7c7ca558f268a4e9a2be12fc0ff81b96c094ae26e38f94eae9",
-      "thumbBytes": 131526
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_02)"
     },
     "C_a_h_m_xuy_n_n_i_d_n_v_o_Thung_L_ng_N_ng__m": {
       "storyId": "w2_w2_078",
       "assetId": "C_a_h_m_xuy_n_n_i_d_n_v_o_Thung_L_ng_N_ng__m",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1875,16 +1665,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "Khe_n_i_b_ng_t_i_t_m": {
       "storyId": "w2_w2_078",
       "assetId": "Khe_n_i_b_ng_t_i_t_m",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1892,16 +1680,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "Khu_tr_i_ch_nh_c_nh__o_n_t_u_b_c_th_p_l_c_ho_ng_h_n": {
       "storyId": "w2_w2_078",
       "assetId": "Khu_tr_i_ch_nh_c_nh__o_n_t_u_b_c_th_p_l_c_ho_ng_h_n",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp?h=e947f78b6152",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_01.webp",
       "contentHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
       "bytes": 206080,
       "width": 1344,
@@ -1909,16 +1695,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_01",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)",
-      "thumbHash": "e947f78b61529a3da896a554c7385bd03c23c97afd26619d97a8372af9b74811",
-      "thumbBytes": 206080
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_01)"
     },
     "Khu_v__n_rau_xanh_m__t_c_nh_toa_t_u_c_____ng_ng_ch_y": {
       "storyId": "w2_w2_078",
       "assetId": "Khu_v__n_rau_xanh_m__t_c_nh_toa_t_u_c_____ng_ng_ch_y",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp?h=201d5f51d259",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_05_FROZEN_TAIL_CAR_DOOR.webp",
       "contentHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
       "bytes": 181554,
       "width": 1344,
@@ -1926,16 +1710,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_05_FROZEN_TAIL_CAR_DOOR",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)",
-      "thumbHash": "201d5f51d259eef85b76ebbb9ac0e49c0d5c9c6c668a97bca20e33d9b63ef697",
-      "thumbBytes": 181554
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_05_FROZEN_TAIL_CAR_DOOR)"
     },
     "Ng_i_nh__g__hai_t_ng_b_n_b__su_i_n__c_n_ng_trong_Thung_L_ng_N_ng__m": {
       "storyId": "w2_w2_078",
       "assetId": "Ng_i_nh__g__hai_t_ng_b_n_b__su_i_n__c_n_ng_trong_Thung_L_ng_N_ng__m",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1943,16 +1725,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "Nh__m_y_N_ng_l__ng___a_nhi_t_Thung_L_ng_Xanh": {
       "storyId": "w2_w2_078",
       "assetId": "Nh__m_y_N_ng_l__ng___a_nhi_t_Thung_L_ng_Xanh",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1960,16 +1740,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "Tr_m_b__ghi____ng_s_t_c__b__tuy_t_ph__m_t_n_a": {
       "storyId": "w2_w2_078",
       "assetId": "Tr_m_b__ghi____ng_s_t_c__b__tuy_t_ph__m_t_n_a",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp?h=041bc48839cd",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_03.webp",
       "contentHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
       "bytes": 197608,
       "width": 1344,
@@ -1977,16 +1755,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_03",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)",
-      "thumbHash": "041bc48839cd5d5ab7681855f1ede524c7de32f2b162b99a7b0b5575a58d6e65",
-      "thumbBytes": 197608
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_03)"
     },
     "i_quan_s_t_tr_n_s__n___i_xanh_nh_n_xu_ng_to_n_c_nh_Thung_L_ng_N_ng__m_v___o_n_t_u_b_c_th_p": {
       "storyId": "w2_w2_078",
       "assetId": "i_quan_s_t_tr_n_s__n___i_xanh_nh_n_xu_ng_to_n_c_nh_Thung_L_ng_N_ng__m_v___o_n_t_u_b_c_th_p",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -1994,16 +1770,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "ng_ray_xuy_n_n_i_m_i____c_d_n_s_ch_tuy_t": {
       "storyId": "w2_w2_078",
       "assetId": "ng_ray_xuy_n_n_i_m_i____c_d_n_s_ch_tuy_t",
       "type": "bg",
-      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp?h=fd765adff6d3",
+      "url": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/BG_W2078_04.webp",
       "contentHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
       "bytes": 210092,
       "width": 1344,
@@ -2011,16 +1785,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-BG_W2078_04",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)",
-      "thumbHash": "fd765adff6d3e8400792ee2ca8a77a08af5fa35ff13c08b918184a1286c8cabf",
-      "thumbBytes": 210092
+      "origin": "Pass 5.3 w2_w2_078 bespoke BG (BG_W2078_04)"
     },
     "CG_W2078_02_ACADEMY_FAKE_DATA": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_02_ACADEMY_FAKE_DATA",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2028,16 +1800,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_03": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_03",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2045,16 +1815,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_03_MELTING_SUNLIGHT_WINDOW": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_03_MELTING_SUNLIGHT_WINDOW",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2062,16 +1830,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_05": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_05",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2079,16 +1845,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_06": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_06",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2096,16 +1860,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_07": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_07",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2113,16 +1875,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_08": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_08",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2130,16 +1890,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_09": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_09",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2147,16 +1905,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_10": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_10",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2164,16 +1920,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_11": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_11",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2181,16 +1935,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_12": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_12",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2198,16 +1950,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_13": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_13",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2215,16 +1965,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_16_ENGINE_ROOM_PACT": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_16_ENGINE_ROOM_PACT",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2232,16 +1980,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_BLIZZARD_COUPLING_SAVED": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_BLIZZARD_COUPLING_SAVED",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2249,16 +1995,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_FREEZER_FIGHT_TEAM": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_FREEZER_FIGHT_TEAM",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2266,16 +2010,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_PERPETUAL_ENGINE_DUEL": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_PERPETUAL_ENGINE_DUEL",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2283,16 +2025,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_TA_FENG_LANH_MAC_ALLIANCE": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_TA_FENG_LANH_MAC_ALLIANCE",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2300,16 +2040,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "CG_W2078_WARM_LAND_MAP_REVEAL": {
       "storyId": "w2_w2_078",
       "assetId": "CG_W2078_WARM_LAND_MAP_REVEAL",
       "type": "cg",
-      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp?h=2cd13c86132f",
+      "url": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/CG_W2078_02.webp",
       "contentHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
       "bytes": 191822,
       "width": 1344,
@@ -2317,16 +2055,14 @@
       "mime": "image/webp",
       "rightsId": "rights-pass5-3-local-w2_w2_078-CG_W2078_02",
       "rightsStatus": "VERIFIED",
-      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)",
-      "thumbHash": "2cd13c86132f43b2669226339758f8a1ad4b0aa26517dd892a6de33f855f2b27",
-      "thumbBytes": 191822
+      "origin": "Pass 5.3 w2_w2_078 bespoke CG (CG_W2078_02)"
     },
     "bach_vi_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_neutral.webp?h=fee0728705d1",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "fee0728705d1ae6cf56f56cc542fbe0539e24913e82b5b7dbd61f0996c2b3e99",
       "bytes": 57956,
       "width": 828,
@@ -2335,16 +2071,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi_warm": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_warm.webp?h=0b7dd8f34deb",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "0b7dd8f34debcb11f61eddecc4b141b2add3d20d08fb2bad1528be36c1b2da0f",
       "bytes": 57980,
       "width": 828,
@@ -2353,16 +2087,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi_cold": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_cold.webp?h=c3c389df075d",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "c3c389df075dc0f6aa115e35a8e23d6519fdea11419c0a5bf70af294107d57e6",
       "bytes": 57700,
       "width": 828,
@@ -2371,16 +2103,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi_angry": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_angry.webp?h=cd32e2cedf4e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "cd32e2cedf4eeddb506f1a519ed5d742e95f1a65106ea2d95825f3d968afe228",
       "bytes": 59206,
       "width": 828,
@@ -2389,16 +2119,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_shocked.webp?h=4146d7be314f",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "4146d7be314f5cd71a71e306bbfd9e6f6337a69487318857b3f8a41dd32f4ff3",
       "bytes": 58958,
       "width": 828,
@@ -2407,16 +2135,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_vulnerable.webp?h=10373224a692",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "10373224a6929f28de257283ef96d614c32fe54cb4ce562887f139b42e10f6f7",
       "bytes": 58944,
       "width": 828,
@@ -2425,16 +2151,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "bach_vi": {
       "storyId": "w2_w2_078",
       "assetId": "bach_vi",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_neutral.webp?h=fee0728705d1",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp?h=1a54b9b466ce",
+      "url": "static/assets/w2_pass5/w2_w2_078/bach_vi_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/bach_vi_thumb.webp",
       "contentHash": "fee0728705d1ae6cf56f56cc542fbe0539e24913e82b5b7dbd61f0996c2b3e99",
       "bytes": 57956,
       "width": 828,
@@ -2443,16 +2167,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-bach_vi_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (bach_vi/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "1a54b9b466ceb8fd977484f3012f290a9d73aba500590d0cff9e1255e34c26cd",
-      "thumbBytes": 17814
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_neutral.webp?h=a26ba916a3d0",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "a26ba916a3d0495ca110a39a7a0e9ff22cfcd94df3b145d474ba170700ab2ab6",
       "bytes": 55904,
       "width": 828,
@@ -2461,16 +2183,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_warm": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_warm.webp?h=cd1546a27035",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "cd1546a270354942e05d05d8488aa0ae2afcc8fd008e2e2b24104751d00fe6ea",
       "bytes": 55588,
       "width": 828,
@@ -2479,16 +2199,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_cold": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_cold.webp?h=a99f777c70ab",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "a99f777c70abc454dfed603da16080646e0f648144bf25c8aff41051babcf690",
       "bytes": 57154,
       "width": 828,
@@ -2497,16 +2215,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_angry": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_angry.webp?h=97720acf2543",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "97720acf2543b9931d68c5010d9582b955d1bf1ccf9a645a2b4cfab69a13bcd6",
       "bytes": 56702,
       "width": 828,
@@ -2515,16 +2231,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_shocked.webp?h=5210dc622101",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "5210dc622101e63fe0e62cb578731a8691fbe5d4fa3e8bbb4d2bcb5183d6231a",
       "bytes": 58080,
       "width": 828,
@@ -2533,16 +2247,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_vulnerable.webp?h=706d67262450",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "706d67262450f85f5f65ce7362db8d2612e47063af3241f7b53df09cc5e65393",
       "bytes": 56468,
       "width": 828,
@@ -2551,16 +2263,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "lanh_mac": {
       "storyId": "w2_w2_078",
       "assetId": "lanh_mac",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_neutral.webp?h=a26ba916a3d0",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp?h=ee8c77ac77f9",
+      "url": "static/assets/w2_pass5/w2_w2_078/lanh_mac_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/lanh_mac_thumb.webp",
       "contentHash": "a26ba916a3d0495ca110a39a7a0e9ff22cfcd94df3b145d474ba170700ab2ab6",
       "bytes": 55904,
       "width": 828,
@@ -2569,16 +2279,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-lanh_mac_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (lanh_mac/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "ee8c77ac77f98d23287b99423f3269f98c53b8608cfcd12ff637c69ffefa3f2b",
-      "thumbBytes": 17474
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_neutral": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_neutral",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_neutral.webp?h=181a57d4950e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "181a57d4950e334cdc432355168525c6a4974c782e2cf55b50b82ff0e6eb6def",
       "bytes": 55966,
       "width": 828,
@@ -2587,16 +2295,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_warm": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_warm",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_warm.webp?h=957b5fe6e7f7",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_warm.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "957b5fe6e7f75df4038de64cc0974ed904c0dd6ccd74cd29a7e80e8a00e36ab5",
       "bytes": 55226,
       "width": 828,
@@ -2605,16 +2311,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_warm",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/warm)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_cold": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_cold",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_cold.webp?h=fea06f4d6983",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_cold.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "fea06f4d6983575419c867c40c2b664ae3aec20c5c465697033e0fc45fecfbf6",
       "bytes": 55928,
       "width": 828,
@@ -2623,16 +2327,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_cold",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/cold)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_angry": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_angry",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_angry.webp?h=4cbecbf331fd",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_angry.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "4cbecbf331fd537e7a726a78b29bceca9ecc4b7ac47c50f3d533f713d9904ddc",
       "bytes": 56544,
       "width": 828,
@@ -2641,16 +2343,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_angry",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/angry)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_shocked": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_shocked",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_shocked.webp?h=227ddad3cc49",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_shocked.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "227ddad3cc490a56daa24ed297f91631fdd0a9ca6e58952615846c2a9d5285c7",
       "bytes": 57088,
       "width": 828,
@@ -2659,16 +2359,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_shocked",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/shocked)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong_vulnerable": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong_vulnerable",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_vulnerable.webp?h=d8767251f437",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_vulnerable.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "d8767251f43708636ab936442e84b7d9a76cf0736f2e7a5b3e73aaf7cec503b9",
       "bytes": 56110,
       "width": 828,
@@ -2677,16 +2375,14 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_vulnerable",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/vulnerable)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     },
     "ta_phong": {
       "storyId": "w2_w2_078",
       "assetId": "ta_phong",
       "type": "npc",
-      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_neutral.webp?h=181a57d4950e",
-      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp?h=908f1ed27ff3",
+      "url": "static/assets/w2_pass5/w2_w2_078/ta_phong_neutral.webp",
+      "thumbUrl": "static/assets/w2_pass5/w2_w2_078/ta_phong_thumb.webp",
       "contentHash": "181a57d4950e334cdc432355168525c6a4974c782e2cf55b50b82ff0e6eb6def",
       "bytes": 55966,
       "width": 828,
@@ -2695,9 +2391,7 @@
       "rightsId": "rights-pass5-3-local-w2_w2_078-ta_phong_neutral",
       "rightsStatus": "VERIFIED",
       "origin": "Pass 5.3 w2_w2_078 sliced 6-in-1 (ta_phong/neutral)",
-      "expressionStatus": "FINAL_EXPRESSION",
-      "thumbHash": "908f1ed27ff3720044dc30963ffa6a73d73e12a52cbbd15f8a7f76450fd3c6f7",
-      "thumbBytes": 16878
+      "expressionStatus": "FINAL_EXPRESSION"
     }
   },
   "entries": []
