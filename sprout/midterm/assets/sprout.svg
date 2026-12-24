@@ -1,0 +1,11 @@
+<svg viewBox="0 0 200 170" class="mascot mood-happy" xmlns="http://www.w3.org/2000/svg" role="img">
+  <ellipse cx="100" cy="160" rx="52" ry="7" fill="rgba(0,0,0,.08)"></ellipse>
+  <g class="body">
+    
+    <path d="M100 58 V34" stroke="#2e8b57" stroke-width="5" stroke-linecap="round"></path><ellipse cx="84" cy="32" rx="16" ry="8" fill="#7fd08f" transform="rotate(-25 84 32)"></ellipse><ellipse cx="117" cy="32" rx="16" ry="8" fill="#43a86b" transform="rotate(25 117 32)"></ellipse>
+    <path d="M48 76 Q48 58 100 58 Q152 58 152 76 L146 138 Q144 152 100 152 Q56 152 54 138 Z" fill="#f3c9a0" stroke="#e0a574" stroke-width="3"></path>
+    <path d="M44 72 Q44 62 100 62 Q156 62 156 72 Q156 80 100 80 Q44 80 44 72Z" fill="#e0a574"></path>
+    <g class="eye"><circle cx="80" cy="86" r="9" fill="#fff"></circle><circle cx="80" cy="87" r="4.6" fill="#2b3a42"></circle><circle cx="81.5" cy="85" r="1.6" fill="#fff"></circle></g><g class="eye"><circle cx="120" cy="86" r="9" fill="#fff"></circle><circle cx="120" cy="87" r="4.6" fill="#2b3a42"></circle><circle cx="121.5" cy="85" r="1.6" fill="#fff"></circle></g>
+    <circle cx="68" cy="102" r="7" fill="#ff9db0" opacity=".7"></circle><circle cx="132" cy="102" r="7" fill="#ff9db0" opacity=".7"></circle>
+    <path d="M80 101 Q100 124 120 101 Z" fill="#2b3a42"></path><path d="M89 109 Q100 118 111 109 Q100 112 89 109Z" fill="#ff9db0"></path>
+  </g></svg>
