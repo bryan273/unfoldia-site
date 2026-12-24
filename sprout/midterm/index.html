@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprout 芽伴 · Tsinghua SIGS Mid-Term Presentation (Bilingual Interactive)</title>
+<style>
+  :root {
+    --bg: #F6F8F4;
+    --surface: #FFFFFF;
+    --surface-soft: #EEF2EC;
+    --navy: #0F1E36;
+    --navy-2: #1A3152;
+    --slate: #475569;
+    --muted: #64748B;
+    --border: #DCE3DA;
+    --emerald: #15803D;
+    --emerald-2: #16A34A;
+    --emerald-soft: #ECFDF5;
+    --emerald-border: #86EFAC;
+    --coral: #DC2626;
+    --coral-soft: #FEF2F2;
+    --coral-border: #FCA5A5;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+    --shadow-sm: 0 2px 10px rgba(15, 30, 54, 0.05);
+    --shadow-md: 0 12px 32px rgba(15, 30, 54, 0.09);
+    --shadow-lg: 0 24px 56px rgba(15, 30, 54, 0.16);
+    --r-sm: 12px;
+    --r-md: 18px;
+    --r-lg: 24px;
+    --font: "Inter", "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --mono: "JetBrains Mono", "Cascadia Code", "Consolas", monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: #0B1322; color: var(--navy);
+    font-family: var(--font);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+
+  /* Virtual Laser Pointer (toggle with L) */
+  body.laser-on, body.laser-on * { cursor: none !important; }
+  .laser-dot {
+    position: fixed; width: 16px; height: 16px; border-radius: 50%;
+    background: radial-gradient(circle, #FFFFFF 0%, #FF2A2A 40%, rgba(255,42,42,0.0) 75%);
+    box-shadow: 0 0 14px 5px rgba(255, 38, 38, 0.72), 0 0 28px 10px rgba(255, 38, 38, 0.3);
+    pointer-events: none; z-index: 9999; transform: translate(-50%, -50%);
+    display: none;
+  }
+  body.laser-on .laser-dot { display: block; }
+
+  /* Progress Bar */
+  .progress-track {
+    position: fixed; top: 0; left: 0; width: 100%; height: 4px;
+    background: rgba(15, 30, 54, 0.10); z-index: 120;
+  }
+  .progress-fill {
+    height: 100%; width: 6.66%;
+    background: linear-gradient(90deg, #15803D, #22C55E, #4ADE80);
+    transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Stage */
+  .deck-viewport {
+    position: relative; width: 100vw; height: 100vh;
+    background: var(--bg); overflow: hidden;
+  }
+
+  .slide {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    padding: clamp(20px, 2.8vh, 36px) clamp(28px, 4vw, 64px) clamp(62px, 7.2vh, 76px);
+    display: flex; flex-direction: column; gap: clamp(12px, 1.8vh, 20px);
+    background: var(--bg);
+    opacity: 0; visibility: hidden;
+    transform: translateY(10px) scale(0.994);
+    transition: opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+                visibility 0.34s;
+    overflow: hidden;
+  }
+  .slide.active { opacity: 1; visibility: visible; transform: translateY(0) scale(1); z-index: 10; }
+  .slide::before {
+    content: ""; position: absolute; top: -22%; right: -10%;
+    width: 48vw; height: 48vw;
+    background: radial-gradient(circle, rgba(22, 163, 74, 0.07) 0%, rgba(22, 163, 74, 0) 68%);
+    pointer-events: none; z-index: 0;
+  }
+  .slide > * { position: relative; z-index: 1; }
+
+  /* Dark Editorial Slides (Cover, Cinema, Simulator accent) */
+  .slide-dark {
+    background: radial-gradient(circle at 18% 15%, #162A4A 0%, #0B1424 70%);
+    color: #F8FAFC;
+  }
+  .slide-dark::before {
+    background: radial-gradient(circle, rgba(34, 197, 94, 0.16) 0%, rgba(34, 197, 94, 0) 65%);
+  }
+  .slide-dark .eyebrow {
+    background: rgba(34, 197, 94, 0.16); color: #86EFAC; border-color: rgba(134, 239, 172, 0.32);
+  }
+  .slide-dark .slide-title { color: #FFFFFF; }
+  .slide-dark .zh-title { color: #94A3B8; }
+
+  /* Staggered Entrance */
+  .slide .anim {
+    opacity: 0; transform: translateY(12px);
+    transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .slide.active .anim { opacity: 1; transform: translateY(0); }
+  .slide.active .d1 { transition-delay: 0.02s; }
+  .slide.active .d2 { transition-delay: 0.06s; }
+  .slide.active .d3 { transition-delay: 0.10s; }
+  .slide.active .d4 { transition-delay: 0.14s; }
+
+  /* Header */
+  .slide-header { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
+  .eyebrow-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; width: fit-content;
+    padding: 5px 13px; border-radius: 999px;
+    background: var(--emerald-soft); border: 1px solid var(--emerald-border);
+    color: var(--emerald); font-size: clamp(11px, 0.9vw, 13px);
+    font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald-2); }
+  .interactive-tag {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 12px; border-radius: 999px;
+    background: #0F1E36; color: #86EFAC;
+    font-size: clamp(11px, 0.85vw, 12.5px); font-weight: 700; letter-spacing: 0.03em;
+  }
+  .slide-title {
+    font-size: clamp(24px, 2.75vw, 40px); font-weight: 850; line-height: 1.15;
+    letter-spacing: -0.025em; color: var(--navy);
+  }
+  .zh-title {
+    display: inline-block; margin-left: 10px;
+    font-size: clamp(15px, 1.35vw, 21px); font-weight: 650; color: var(--slate);
+    letter-spacing: 0;
+  }
+  .accent-g { color: var(--emerald); }
+  .accent-r { color: var(--coral); }
+  .zh-sub { display: block; font-size: 0.82em; font-weight: 600; color: var(--muted); margin-top: 2px; }
+
+  /* Core Layout Primitives */
+  .body-area { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: clamp(10px, 1.5vh, 16px); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--r-md); box-shadow: var(--shadow-sm);
+    padding: clamp(14px, 1.9vh, 22px) clamp(16px, 1.8vw, 24px);
+    display: flex; flex-direction: column;
+  }
+  .card-dark {
+    background: linear-gradient(155deg, #132542 0%, #0D1A30 100%);
+    border: 1px solid rgba(255,255,255,0.12); color: #F8FAFC;
+    border-radius: var(--r-md); box-shadow: var(--shadow-md);
+    padding: clamp(14px, 1.9vh, 22px) clamp(16px, 1.8vw, 24px);
+    display: flex; flex-direction: column;
+  }
+  .card-emerald { background: var(--emerald-soft); border: 1.5px solid var(--emerald-border); }
+  .card-coral { background: var(--coral-soft); border: 1.5px solid var(--coral-border); }
+
+  .media-frame {
+    position: relative; background: #FFFFFF; border: 1px solid var(--border);
+    border-radius: var(--r-lg); box-shadow: var(--shadow-md);
+    overflow: hidden; display: flex; align-items: center; justify-content: center;
+    min-height: 0;
+  }
+  .media-frame img { width: 100%; height: 100%; object-fit: contain; display: block; background: #F8FAF7; }
+  .live-pill {
+    position: absolute; top: 12px; left: 12px; z-index: 4;
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 5px 12px; border-radius: 999px;
+    background: rgba(15, 30, 54, 0.88); backdrop-filter: blur(8px);
+    color: #FFFFFF; font-size: clamp(10.5px, 0.8vw, 12.5px); font-weight: 700;
+  }
+  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #22C55E; box-shadow: 0 0 0 3px rgba(34,197,94,0.28); }
+  .live-dot.red { background: #EF4444; box-shadow: 0 0 0 3px rgba(239,68,68,0.28); }
+
+  .bottom-bar-strip {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 5px solid var(--emerald); border-radius: var(--r-sm);
+    padding: clamp(10px, 1.3vh, 14px) clamp(14px, 1.6vw, 20px);
+    font-size: clamp(13px, 1.12vw, 16px); color: var(--navy);
+    box-shadow: var(--shadow-sm); flex-shrink: 0;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+
+  /* ==================== SLIDE 1: COVER ==================== */
+  .cover-layout {
+    flex: 1; min-height: 0; display: grid; grid-template-columns: 1.02fr 1.08fr;
+    gap: clamp(24px, 3.6vw, 48px); align-items: center;
+  }
+  .brand-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .brand-icon {
+    width: 52px; height: 52px; border-radius: 16px;
+    background: linear-gradient(135deg, #15803D, #22C55E);
+    display: flex; align-items: center; justify-content: center; color: #FFF;
+    box-shadow: 0 10px 28px rgba(34, 197, 94, 0.35); flex-shrink: 0;
+  }
+  .cover-h1 {
+    font-size: clamp(46px, 5.2vw, 72px); font-weight: 900; letter-spacing: -0.035em;
+    line-height: 1.02; color: #FFFFFF;
+  }
+  .cover-h1 span { color: #4ADE80; font-size: 0.72em; margin-left: 10px; font-weight: 800; }
+  .cover-quote-en {
+    margin-top: 16px; font-size: clamp(20px, 2vw, 28px); font-weight: 700;
+    color: #E2E8F0; line-height: 1.3;
+  }
+  .cover-quote-zh {
+    margin-top: 6px; font-size: clamp(16px, 1.5vw, 22px); font-weight: 600;
+    color: #86EFAC;
+  }
+  .cover-kpi-row {
+    margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+  }
+  .cover-kpi {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px; padding: 12px 14px;
+  }
+  .cover-kpi strong { display: block; font-size: clamp(18px, 1.7vw, 24px); color: #4ADE80; font-weight: 850; }
+  .cover-kpi span { font-size: clamp(11px, 0.9vw, 13px); color: #CBD5E1; }
+  .cover-meta {
+    margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .cover-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cover-pill {
+    padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+    background: rgba(255,255,255,0.08); color: #E2E8F0; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .cover-pill.live { background: rgba(34,197,94,0.2); color: #86EFAC; border-color: rgba(74,222,128,0.4); }
+  .cover-team { font-size: 13px; color: #94A3B8; }
+  .cover-team strong { color: #F8FAFC; }
+  .cover-shot {
+    height: 100%; max-height: 74vh;
+    border: 1.5px solid rgba(134, 239, 172, 0.28);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+  }
+
+  /* ==================== SLIDE 2: PAIN POINT + INTERACTIVE MATRIX ==================== */
+  .story-3 { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .story-card { justify-content: space-between; gap: 12px; }
+  .step-tag { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--emerald); }
+  .story-card h3 { font-size: clamp(18px, 1.6vw, 23px); font-weight: 800; margin-top: 6px; color: var(--navy); }
+  .story-card p { font-size: clamp(13.5px, 1.12vw, 16px); color: var(--slate); line-height: 1.48; margin-top: 8px; }
+  .speech-bubble {
+    padding: 12px 14px; border-radius: 12px; background: var(--surface-soft);
+    border: 1px solid var(--border); font-size: clamp(12.5px, 1.05vw, 15px);
+    font-weight: 700; color: var(--navy); line-height: 1.38;
+  }
+  .pain-interactive {
+    flex-shrink: 0; background: var(--navy); color: #FFF;
+    border-radius: var(--r-md); padding: 13px 18px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .pain-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .pain-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+  .cand-btn {
+    border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08);
+    color: #E2E8F0; border-radius: 999px; padding: 5px 12px;
+    font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all 0.18s;
+    font-family: var(--font);
+  }
+  .cand-btn:hover { background: rgba(255,255,255,0.18); }
+  .cand-btn.active { background: #22C55E; color: #052E16; border-color: #86EFAC; }
+  .cand-detail {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: rgba(255,255,255,0.06); border-radius: 10px; padding: 8px 14px;
+    font-size: 13px; color: #CBD5E1; flex-wrap: wrap;
+  }
+  .cand-scores { display: flex; gap: 12px; font-family: var(--mono); font-size: 12.5px; color: #86EFAC; font-weight: 700; }
+
+  /* ==================== SLIDE 3: SURVEY ==================== */
+  .split-42-58 { flex: 1; min-height: 0; display: grid; grid-template-columns: 0.84fr 1.16fr; gap: 18px; }
+  .kpi-col { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .kpi-row-card {
+    flex: 1; display: grid; grid-template-columns: 104px 1fr; gap: 14px; align-items: center;
+  }
+  .big-pct { font-size: clamp(34px, 3.3vw, 48px); font-weight: 900; letter-spacing: -0.03em; color: var(--emerald); line-height: 1; }
+  .big-pct.navy { color: var(--navy); }
+  .big-pct.coral { color: var(--coral); }
+  .kpi-row-card h3 { font-size: clamp(16px, 1.3vw, 19px); font-weight: 800; }
+  .kpi-row-card p { font-size: clamp(12.5px, 1vw, 14.5px); color: var(--slate); margin-top: 4px; line-height: 1.4; }
+
+  /* ==================== SLIDE 4: INTERVIEWS + INTERACTIVE AGE SKIN ==================== */
+  .s4-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; }
+  .role-2x2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 0; }
+  .role-card { justify-content: space-between; }
+  .role-head { display: flex; align-items: baseline; gap: 10px; }
+  .role-num { font-size: clamp(28px, 2.5vw, 38px); font-weight: 900; color: var(--navy); line-height: 1; }
+  .role-title { font-size: clamp(14px, 1.15vw, 17px); font-weight: 800; }
+  .role-q { font-size: clamp(12.5px, 1.02vw, 14.5px); color: var(--slate); line-height: 1.42; margin-top: 8px; }
+  .skin-panel { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+  .skin-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .skin-tab {
+    border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.06);
+    color: #CBD5E1; border-radius: 12px; padding: 10px 10px; cursor: pointer;
+    text-align: left; transition: all 0.2s; font-family: var(--font);
+  }
+  .skin-tab strong { display: block; font-size: 14px; color: #FFF; }
+  .skin-tab span { font-size: 11.5px; color: #94A3B8; }
+  .skin-tab.active { background: #15803D; border-color: #86EFAC; }
+  .skin-tab.active span { color: #DCFCE7; }
+  .skin-preview {
+    flex: 1; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .skin-chat {
+    background: rgba(15,30,54,0.75); border: 1px solid rgba(134,239,172,0.3);
+    border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #ECFDF5; line-height: 1.45;
+  }
+  .skin-meta-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .skin-chip {
+    padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    background: rgba(134,239,172,0.16); color: #86EFAC;
+  }
+
+  /* ==================== SLIDE 5: 15x24 MATRIX + ZOOM ==================== */
+  .matrix-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.38fr 0.82fr; gap: 16px; }
+  .zoomable { cursor: zoom-in; transition: transform 0.2s; }
+  .zoomable:hover { box-shadow: var(--shadow-lg); border-color: var(--emerald); }
+  .zoom-hint {
+    position: absolute; bottom: 12px; right: 12px; z-index: 4;
+    padding: 6px 12px; border-radius: 999px; background: rgba(15,30,54,0.88);
+    color: #86EFAC; font-size: 12px; font-weight: 700;
+  }
+  .anchor-col { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+  .anchor-item {
+    flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 11px 16px;
+  }
+  .anchor-item h4 { font-size: clamp(13.5px, 1.1vw, 16px); font-weight: 800; }
+  .anchor-item p { font-size: clamp(11.5px, 0.95vw, 13.5px); color: var(--slate); margin-top: 2px; }
+  .anchor-num { font-size: clamp(20px, 1.8vw, 26px); font-weight: 900; color: var(--emerald); white-space: nowrap; }
+  .gap-dark {
+    background: var(--navy); color: #E2E8F0; border-radius: var(--r-sm);
+    padding: 12px 15px; font-size: clamp(12px, 0.98vw, 14px); line-height: 1.42;
+  }
+  .gap-dark strong { color: #86EFAC; }
+
+  /* Lightbox Modal */
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(7, 13, 24, 0.92);
+    backdrop-filter: blur(8px); z-index: 500;
+    display: none; align-items: center; justify-content: center; padding: 28px;
+    cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 16px; box-shadow: 0 30px 80px rgba(0,0,0,0.6); background: #FFF; }
+  .lightbox-close {
+    position: fixed; top: 20px; right: 26px; background: #FFF; color: var(--navy);
+    border: none; border-radius: 999px; padding: 8px 16px; font-weight: 800; cursor: pointer;
+  }
+
+  /* ==================== SLIDE 6: 4 SUB-PROBLEMS ==================== */
+  .sp-4 { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .sp-card { justify-content: space-between; gap: 12px; }
+  .sp-pill {
+    display: inline-block; width: fit-content; padding: 4px 10px; border-radius: 999px;
+    background: var(--navy); color: #FFF; font-size: 11.5px; font-weight: 800;
+  }
+  .sp-card h3 { font-size: clamp(17px, 1.4vw, 21px); font-weight: 850; margin-top: 10px; line-height: 1.2; }
+  .sp-card p { font-size: clamp(13px, 1.04vw, 15px); color: var(--slate); line-height: 1.45; margin-top: 8px; }
+  .sp-map-box {
+    background: var(--emerald-soft); border: 1px solid var(--emerald-border);
+    border-radius: 12px; padding: 10px 12px; font-size: clamp(12px, 0.96vw, 13.8px);
+    color: #14532D; line-height: 1.4; font-weight: 600;
+  }
+  .sp-map-box strong { display: block; color: var(--emerald); margin-bottom: 2px; font-size: 11.5px; text-transform: uppercase; }
+
+  /* ==================== SLIDE 7: TRIZ + INTERACTIVE PUGH ==================== */
+  .s7-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 18px; }
+  .triz-col { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .triz-wall {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px;
+    margin-top: 10px;
+  }
+  .triz-node {
+    background: #FFF; border: 1.5px solid var(--border); border-radius: 12px;
+    padding: 12px; text-align: center;
+  }
+  .triz-node strong { display: block; font-size: 14px; color: var(--navy); }
+  .triz-node span { font-size: 12px; color: var(--slate); }
+  .wall-sep {
+    width: 34px; height: 64px; border-radius: 10px; background: var(--coral);
+    color: #FFF; display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 14px; box-shadow: 0 6px 16px rgba(220,38,38,0.3);
+  }
+  .pugh-card { justify-content: space-between; gap: 12px; }
+  .pugh-row {
+    cursor: pointer; padding: 10px 12px; border-radius: 12px;
+    border: 1.5px solid transparent; transition: all 0.2s;
+  }
+  .pugh-row:hover { background: var(--surface-soft); }
+  .pugh-row.selected { background: var(--emerald-soft); border-color: var(--emerald-border); }
+  .pugh-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .pugh-name { font-size: clamp(13.5px, 1.15vw, 16px); font-weight: 800; color: var(--navy); }
+  .pugh-score { font-family: var(--mono); font-size: clamp(15px, 1.3vw, 19px); font-weight: 900; color: var(--emerald); }
+  .pugh-track { height: 12px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+  .pugh-fill { height: 100%; border-radius: 999px; background: var(--navy-2); transition: width 0.5s ease; }
+  .pugh-row.win .pugh-fill { background: linear-gradient(90deg, #15803D, #22C55E); }
+  .pugh-inspector {
+    background: var(--navy); color: #E2E8F0; border-radius: 12px;
+    padding: 12px 15px; font-size: 13.5px; line-height: 1.45;
+  }
+  .pugh-inspector strong { color: #86EFAC; }
+
+  /* ==================== SLIDE 8: LIVE INTERACTIVE SIMULATOR ==================== */
+  .sim-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 18px; }
+  .sim-controls { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+  .sim-btn {
+    border: 1.5px solid var(--border); background: #FFF; border-radius: 14px;
+    padding: 13px 16px; text-align: left; cursor: pointer; transition: all 0.2s;
+    font-family: var(--font); display: flex; align-items: center; gap: 12px;
+  }
+  .sim-btn:hover { transform: translateX(3px); border-color: var(--navy); }
+  .sim-btn.active-wrong { background: var(--coral-soft); border-color: var(--coral); box-shadow: 0 6px 18px rgba(220,38,38,0.14); }
+  .sim-btn.active-right { background: var(--emerald-soft); border-color: var(--emerald); box-shadow: 0 6px 18px rgba(21,128,61,0.14); }
+  .sim-btn.active-arena { background: #EFF6FF; border-color: #2563EB; box-shadow: 0 6px 18px rgba(37,99,235,0.14); }
+  .sim-num {
+    width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #FFF;
+    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0;
+  }
+  .sim-btn strong { display: block; font-size: clamp(13.5px, 1.12vw, 16px); color: var(--navy); }
+  .sim-btn span { font-size: 12.5px; color: var(--slate); }
+
+  .sim-stage {
+    justify-content: space-between; gap: 12px; position: relative;
+  }
+  .sim-header-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.12);
+    font-size: 13px; color: #94A3B8;
+  }
+  .sim-status-pill {
+    padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 800;
+    background: rgba(239,68,68,0.2); color: #FCA5A5; border: 1px solid rgba(239,68,68,0.45);
+  }
+  .sim-status-pill.ok { background: rgba(34,197,94,0.2); color: #86EFAC; border-color: rgba(74,222,128,0.45); }
+  .sim-status-pill.arena { background: rgba(59,130,246,0.22); color: #93C5FD; border-color: rgba(147,197,253,0.45); }
+  .sim-chat-box { display: flex; flex-direction: column; gap: 10px; flex: 1; justify-content: center; }
+  .chat-msg {
+    padding: 12px 15px; border-radius: 14px; font-size: clamp(13.5px, 1.12vw, 15.5px); line-height: 1.45;
+  }
+  .chat-child { background: rgba(255,255,255,0.10); color: #F8FAFC; border: 1px solid rgba(255,255,255,0.16); align-self: flex-end; max-width: 92%; }
+  .chat-gate {
+    padding: 9px 14px; border-radius: 10px; font-size: 13px; font-weight: 800;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .chat-gate.blocked { background: rgba(220,38,38,0.22); border: 1.5px solid #EF4444; color: #FECACA; }
+  .chat-gate.passed { background: rgba(22,163,74,0.22); border: 1.5px solid #22C55E; color: #BBF7D0; }
+  .chat-sprout { background: rgba(15,30,54,0.85); border: 1px solid rgba(134,239,172,0.35); color: #ECFDF5; max-width: 94%; }
+  .mem-footer {
+    background: rgba(255,255,255,0.06); border-radius: 10px; padding: 9px 13px;
+    font-size: 12.5px; color: #CBD5E1; display: flex; justify-content: space-between; align-items: center;
+  }
+  .mem-footer code { font-family: var(--mono); color: #86EFAC; font-weight: 700; }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+  .shake { animation: shake 0.32s ease; }
+
+  /* ==================== SLIDES 9-10: DEMO GIFS ==================== */
+  .demo-split { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.38fr 0.82fr; gap: 18px; }
+  .takeaways { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .take-card { flex: 1; display: flex; flex-direction: row; align-items: flex-start; gap: 12px; }
+  .num-circle {
+    width: 32px; height: 32px; border-radius: 10px; background: var(--emerald-soft);
+    border: 1px solid var(--emerald-border); color: var(--emerald);
+    display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; flex-shrink: 0;
+  }
+  .take-card h3 { font-size: clamp(15px, 1.25vw, 18.5px); font-weight: 800; }
+  .take-card p { font-size: clamp(12.5px, 1.02vw, 14.5px); color: var(--slate); margin-top: 5px; line-height: 1.44; }
+  .code-pill { font-family: var(--mono); font-size: 0.9em; background: var(--surface-soft); padding: 1px 6px; border-radius: 5px; color: var(--navy); font-weight: 700; }
+
+  /* ==================== SLIDE 11: PHASE 3 PROOF ==================== */
+  .eng-split { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 18px; }
+  .proof-2x2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 0; }
+  .proof-card { justify-content: space-between; }
+  .proof-val { font-size: clamp(26px, 2.5vw, 38px); font-weight: 900; color: var(--emerald); line-height: 1.08; }
+  .proof-lbl { font-size: clamp(13.5px, 1.1vw, 16px); font-weight: 800; color: var(--navy); margin-top: 6px; }
+  .proof-desc { font-size: clamp(12px, 0.95vw, 13.8px); color: var(--slate); line-height: 1.4; margin-top: 4px; }
+
+  /* ==================== SLIDE 12: CINEMA VIDEO ==================== */
+  .cinema-body { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+  .video-box {
+    width: 100%; max-width: 900px; flex: 1; min-height: 0;
+    background: #000; border-radius: 20px; border: 2px solid rgba(74, 222, 128, 0.35);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55); overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .video-box video { width: 100%; height: 100%; object-fit: contain; }
+  .beats-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  .beat-pill {
+    padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.16); color: #E2E8F0; font-size: 13px; font-weight: 700;
+  }
+
+  /* ==================== SLIDE 13: AI WORKFLOW (4 SIMPLE STEPS) ==================== */
+  .wf-4 { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .wf-card { justify-content: space-between; gap: 10px; }
+  .wf-badge {
+    display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+    padding: 4px 11px; border-radius: 999px; background: var(--emerald-soft);
+    border: 1px solid var(--emerald-border); color: var(--emerald);
+    font-size: 11.5px; font-weight: 800;
+  }
+  .wf-card h3 { font-size: clamp(17px, 1.38vw, 20px); font-weight: 850; margin-top: 8px; }
+  .wf-card p { font-size: clamp(13px, 1.02vw, 14.8px); color: var(--slate); line-height: 1.46; margin-top: 8px; }
+  .tool-row { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px; border-top: 1px solid var(--border); }
+  .tool-tag {
+    padding: 4px 10px; border-radius: 8px; background: var(--navy); color: #86EFAC;
+    font-size: 12px; font-weight: 700;
+  }
+
+  /* ==================== SLIDE 14: INTERACTIVE AI TRICKS (HW vs SW) ==================== */
+  .filter-bar { display: flex; align-items: center; gap: 8px; }
+  .filter-btn {
+    border: 1px solid var(--border); background: #FFF; color: var(--navy);
+    border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 800;
+    cursor: pointer; transition: all 0.18s; font-family: var(--font);
+  }
+  .filter-btn.active { background: var(--navy); color: #86EFAC; border-color: var(--navy); }
+  .tricks-2x2 { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; }
+  .trick-card { justify-content: space-between; gap: 8px; transition: opacity 0.25s, transform 0.25s, border-color 0.25s; }
+  .trick-card.dimmed { opacity: 0.32; transform: scale(0.985); }
+  .trick-card.highlighted { border-color: var(--emerald); box-shadow: 0 10px 28px rgba(21,128,61,0.14); }
+  .trick-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .trick-head h3 { font-size: clamp(16px, 1.3vw, 19px); font-weight: 850; }
+  .trick-tool {
+    padding: 4px 10px; border-radius: 999px; background: var(--navy); color: #FFF;
+    font-size: 11.5px; font-weight: 700; white-space: nowrap;
+  }
+  .trick-card p { font-size: clamp(13px, 1.05vw, 15px); color: var(--slate); line-height: 1.46; }
+  .trick-foot { font-size: 12.5px; font-weight: 700; color: var(--emerald); padding-top: 8px; border-top: 1px dashed var(--border); }
+
+  /* ==================== SLIDE 15: SUMMARY & QR ==================== */
+  .s15-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: stretch; }
+  .recap-list { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+  .recap-item {
+    flex: 1; display: flex; align-items: center; gap: 14px;
+    padding: 10px 16px; background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; color: #F8FAFC;
+  }
+  .q-pill {
+    padding: 5px 12px; border-radius: 999px; background: #22C55E; color: #052E16;
+    font-weight: 900; font-size: 13px; flex-shrink: 0;
+  }
+  .recap-item div { font-size: clamp(13px, 1.08vw, 15.5px); line-height: 1.38; }
+  .recap-item strong { color: #86EFAC; }
+  .qr-card {
+    background: #FFFFFF; color: var(--navy); border-radius: var(--r-lg);
+    padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  }
+  .qr-card img { width: min(230px, 28vh); height: min(230px, 28vh); object-fit: contain; }
+  .qr-url {
+    padding: 7px 16px; border-radius: 999px; background: var(--emerald-soft);
+    border: 1.5px solid var(--emerald-border); color: var(--emerald);
+    font-family: var(--mono); font-size: 14px; font-weight: 800; text-decoration: none;
+  }
+
+  /* Floating Control Bar */
+  .ctrl-bar {
+    position: fixed; right: 20px; bottom: 14px; z-index: 150;
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 5px 8px; border-radius: 999px;
+    background: rgba(15, 30, 54, 0.90); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.14); color: #F8FAFC;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+  }
+  .ctrl-btn {
+    border: none; background: transparent; color: #E2E8F0;
+    width: 30px; height: 28px; border-radius: 999px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; transition: background 0.15s;
+  }
+  .ctrl-btn:hover { background: rgba(255,255,255,0.16); }
+  .ctrl-btn.on { background: #DC2626; color: #FFF; }
+  .ctrl-count { font-size: 12px; font-weight: 800; padding: 0 8px; font-family: var(--mono); color: #86EFAC; }
+
+  /* Speaker Notes Drawer */
+  .notes-drawer {
+    position: fixed; left: 24px; right: 24px; bottom: 58px; z-index: 160;
+    background: rgba(11, 20, 36, 0.95); backdrop-filter: blur(12px);
+    color: #F8FAFC; border: 1px solid rgba(134, 239, 172, 0.35);
+    border-radius: 16px; padding: 14px 20px; box-shadow: var(--shadow-lg);
+    display: none;
+  }
+  .notes-drawer.open { display: block; }
+  .notes-drawer h4 { font-size: 12px; color: #86EFAC; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px; }
+  .notes-drawer p { font-size: 14.5px; line-height: 1.5; color: #E2E8F0; }
+
+  /* Overview Grid */
+  .overview-modal {
+    position: fixed; inset: 0; z-index: 300;
+    background: rgba(11, 20, 36, 0.94); backdrop-filter: blur(12px);
+    padding: 28px 40px; display: none; flex-direction: column; gap: 18px; overflow-y: auto;
+  }
+  .overview-modal.open { display: flex; }
+  .ov-top { display: flex; justify-content: space-between; align-items: center; color: #FFF; }
+  .ov-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .ov-card {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 14px; padding: 14px; color: #FFF; cursor: pointer; transition: all 0.16s;
+  }
+  .ov-card:hover { border-color: #86EFAC; transform: translateY(-2px); }
+  .ov-card.current { background: rgba(21, 128, 61, 0.32); border-color: #4ADE80; }
+  .ov-num { font-size: 11px; font-weight: 800; color: #86EFAC; font-family: var(--mono); }
+  .ov-title { font-size: 13.5px; font-weight: 700; margin-top: 6px; line-height: 1.35; }
+</style>
+</head>
+<body>
+
+<div class="laser-dot" id="laserDot" aria-hidden="true"></div>
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<main class="deck-viewport" id="deckViewport">
+
+  <!-- ==================== SLIDE 1: COVER ==================== -->
+  <section class="slide slide-dark active" data-title="Cover: Sprout 芽伴">
+    <div class="cover-layout">
+      <div class="anim d1">
+        <div class="brand-row">
+          <div class="brand-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22V10"/><path d="M12 10C12 5.5 16 3 20 3C20 7.5 17 10 12 10Z"/><path d="M12 13C12 9 8.5 6.5 4.5 6.5C4.5 10.5 7.5 13 12 13Z"/>
+            </svg>
+          </div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span>TSINGHUA SIGS · MID-TERM PRESENTATION 中期汇报</div>
+        </div>
+
+        <h1 class="cover-h1">Sprout<span>芽伴</span></h1>
+        <p class="cover-quote-en">"The AI friend that only knows what you teach it."</p>
+        <p class="cover-quote-zh">「只记住你教过内容的 AI 学习伙伴」</p>
+
+        <div class="cover-kpi-row anim d2">
+          <div class="cover-kpi"><strong>105.8M</strong><span>Target Base 小学群体</span></div>
+          <div class="cover-kpi"><strong>100%</strong><span>Child-Only Memory Wall</span></div>
+          <div class="cover-kpi"><strong>No-VPN</strong><span>Live in China 国内直连</span></div>
+        </div>
+
+        <div class="cover-meta anim d3">
+          <div class="cover-pills">
+            <span class="cover-pill">Group 1 第一组 · Product Design</span>
+            <span class="cover-pill live">unfoldialab.com/sprout/</span>
+          </div>
+          <p class="cover-team"><strong>Team 成员:</strong> Liu Xiyuan · Bryan Tjandra · Mia · Muneeb · Xiao Mengyao</p>
+        </div>
+      </div>
+
+      <div class="media-frame cover-shot anim d3">
+        <div class="live-pill"><span class="live-dot"></span>LIVE V4 PRODUCT 实机界面</div>
+        <img src="media/hero_landing.png" alt="Sprout live app">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 2: Q1 PAIN POINT + INTERACTIVE MATRIX ==================== -->
+  <section class="slide" data-title="Q1 Pain Point 痛点陈述">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q1 · PAIN POINT 痛点陈述</div>
+        <div class="interactive-tag">CLICK MATRIX BELOW 点击下方矩阵看打分</div>
+      </div>
+      <h2 class="slide-title">Understand When Listening, <span class="accent-r">Freeze</span> When Explaining Step 2.<span class="zh-title">一听就会，一讲就懵</span></h2>
+    </div>
+
+    <div class="body-area">
+      <div class="story-3">
+        <div class="card story-card anim d2">
+          <div>
+            <div class="step-tag">01 · ILLUSION OF MASTERY 虚假掌握</div>
+            <h3>Passive Read &amp; MCQ<span class="zh-sub">看懂解析、蒙对选择题</span></h3>
+            <p>Kids nod along to textbook answers and score fine on multiple-choice drills without building their own logic chain.</p>
+          </div>
+          <div class="speech-bubble">"I read the answer, I get it!"<br>「我看懂答案了，我会了！」</div>
+        </div>
+
+        <div class="card card-coral story-card anim d3">
+          <div>
+            <div class="step-tag" style="color:var(--coral);">02 · THE STEP-2 FREEZE 第二步卡壳</div>
+            <h3 style="color:var(--coral);">Deskmate Asks "Why Step 2?"<span class="zh-sub" style="color:#991B1B;">同桌一问「为什么这样算」就懵</span></h3>
+            <p style="color:#7F1D1D;">The moment a student explains a step aloud to a classmate, hidden reasoning gaps immediately surface.</p>
+          </div>
+          <div class="speech-bubble" style="background:#FFF;border-color:var(--coral-border);color:#991B1B;">"Uh... because the teacher wrote it that way?"<br>「因为老师就是这么写的...」</div>
+        </div>
+
+        <div class="card story-card anim d4">
+          <div>
+            <div class="step-tag">03 · AI ANSWER TRAP AI代答陷阱</div>
+            <h3>Current AI Spoils the Answer<span class="zh-sub">现有AI搜题1秒直接剧透答案</span></h3>
+            <p>Photo-solvers and chatbots hand over polished answers instantly, hiding broken thinking from parents and teachers.</p>
+          </div>
+          <div class="speech-bubble">Faster AI answer = less child thinking<br>AI给答案越快，孩子思考越少</div>
+        </div>
+      </div>
+
+      <div class="pain-interactive anim d4">
+        <div class="pain-top">
+          <div style="font-size:13px;font-weight:800;color:#86EFAC;">5-Candidate Pain Matrix 痛点筛选矩阵 (Phase 1 Table 1-4 · 105.8M China Primary Pupils, MOE 2024)</div>
+          <div class="pain-pills" id="painPills">
+            <button class="cand-btn active" data-cand="A">#1 A. Grades 4-6 小学高年级 (4.15)</button>
+            <button class="cand-btn" data-cand="B">B. Left-behind 留守儿童 (3.45)</button>
+            <button class="cand-btn" data-cand="C">C. Dual-income 双职工家长 (3.40)</button>
+            <button class="cand-btn" data-cand="E">E. Adult 成人自学 (3.20)</button>
+            <button class="cand-btn" data-cand="D">D. Dialect 方言家庭 (2.80)</button>
+          </div>
+        </div>
+        <div class="cand-detail" id="candDetail">
+          <span id="candDesc"><strong>Selected #1:</strong> Grades 4-6 pupils reread/memorize; adults cannot see real step-by-step understanding. (大规模 + 1学期可验证)</span>
+          <span class="cand-scores" id="candScores">DoN 4 · DoU 4 · Scale 5 · Feasible 4 · Value 4 -> 4.15 / 5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 3: Q2 SURVEY VALIDATION ==================== -->
+  <section class="slide" data-title="Q2 Survey Validation 问卷实证 (n=39)">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q2 · SURVEY VALIDATION 问卷验证 (N = 39 SHENZHEN FAMILIES)</div>
+      <h2 class="slide-title">Real Family Evidence: Passive Study &amp; AI Anxiety.<span class="zh-title">39组深圳家庭问卷实证</span></h2>
+    </div>
+
+    <div class="split-42-58">
+      <div class="kpi-col">
+        <div class="card kpi-row-card anim d2">
+          <div class="big-pct">69%</div>
+          <div>
+            <h3>Passive Rereading &amp; Memorizing<span class="zh-sub">依赖被动背诵与刷题（超过50%验证门槛）</span></h3>
+            <p>Children reread notes or solutions without ever explaining the reasoning chain in their own words.</p>
+          </div>
+        </div>
+
+        <div class="card kpi-row-card anim d3">
+          <div class="big-pct navy">56%</div>
+          <div>
+            <h3>Parents Only Check Scores<span class="zh-sub">家长仅看作业完成与分数，看不见盲区</span></h3>
+            <p>Busy parents lack a fast 2-minute window into <em>which step</em> their child truly understands.</p>
+          </div>
+        </div>
+
+        <div class="card card-coral kpi-row-card anim d4">
+          <div class="big-pct coral">58%</div>
+          <div>
+            <h3 style="color:var(--coral);">Fear AI Answer Dependency<span class="zh-sub" style="color:#991B1B;">担心孩子对AI直接给答案产生依赖</span></h3>
+            <p style="color:#7F1D1D;">Also 49% worry about screen time &amp; 46% about voice privacy. Every worry became a design requirement.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="media-frame anim d3">
+        <div class="live-pill"><span class="live-dot"></span>SURVEY DATA · N = 39 实测统计图</div>
+        <img src="media/fig_01_survey_n39.png" alt="Shenzhen survey n=39 chart">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 4: Q2 INTERVIEWS + INTERACTIVE AGE SKINS ==================== -->
+  <section class="slide" data-title="Q2 12 Interviews & 3 Age Skins 访谈与三层用户">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q2 · 12 DEEP INTERVIEWS &amp; TARGET USERS 深度访谈与目标用户</div>
+        <div class="interactive-tag">CLICK AGE SKINS RIGHT 点击右侧切换三层皮肤</div>
+      </div>
+      <h2 class="slide-title">12 Interviews Confirm: Teaching Exposes Hidden Gaps.<span class="zh-title">12场深度访谈 · 一套引擎三套皮肤</span></h2>
+    </div>
+
+    <div class="s4-grid">
+      <div class="role-2x2">
+        <div class="card role-card anim d2">
+          <div class="role-head"><span class="role-num">2</span><span class="role-title">School Leaders 校领导</span></div>
+          <p class="role-q">"We need visible thinking steps, not just finished homework."<br>强调思维过程可视化，而非只看结果。</p>
+        </div>
+        <div class="card role-card anim d2">
+          <div class="role-head"><span class="role-num">2</span><span class="role-title">Teachers 一线教师</span></div>
+          <p class="role-q">"Students who can explain Step 2 aloud never forget it in exams."<br>能讲出第二步逻辑的孩子考试从不出错。</p>
+        </div>
+        <div class="card role-card anim d3">
+          <div class="role-head"><span class="role-num">5</span><span class="role-title">Parents 家长 (G4-G9)</span></div>
+          <p class="role-q">"Give me a 2-minute summary without hovering over homework every night."<br>需要2分钟速览报告，解放晚间陪读。</p>
+        </div>
+        <div class="card card-emerald role-card anim d3">
+          <div class="role-head"><span class="role-num" style="color:var(--emerald);">3</span><span class="role-title" style="color:var(--emerald);">Teens 初中生 (12-15)</span></div>
+          <p class="role-q" style="color:#14532D;"><strong>"2/3 teens only spotted gaps when teaching a peer or sibling."</strong><br>2/3青少年只在给别人讲题时才发现自己没懂。</p>
+        </div>
+      </div>
+
+      <div class="card-dark skin-panel anim d4">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-size:12px;font-weight:800;color:#86EFAC;letter-spacing:0.06em;">INTERACTIVE · 1 CORE ENGINE, 3 AGE SKINS 一核三皮</span>
+          <span style="font-size:11.5px;color:#94A3B8;">Click to preview 点击切换</span>
+        </div>
+
+        <div class="skin-tabs" id="skinTabs">
+          <button class="skin-tab" data-skin="seed"><strong>Seed 萌芽</strong><span>Ages 3-6</span></button>
+          <button class="skin-tab active" data-skin="shoot"><strong>Shoot 幼苗 ★</strong><span>Core 7-11</span></button>
+          <button class="skin-tab" data-skin="tree"><strong>Tree 成树</strong><span>Ages 12-15</span></button>
+        </div>
+
+        <div class="skin-preview" id="skinPreview">
+          <div>
+            <div style="font-size:12px;color:#86EFAC;font-weight:800;" id="skinRole">CORE BEACHHEAD 核心主阵地 · GRADES 4-6 (105.8M PUPILS)</div>
+            <h3 style="font-size:20px;margin-top:4px;color:#FFF;" id="skinTitle">Shoot 幼苗版 (Ages 7-11)</h3>
+            <p style="font-size:13.5px;color:#CBD5E1;margin-top:6px;line-height:1.45;" id="skinDesc">Step-by-step peer teaching on primary math &amp; science, Dual-Gate Memory Wall, Citation Arena &amp; 1.4-min Parent Mastery Card.</p>
+          </div>
+          <div class="skin-chat" id="skinChat">
+            <strong>Sprout asks:</strong> "Wait, if we cut two same pizzas into 3 vs 4 slices, which slice is bigger?"<br>
+            <span style="color:#86EFAC;font-size:12.5px;">「等等，如果把两个一样大的披萨分别切3块和4块，哪一块更大？」</span>
+          </div>
+          <div class="skin-meta-row" id="skinChips">
+            <span class="skin-chip">Voice + Picture Cards</span>
+            <span class="skin-chip">Memory Wall Guard</span>
+            <span class="skin-chip">Parent Mastery Card</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 5: Q2 15x24 NEED-METRICS MATRIX + ZOOM ==================== -->
+  <section class="slide" data-title="Q2 15x24 Need-Metrics Matrix 完整需求指标矩阵">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q2 · FULL 15 &times; 24 NEED-METRICS MATRIX 完整需求-度量指标矩阵</div>
+        <div class="interactive-tag">CLICK MATRIX TO ZOOM FULLSCREEN 点击矩阵全屏放大</div>
+      </div>
+      <h2 class="slide-title">15 User Needs Mapped to 24 Measurable Metrics.<span class="zh-title">15项用户需求映射24项工程指标</span></h2>
+    </div>
+
+    <div class="matrix-layout">
+      <div class="media-frame zoomable anim d2" id="matrixZoomBtn" title="Click to zoom fullscreen">
+        <div class="live-pill"><span class="live-dot"></span>15 NEEDS &times; 24 METRICS 课程完整矩阵</div>
+        <img src="media/fig_02_need_metrics_15x24.png" alt="Full 15x24 Need-Metrics Matrix">
+        <div class="zoom-hint">Click to Zoom 点击放大查看细节</div>
+      </div>
+
+      <div class="anchor-col anim d3">
+        <div class="card card-coral anchor-item">
+          <div><h4 style="color:var(--coral);">M7 · False-Accept Rate 误判拦截</h4><p style="color:#7F1D1D;">Wrong logic never sneaks into memory.</p></div>
+          <div class="anchor-num" style="color:var(--coral);">&le; 5%</div>
+        </div>
+        <div class="card card-emerald anchor-item">
+          <div><h4 style="color:var(--emerald);">M9 · Child-Only Memory 纯童言记忆</h4><p style="color:#14532D;">Zero hidden LLM hallucination leakage.</p></div>
+          <div class="anchor-num">100%</div>
+        </div>
+        <div class="card anchor-item">
+          <div><h4>M11 · Parent Review Time 家长速览</h4><p>Full clarity without hovering every night.</p></div>
+          <div class="anchor-num" style="color:var(--navy);">&le; 2 min</div>
+        </div>
+        <div class="card anchor-item">
+          <div><h4>M1 · Reply Latency 对话响应</h4><p>Snappy classroom-ready speed in China.</p></div>
+          <div class="anchor-num" style="color:var(--navy);">&le; 3s</div>
+        </div>
+        <div class="gap-dark">
+          <strong>Competitor Gap 竞品空白:</strong> Khanmigo, Doubao &amp; homework apps tutor <em>downward</em>; zero existing tools combine <strong>step-by-step reverse teaching</strong> + <strong>100% child-only Memory Wall</strong>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 6: Q2/Q3 4 CRITICAL SUB-PROBLEMS ==================== -->
+  <section class="slide" data-title="Q2/Q3 4 Critical Sub-Problems 功能分解与一致性">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q2/Q3 · FUNCTIONAL DECOMPOSITION 功能分解与4大关键子问题</div>
+      <h2 class="slide-title">4 Critical Sub-Problems Mapped 1-to-1 to Live Features.<span class="zh-title">从概念分解到实机功能100%一致</span></h2>
+    </div>
+
+    <div class="body-area">
+      <div class="sp-4">
+        <div class="card sp-card anim d2">
+          <div>
+            <span class="sp-pill">SP1 · TEACH 教</span>
+            <h3>Break Lesson Into Steps<span class="zh-sub">把课本拆成可讲步骤</span></h3>
+            <p>Raw worksheets overwhelm 9-year-olds. We turn any topic into 3 ordered reasoning steps.</p>
+          </div>
+          <div class="sp-map-box"><strong>Live Feature 1 实机对应</strong>In-browser PDF Studio + 15 bilingual cases (PDF一键拆3步).</div>
+        </div>
+
+        <div class="card sp-card anim d2">
+          <div>
+            <span class="sp-pill">SP2 · CHECK 查</span>
+            <h3>Catch Wrong Logic Without Spoiling<span class="zh-sub">精准查错但绝不剧透</span></h3>
+            <p>Normal LLMs either agree with wrong answers or dump the solution in 1 second.</p>
+          </div>
+          <div class="sp-map-box"><strong>Live Feature 2 实机对应</strong>Dual-Gate Judge (LLM + rules) + 1 puzzled-classmate question.</div>
+        </div>
+
+        <div class="card sp-card anim d3">
+          <div>
+            <span class="sp-pill">SP3 · REMEMBER 记</span>
+            <h3>Enforce 100% Child-Only Memory<span class="zh-sub">代码级锁定只记孩子教的</span></h3>
+            <p>Prompting alone fails when LLMs leak pretrained textbook answers into quizzes.</p>
+          </div>
+          <div class="sp-map-box"><strong>Live Feature 3 实机对应</strong>AST-Isolated Memory Wall (<span class="code-pill">brain.js</span> cannot write <span class="code-pill">memory.js</span>).</div>
+        </div>
+
+        <div class="card sp-card anim d4">
+          <div>
+            <span class="sp-pill">SP4 · PROVE 证</span>
+            <h3>Prove Transfer to Child &amp; Parent<span class="zh-sub">向孩子与家长双端证明真懂</span></h3>
+            <p>Kids need fun proof that Sprout learned; parents need clear evidence in under 2 minutes.</p>
+          </div>
+          <div class="sp-map-box"><strong>Live Feature 4 实机对应</strong>Citation Arena (引用原话迎战) + 1.4-min Mastery Card PNG.</div>
+        </div>
+      </div>
+
+      <div class="bottom-bar-strip anim d4">
+        <div><strong>100% Concept-to-Product Consistency 全链路一致:</strong> Unlike disconnected concept-vs-demo prototypes, every single sub-problem (SP1 to SP4) is built and running live in V4 today.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 7: Q3 CONCEPT GENERATION & INTERACTIVE PUGH ==================== -->
+  <section class="slide" data-title="Q3 Concept Selection (D+) 概念生成与优选">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q3 · CONCEPT GENERATION &amp; PUGH SELECTION 概念生成与优选</div>
+        <div class="interactive-tag">CLICK CONCEPTS RIGHT 点击右侧对比方案得分</div>
+      </div>
+      <h2 class="slide-title">45 Ideas &rarr; TRIZ Separation &rarr; <span class="accent-g">Concept D+ Wins #1.</span><span class="zh-title">TRIZ空间分离与Pugh加权优选</span></h2>
+    </div>
+
+    <div class="s7-grid">
+      <div class="triz-col">
+        <div class="card anim d2" style="flex:1;justify-content:center;">
+          <div class="step-tag">6-3-5 BRAINWRITING · 45 IDEAS &rarr; 10 CONCEPTS</div>
+          <h3 style="font-size:19px;margin-top:6px;">Core TRIZ Contradiction 核心技术矛盾</h3>
+          <p style="font-size:14px;color:var(--slate);margin-top:6px;line-height:1.46;">Sprout must be <strong>smart enough to catch misconceptions</strong>, yet <strong>blank enough to never leak untaught answers</strong>.</p>
+        </div>
+
+        <div class="card card-emerald anim d3" style="flex:1.25;justify-content:space-between;">
+          <div>
+            <div class="step-tag">TRIZ SPATIAL SEPARATION 空间分离防幻觉</div>
+            <div class="triz-wall">
+              <div class="triz-node"><strong>Smart AI Checker</strong><span>双门禁校验层<br>Checks step logic</span></div>
+              <div class="wall-sep">||</div>
+              <div class="triz-node" style="border-color:var(--emerald);"><strong>Child Memory</strong><span>纯儿童记忆层<br>Verified words only</span></div>
+            </div>
+          </div>
+          <p style="font-size:13px;color:#14532D;font-weight:700;">Separated in code architecture: AI verifies, but NEVER writes directly to Sprout's memory.</p>
+        </div>
+      </div>
+
+      <div class="card pugh-card anim d3">
+        <div>
+          <div class="step-tag">WEIGHTED PUGH MATRIX (10 USER-WEIGHTED CRITERIA)</div>
+          <h3 style="font-size:18px;margin-top:4px;">Click a Concept to Inspect Trade-offs 点击查看方案对比</h3>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;" id="pughList">
+          <div class="pugh-row win selected" data-c="Dp">
+            <div class="pugh-top"><span class="pugh-name">Concept D+ · Hybrid Private Duel (胜出方案)</span><span class="pugh-score">3.99 / 5</span></div>
+            <div class="pugh-track"><div class="pugh-fill" style="width:80%;"></div></div>
+          </div>
+          <div class="pugh-row" data-c="B">
+            <div class="pugh-top"><span class="pugh-name">Concept B · Safe Solo Peer Tutor (纯单人教中学)</span><span class="pugh-score" style="color:var(--navy);">3.80 / 5</span></div>
+            <div class="pugh-track"><div class="pugh-fill" style="width:76%;"></div></div>
+          </div>
+          <div class="pugh-row" data-c="D">
+            <div class="pugh-top"><span class="pugh-name">Concept D · Open Social Arena (开放竞技场)</span><span class="pugh-score" style="color:var(--slate);">3.62 / 5</span></div>
+            <div class="pugh-track"><div class="pugh-fill" style="width:72%;"></div></div>
+          </div>
+          <div class="pugh-row" data-c="C">
+            <div class="pugh-top"><span class="pugh-name">Concept C · Socratic Chat Only (纯苏格拉底对话)</span><span class="pugh-score" style="color:var(--muted);">3.45 / 5</span></div>
+            <div class="pugh-track"><div class="pugh-fill" style="width:69%;"></div></div>
+          </div>
+        </div>
+
+        <div class="pugh-inspector" id="pughInspector">
+          <strong>Why Concept D+ Wins (#1 · 3.99/5):</strong> Combines Concept B's safe Dual-Gate Checker + invite-only quote-free duels (fixing D's privacy minus!) + parent mastery card. 融合B的安全校验与私密竞技场，彻底消除隐私风险。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 8: Q3 LIVE INTERACTIVE SIMULATOR ==================== -->
+  <section class="slide" data-title="Q3 Live Peer-Teaching Simulator 实时交互模拟器">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q3 · INTERACTIVE MECHANISM 教中学实时交互模拟器</div>
+        <div class="interactive-tag">LIVE DEMO · CLICK STEPS 1 &rarr; 2 &rarr; 3 点击左侧三步现场演示</div>
+      </div>
+      <h2 class="slide-title">How Learn-by-Teaching Works Live: <span class="accent-g">1/3 vs 1/4.</span><span class="zh-title">同桌式逐步教中学 · 现场点击体验</span></h2>
+    </div>
+
+    <div class="sim-layout">
+      <div class="sim-controls anim d2">
+        <div class="card" style="padding:13px 16px;background:var(--surface-soft);">
+          <div class="step-tag">REAL PRIMARY MATH TRAP 小学经典错题</div>
+          <div style="font-size:17px;font-weight:850;margin-top:4px;">"Why is 1/3 bigger than 1/4?"<span class="zh-sub">「为什么 1/3 比 1/4 大？」</span></div>
+        </div>
+
+        <button class="sim-btn active-wrong" data-step="1">
+          <div class="sim-num" style="background:var(--coral);">1</div>
+          <div>
+            <strong>Child Sends Wrong Logic 错解演示</strong>
+            <span>"4 is bigger than 3, so 1/4 &gt; 1/3!"</span>
+          </div>
+        </button>
+
+        <button class="sim-btn" data-step="2">
+          <div class="sim-num" style="background:var(--emerald);">2</div>
+          <div>
+            <strong>Child Self-Corrects 正解解锁</strong>
+            <span>"Fewer equal slices means each piece is bigger!"</span>
+          </div>
+        </button>
+
+        <button class="sim-btn" data-step="3">
+          <div class="sim-num" style="background:#2563EB;">3</div>
+          <div>
+            <strong>Arena Transfer Test 竞技场迁移验收</strong>
+            <span>New Cake Problem solved using ONLY child's memory</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="card-dark sim-stage anim d3" id="simStage">
+        <div class="sim-header-bar">
+          <span><strong>Sprout Live Engine</strong> · Dual-Gate Judge + Memory Wall</span>
+          <span class="sim-status-pill" id="simStatus">BLOCKED AT MEMORY WALL</span>
+        </div>
+
+        <div class="sim-chat-box" id="simChat">
+          <div class="chat-msg chat-child">
+            <strong>Child 孩子讲解:</strong> "1/4 is bigger than 1/3 because 4 is bigger than 3!"<br>
+            <span style="color:#CBD5E1;font-size:13px;">「1/4比1/3大，因为4比3大！」</span>
+          </div>
+          <div class="chat-gate blocked">
+            <span>[X]</span>
+            <span>DUAL-GATE JUDGE: Inverted denominator trap caught -> BLOCKED BY MEMORY WALL (Not Saved / 拦截未写入)</span>
+          </div>
+          <div class="chat-msg chat-sprout">
+            <strong>Sprout (Puzzled Classmate 好奇同桌):</strong> "Wait, let's check before I write that down! If we cut two identical pizzas into 3 vs 4 equal slices, which slice is bigger?"<br>
+            <span style="color:#86EFAC;font-size:13px;">「等等先别记！把两个一样大的披萨分别切成3块和4块，哪一块更大呀？」</span>
+          </div>
+        </div>
+
+        <div class="mem-footer">
+          <span>Child Memory Store <code>memory.js</code>:</span>
+          <code id="simMemCount">0 verified rules saved (Protected)</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 9: Q4 LIVE DEMO GIF 1 ==================== -->
+  <section class="slide" data-title="Q4 Demo GIF 1: Memory Wall 实机演示1">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q4 · LIVE DEMO 1 (SP1 &amp; SP2) 实机动态演示 1</div>
+      <h2 class="slide-title">Catching Mistakes <span class="accent-r">Without Spoiling.</span><span class="zh-title">实时拦截错误推理，绝不剧透答案</span></h2>
+    </div>
+
+    <div class="demo-split">
+      <div class="media-frame anim d2">
+        <div class="live-pill"><span class="live-dot red"></span>LIVE UI · MEMORY WALL 实机录屏</div>
+        <img src="media/demo_02_memory_wall.gif" alt="Sprout Memory Wall live GIF">
+      </div>
+
+      <div class="takeaways">
+        <div class="card take-card anim d2">
+          <div class="num-circle">1</div>
+          <div>
+            <h3>PDF to 3-Step Studio<span class="zh-sub">PDF一键拆解3步讲题</span></h3>
+            <p>Upload any school handout or pick from <strong>15 built-in bilingual cases</strong> ready to teach in seconds.</p>
+          </div>
+        </div>
+
+        <div class="card take-card anim d3">
+          <div class="num-circle">2</div>
+          <div>
+            <h3>Dual-Gate Step Judge<span class="zh-sub">双门禁推理校验</span></h3>
+            <p>Combines LLM reasoning check with deterministic rule gates on every explanation step.</p>
+          </div>
+        </div>
+
+        <div class="card card-coral take-card anim d4">
+          <div class="num-circle" style="background:#FFF;border-color:var(--coral-border);color:var(--coral);">3</div>
+          <div>
+            <h3 style="color:var(--coral);">Zero Answer-Spoiling<span class="zh-sub" style="color:#991B1B;">零剧透启发自纠</span></h3>
+            <p style="color:#7F1D1D;">Red Memory Wall blocks wrong logic and nudges the child with <strong>1 puzzled-classmate question</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 10: Q4 LIVE DEMO GIF 2 ==================== -->
+  <section class="slide" data-title="Q4 Demo GIF 2: Arena & Parent Card 实机演示2">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q4 · LIVE DEMO 2 (SP3 &amp; SP4) 实机动态演示 2</div>
+      <h2 class="slide-title">Memory Wall, Citation Arena &amp; <span class="accent-g">Parent Card.</span><span class="zh-title">记忆墙、引用竞技场与1.4分钟家长卡</span></h2>
+    </div>
+
+    <div class="demo-split">
+      <div class="media-frame anim d2">
+        <div class="live-pill"><span class="live-dot"></span>LIVE UI · ARENA &amp; CARD 实机录屏</div>
+        <img src="media/demo_03_arena_card.gif" alt="Sprout Arena and Parent Card GIF">
+      </div>
+
+      <div class="takeaways">
+        <div class="card take-card anim d2">
+          <div class="num-circle">1</div>
+          <div>
+            <h3>AST-Isolated Memory Wall<span class="zh-sub">代码级记忆隔离墙</span></h3>
+            <p><span class="code-pill">brain.js</span> structurally cannot write to <span class="code-pill">memory.js</span>, eliminating silent LLM leaks.</p>
+          </div>
+        </div>
+
+        <div class="card take-card anim d3">
+          <div class="num-circle">2</div>
+          <div>
+            <h3>Citation Arena<span class="zh-sub">引用原话迁移竞技场</span></h3>
+            <p>Sprout solves brand-new transfer questions citing <strong>ONLY the child's own saved words</strong>.</p>
+          </div>
+        </div>
+
+        <div class="card card-emerald take-card anim d4">
+          <div class="num-circle" style="background:#FFF;">3</div>
+          <div>
+            <h3 style="color:var(--emerald);">1.4-Min Mastery Card<span class="zh-sub" style="color:#14532D;">1.4分钟家长速览掌握卡</span></h3>
+            <p style="color:#14532D;">Shareable 1200&times;760 PNG card proves what the child taught, fixed, and mastered.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 11: Q3 PHASE 3 VERIFICATION ==================== -->
+  <section class="slide" data-title="Q3 Phase 3 China Proof 第三阶段工程实测">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q3 · PHASE 3 VERIFICATION 第三阶段工程实测</div>
+      <h2 class="slide-title">Verified &amp; Live in <span class="accent-g">Mainland China Without VPN.</span><span class="zh-title">国内免VPN直连，全链路工程实测</span></h2>
+    </div>
+
+    <div class="eng-split">
+      <div class="proof-2x2">
+        <div class="card proof-card anim d2">
+          <div class="proof-val" style="font-size:clamp(22px,2.1vw,30px);">No-VPN Failover</div>
+          <div>
+            <div class="proof-lbl">国内免VPN直连容灾</div>
+            <div class="proof-desc">Vertex AI &rarr; DeepSeek / Paratera automatic routing built for China classrooms.</div>
+          </div>
+        </div>
+
+        <div class="card proof-card anim d2">
+          <div class="proof-val">2.10s</div>
+          <div>
+            <div class="proof-lbl">Median Reply 中位响应</div>
+            <div class="proof-desc">Beats M1 (&le;3s) target end-to-end across live step-checking dialogues.</div>
+          </div>
+        </div>
+
+        <div class="card proof-card anim d3">
+          <div class="proof-val">0.006 RMB</div>
+          <div>
+            <div class="proof-lbl">Cost / Activity 单次成本</div>
+            <div class="proof-desc">Under 1 fen per full 3-step teaching session, viable for school-wide rollout.</div>
+          </div>
+        </div>
+
+        <div class="card card-emerald proof-card anim d3">
+          <div class="proof-val">47 / 47</div>
+          <div>
+            <div class="proof-lbl" style="color:var(--emerald);">Tests Passing 测试全绿</div>
+            <div class="proof-desc" style="color:#14532D;">Unit, Dual-Gate Judge, AST isolation &amp; headless browser QA all green.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="media-frame anim d4">
+        <div class="live-pill"><span class="live-dot"></span>LIVE APP · SETUP &amp; TEACH 实机运行</div>
+        <img src="media/demo_01_setup_teach.gif" alt="Live Sprout setup GIF">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 12: Q4 & Q5 55-SECOND HIGHLIGHT FILM ==================== -->
+  <section class="slide slide-dark" data-title="Q4/Q5 55s Highlight Film 55秒精华短片">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q4 &amp; Q5 · PART II · 55-SECOND HIGHLIGHT FILM 产品精华演示视频 (55秒)</div>
+      <h2 class="slide-title">Sprout in Action: 55-Second Consistent-Angle Demo<span class="zh-title">55秒固定视角实机精华演示</span></h2>
+    </div>
+
+    <div class="cinema-body anim d2">
+      <div class="video-box">
+        <video id="demoVideo" controls playsinline preload="metadata" src="media/sprout-highlight-60s.mp4"></video>
+      </div>
+      <div class="beats-row">
+        <span class="beat-pill">1. Setup 建课</span>
+        <span style="color:#64748B;">&rarr;</span>
+        <span class="beat-pill">2. Memory Wall 拦截</span>
+        <span style="color:#64748B;">&rarr;</span>
+        <span class="beat-pill">3. Self-Correct 自纠</span>
+        <span style="color:#64748B;">&rarr;</span>
+        <span class="beat-pill">4. Arena &amp; Mastery Card 证明</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 13: Q5 HOW WE BUILT IT WITH AI (SIMPLE 4 STEPS) ==================== -->
+  <section class="slide" data-title="Q5 How We Used AI (1/2) 4步AI工作流">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>Q5 · HOW WE BUILT IT WITH AI (1/2) 我们如何用 AI 从零做出产品和视频</div>
+      <h2 class="slide-title">4 Simple Steps: From Idea to Live App &amp; Demo Film.<span class="zh-title">普通团队也能直接抄作业的 4 步 AI 工作流</span></h2>
+    </div>
+
+    <div class="body-area">
+      <div class="wf-4">
+        <div class="card wf-card anim d2">
+          <div>
+            <span class="wf-badge">STEP 1 · PLAN 规划</span>
+            <h3>Research &amp; Ideas<span class="zh-sub">调研整理与头脑风暴</span></h3>
+            <p>Fed 12 interviews &amp; 39 surveys into AI to cluster pain points, build our 15&times;24 matrix, and brainstorm 45 ideas in hours.</p>
+          </div>
+          <div class="tool-row">
+            <span class="tool-tag">Gemini</span>
+            <span class="tool-tag">ChatGPT</span>
+          </div>
+        </div>
+
+        <div class="card wf-card anim d2">
+          <div>
+            <span class="wf-badge">STEP 2 · BUILD 开发</span>
+            <h3>Build &amp; Auto-Check App<span class="zh-sub">AI 写代码并自动点测</span></h3>
+            <p>Described features in plain language: AI agents coded the real live site and auto-clicked every button to catch bugs.</p>
+          </div>
+          <div class="tool-row">
+            <span class="tool-tag">Antigravity (Gemini)</span>
+            <span class="tool-tag">Codex</span>
+          </div>
+        </div>
+
+        <div class="card wf-card anim d3">
+          <div>
+            <span class="wf-badge">STEP 3 · VOICE 配音</span>
+            <h3>Generate AI Voice First<span class="zh-sub">先生成自然配音与时间点</span></h3>
+            <p>Wrote a 1-minute story script first. AI generated natural narration AND marked the exact second of every spoken word.</p>
+          </div>
+          <div class="tool-row">
+            <span class="tool-tag">Edge-TTS (Free)</span>
+            <span class="tool-tag">ElevenLabs</span>
+          </div>
+        </div>
+
+        <div class="card card-emerald wf-card anim d4">
+          <div>
+            <span class="wf-badge" style="background:#FFF;">STEP 4 · RECORD 录屏</span>
+            <h3 style="color:var(--emerald);">AI Records Our Screen<span class="zh-sub" style="color:#14532D;">AI 控制浏览器自动录屏</span></h3>
+            <p style="color:#14532D;">No shaky hand recording! <strong>Gemini + Playwright</strong> clicked our real app in sync with the voice and exported the film.</p>
+          </div>
+          <div class="tool-row" style="border-color:var(--emerald-border);">
+            <span class="tool-tag">Gemini + Playwright</span>
+            <span class="tool-tag">Auto-Captions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-bar-strip anim d4">
+        <div><strong>Why Classmates Love This 为什么好用:</strong> Whenever you tweak a button or sentence, AI re-records the entire synced demo video in <strong>1 click</strong> (zero manual re-filming!).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 14: Q5 INTERACTIVE AI TRICKS (HW vs SW) ==================== -->
+  <section class="slide" data-title="Q5 4 AI Tricks (2/2) 软硬件通用秘籍">
+    <div class="slide-header anim d1">
+      <div class="eyebrow-row">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Q5 · 4 SIMPLE AI DEMO TRICKS (2/2) 软硬件通用 · 4个直接能用的AI秘籍</div>
+        <div class="filter-bar" id="teamFilter">
+          <button class="filter-btn active" data-team="all">All Teams 全部</button>
+          <button class="filter-btn" data-team="hw">Hardware Team 硬件组</button>
+          <button class="filter-btn" data-team="sw">Software Team 软件组</button>
+        </div>
+      </div>
+      <h2 class="slide-title">4 Practical AI Tricks Any Team Can Use Before Dec 31.<span class="zh-title">不用懂复杂代码，全班都能复用的演示技巧</span></h2>
+    </div>
+
+    <div class="tricks-2x2" id="tricksGrid">
+      <div class="card trick-card anim d2" data-tags="sw hw">
+        <div>
+          <div class="trick-head">
+            <h3>1. Let AI Click &amp; Record Your Screen<span class="zh-sub">让 AI 帮你操作并录屏，告别手抖</span></h3>
+            <span class="trick-tool">Gemini + Playwright</span>
+          </div>
+          <p style="margin-top:8px;">Manual screen recording causes awkward pauses &amp; shaky cursors. Let AI control the browser with <strong>Playwright</strong> for smooth clicks, 1 fixed angle, and 1-click re-takes.</p>
+        </div>
+        <div class="trick-foot">Hardware Tip 硬件组: Lock 1 fixed CAD turntable or tripod angle too!</div>
+      </div>
+
+      <div class="card card-emerald trick-card anim d2" data-tags="sw hw">
+        <div>
+          <div class="trick-head">
+            <h3 style="color:var(--emerald);">2. Voice First, Video Second<span class="zh-sub" style="color:#14532D;">先配音，再卡点出画面</span></h3>
+            <span class="trick-tool" style="background:var(--emerald);">Edge-TTS / ElevenLabs</span>
+          </div>
+          <p style="margin-top:8px;color:#14532D;">Never record video first and rush your voice! Generate AI narration <strong>first</strong> (slightly slower with short breaths), then match every clip to the exact spoken word.</p>
+        </div>
+        <div class="trick-foot">Result 效果: Relaxed, crisp classroom pacing 节奏自然不冷场</div>
+      </div>
+
+      <div class="card card-coral trick-card anim d3" data-tags="hw sw">
+        <div>
+          <div class="trick-head">
+            <h3 style="color:var(--coral);">3. Use the Right AI for Each Shot<span class="zh-sub" style="color:#991B1B;">选对AI工具：绝不用视频AI画界面/图纸</span></h3>
+            <span class="trick-tool" style="background:var(--coral);">Kling / Veo / Sora</span>
+          </div>
+          <p style="margin-top:8px;color:#7F1D1D;"><strong>NEVER</strong> ask Sora or Kling to draw app UI text or exact hardware CAD (text &amp; dimensions melt!). Record real UI/CAD, and use <strong>Kling / Veo ONLY for short human story scenes</strong>.</p>
+        </div>
+        <div class="trick-foot" style="color:#991B1B;border-color:var(--coral-border);">Rule 原则: Real screen/CAD + AI human B-roll only</div>
+      </div>
+
+      <div class="card trick-card anim d4" data-tags="hw sw">
+        <div>
+          <div class="trick-head">
+            <h3>4. One Consistent Look + Big Captions<span class="zh-sub">固定画风/角色参考图 + 清晰双语大字幕</span></h3>
+            <span class="trick-tool">CapCut / FFmpeg</span>
+          </div>
+          <p style="margin-top:8px;">Keep <strong>1 character reference sheet</strong> &amp; 1 camera angle across clips so viewers never get lost. Add big synced captions &amp; boost voice volume for classroom speakers.</p>
+        </div>
+        <div class="trick-foot">Bonus 加分: Bilingual slides + clear captions = instant understanding</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 15: SUMMARY & TRY LIVE QR ==================== -->
+  <section class="slide slide-dark" data-title="Summary & Live QR 总结与现场体验">
+    <div class="slide-header anim d1">
+      <div class="eyebrow"><span class="eyebrow-dot"></span>SUMMARY &amp; LIVE DEMO 总结与现场扫码体验</div>
+      <h2 class="slide-title">Try <span style="color:#4ADE80;">Sprout 芽伴</span> Live Right Now.<span class="zh-title">欢迎扫码免VPN体验 · 感谢聆听</span></h2>
+    </div>
+
+    <div class="s15-grid">
+      <div class="recap-list anim d2">
+        <div class="recap-item"><span class="q-pill">Q1</span><div><strong>Pain Point 痛点:</strong> "Understand when listening, freeze at Step 2" (#1 of 5 candidates, 4.15/5, 105.8M pupils).</div></div>
+        <div class="recap-item"><span class="q-pill">Q2</span><div><strong>Validation 需求:</strong> n=39 Shenzhen survey (69% passive) + 12 interviews + full 15&times;24 matrix &rarr; 4 sub-problems.</div></div>
+        <div class="recap-item"><span class="q-pill">Q3</span><div><strong>Solution 方案:</strong> TRIZ separation + Concept D+ (3.99/5), live in China without VPN (2.10s, 0.006 RMB, 47/47 tests).</div></div>
+        <div class="recap-item"><span class="q-pill">Q4</span><div><strong>Features 特色:</strong> PDF 3-Step Studio, Dual-Gate Judge, AST Memory Wall, Citation Arena &amp; 1.4-min Parent Card.</div></div>
+        <div class="recap-item"><span class="q-pill">Q5</span><div><strong>AI Playbook 分享:</strong> 4-step AI build &amp; auto-record workflow (Gemini + Playwright + Edge-TTS) reusable by every team.</div></div>
+      </div>
+
+      <div class="qr-card anim d3">
+        <div style="font-size:12px;font-weight:800;color:var(--emerald);letter-spacing:0.06em;">SCAN ON PHONE · NO VPN NEEDED</div>
+        <img src="media/fig_06_qr_live.png" alt="QR code to unfoldialab.com/sprout/">
+        <a class="qr-url" href="https://unfoldialab.com/sprout/" target="_blank" rel="noopener">unfoldialab.com/sprout/</a>
+        <div style="font-size:13.5px;font-weight:700;color:var(--slate);text-align:center;">
+          Thank you! Questions welcome.<br>谢谢老师和同学，欢迎提问！
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Matrix Zoom Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">Close (Esc)</button>
+  <img src="media/fig_02_need_metrics_15x24.png" alt="Zoomed 15x24 Need-Metrics Matrix">
+</div>
+
+<!-- Speaker Notes Drawer -->
+<div class="notes-drawer" id="notesDrawer">
+  <h4>Speaker Notes (Press N to hide)</h4>
+  <p id="notesText"></p>
+</div>
+
+<!-- Overview Modal -->
+<div class="overview-modal" id="overviewModal">
+  <div class="ov-top">
+    <h3 style="font-size:20px;font-weight:800;">All 15 Slides · Click to Jump (Esc to close)</h3>
+    <button class="filter-btn" id="ovCloseBtn">Close</button>
+  </div>
+  <div class="ov-grid" id="ovGrid"></div>
+</div>
+
+<!-- Floating Control Bar -->
+<div class="ctrl-bar" aria-label="Presentation controls">
+  <button class="ctrl-btn" id="prevBtn" title="Previous (Left Arrow)">&lsaquo;</button>
+  <span class="ctrl-count" id="slideCount">1 / 15</span>
+  <button class="ctrl-btn" id="nextBtn" title="Next (Right Arrow / Space)">&rsaquo;</button>
+  <button class="ctrl-btn" id="laserBtn" title="Virtual Laser Pointer (L)">&#9679;</button>
+  <button class="ctrl-btn" id="notesBtn" title="Speaker Notes (N)">N</button>
+  <button class="ctrl-btn" id="gridBtn" title="Slide Overview (G)">&#9638;</button>
+  <button class="ctrl-btn" id="fsBtn" title="Fullscreen (F)">&#x26F6;</button>
+</div>
+
+<script>
+(function() {
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+
+  const progressFill = document.getElementById('progressFill');
+  const slideCount = document.getElementById('slideCount');
+  const notesDrawer = document.getElementById('notesDrawer');
+  const notesText = document.getElementById('notesText');
+  const overviewModal = document.getElementById('overviewModal');
+  const ovGrid = document.getElementById('ovGrid');
+  const demoVideo = document.getElementById('demoVideo');
+  const laserDot = document.getElementById('laserDot');
+  const laserBtn = document.getElementById('laserBtn');
+
+  const speakerNotes = [
+    "Good morning Professor Zeng and classmates! We are Group 1 presenting Sprout (芽伴), the AI friend that only knows what you teach it. Today's bilingual deck follows the exact course design spine, includes live interactive demos right inside the slides, and shares our simple 4-step AI workflow any team can copy.",
+    "Everyone recognizes this moment: you read a solution and feel confident, until your deskmate asks 'Why Step 2?' and you freeze. From 5 candidate pain points in Phase 1 Table 1-4, Grades 4-6 ranked #1 at 4.15/5 across 105.8M primary students. Click any candidate pill to inspect its exact weighted score.",
+    "Our Shenzhen survey of 39 families validated two pre-registered rules: 69% of children rely on passive rereading, and 56% of parents only see final scores. Crucially, 58% fear AI answer dependency, which directly shaped our anti-spoiling design.",
+    "Twelve deep interviews across school leaders, teachers, parents, and teens confirmed that 2 out of 3 teens only spotted their own gaps when teaching someone else. Click the 3 age skins on the right to see how one core engine adapts from Seed to our Core Shoot beachhead and Tree.",
+    "Here is our complete 15-by-24 Need-Metrics Matrix from Phase 1 Chapter 3 (click the chart to zoom fullscreen). Key anchor targets include <=5% false-accepts (M7), 100% child-only memory purity (M9), <=2-minute parent clarity (M11), and <=3s latency (M1).",
+    "Following Professor Zeng's feedback, we distilled our functional decomposition into 4 critical sub-problems (Teach, Check, Remember, Prove) mapped 1-to-1 to our 4 live V4 features for 100% concept-to-product consistency.",
+    "We generated 45 ideas via 6-3-5 brainwriting and solved the core TRIZ contradiction using spatial separation: the Smart AI Checker cannot write directly to Child Memory. Hybrid Concept D+ won Pugh scoring at 3.99/5 by combining B's safe checker with invite-only quote-free duels.",
+    "Let's test Sprout live right here on 'Why is 1/3 bigger than 1/4?' Click Step 1: wrong logic is blocked at the red Memory Wall and triggers 1 puzzled-classmate pizza question. Click Step 2: self-correction unlocks Child Memory. Click Step 3: Sprout solves a brand-new Cake problem citing only the child's own words!",
+    "This live recording shows SP1 and SP2 running in our deployed app: upload any PDF to create a 3-step lesson, and watch how the red Memory Wall catches an Earth-shadow misconception without spoiling the answer.",
+    "This second live recording shows SP3 and SP4: AST-isolated Memory Wall, the Citation Arena answering new questions using ONLY the child's saved notes, and the 1.4-minute Parent Mastery Card export.",
+    "In Phase 3 testing, Sprout runs live in Mainland China without a VPN via automatic Vertex AI to DeepSeek/Paratera failover, achieving 2.10s median speed, 0.006 RMB cost per activity, and 47/47 automated tests passing.",
+    "Now for Part II: let's watch our tight 55-second consistent-angle highlight film showing the full journey from setup to Memory Wall, self-correction, Arena proof, and Parent Mastery Card.",
+    "How did we build both the live product and this video with AI? Here is our simple 4-step workflow anyone can copy: Gemini/ChatGPT for research, Antigravity & Codex to build and auto-test the site, free Edge-TTS for voice first, and Gemini + Playwright to auto-click and record the screen smoothly.",
+    "Finally, here are 4 practical tricks any hardware or software team can use before December 31 (click Hardware or Software filter above!). Key rule: never use Sora or Kling for UI text or CAD dimensions; use real captures plus short AI human B-roll.",
+    "To wrap up across Q1 to Q5: validated pain point, complete 15x24 rigor, live No-VPN product, and reusable AI workflow. Scan the QR code to try Sprout live on your phone right now without a VPN. Thank you, and we welcome your questions!"
+  ];
+
+  function goTo(idx) {
+    if (idx < 0 || idx >= total) return;
+    if (current === 11 && idx !== 11 && demoVideo && !demoVideo.paused) demoVideo.pause();
+    slides[current].classList.remove('active');
+    current = idx;
+    slides[current].classList.add('active');
+    progressFill.style.width = ((current + 1) / total * 100) + '%';
+    slideCount.textContent = (current + 1) + ' / ' + total;
+    notesText.textContent = speakerNotes[current] || '';
+    updateOverviewActive();
+  }
+
+  // Overview grid
+  slides.forEach((s, i) => {
+    const c = document.createElement('div');
+    c.className = 'ov-card' + (i === 0 ? ' current' : '');
+    c.innerHTML = '<div class="ov-num">SLIDE ' + String(i + 1).padStart(2, '0') + '</div><div class="ov-title">' + (s.dataset.title || '') + '</div>';
+    c.addEventListener('click', () => { goTo(i); overviewModal.classList.remove('open'); });
+    ovGrid.appendChild(c);
+  });
+  function updateOverviewActive() {
+    Array.from(ovGrid.children).forEach((el, i) => el.classList.toggle('current', i === current));
+  }
+
+  // Controls
+  document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
+  document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
+  document.getElementById('notesBtn').addEventListener('click', () => notesDrawer.classList.toggle('open'));
+  document.getElementById('gridBtn').addEventListener('click', () => overviewModal.classList.toggle('open'));
+  document.getElementById('ovCloseBtn').addEventListener('click', () => overviewModal.classList.remove('open'));
+  document.getElementById('fsBtn').addEventListener('click', () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen().catch(() => {});
+  });
+
+  // Virtual Laser Pointer (L key or button)
+  function toggleLaser() {
+    const on = document.body.classList.toggle('laser-on');
+    laserBtn.classList.toggle('on', on);
+  }
+  laserBtn.addEventListener('click', toggleLaser);
+  window.addEventListener('mousemove', (e) => {
+    if (document.body.classList.contains('laser-on')) {
+      laserDot.style.left = e.clientX + 'px';
+      laserDot.style.top = e.clientY + 'px';
+    }
+  });
+
+  // Keyboard navigation
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      overviewModal.classList.remove('open');
+      document.getElementById('lightbox').classList.remove('open');
+      return;
+    }
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || (e.key === ' ' && e.target.tagName !== 'BUTTON')) {
+      e.preventDefault(); goTo(current + 1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault(); goTo(current - 1);
+    } else if (e.key === 'Home') { goTo(0); }
+    else if (e.key === 'End') { goTo(total - 1); }
+    else if (e.key === 'n' || e.key === 'N') { notesDrawer.classList.toggle('open'); }
+    else if (e.key === 'g' || e.key === 'G' || e.key === 'o' || e.key === 'O') { overviewModal.classList.toggle('open'); }
+    else if (e.key === 'l' || e.key === 'L') { toggleLaser(); }
+    else if (e.key === 'f' || e.key === 'F') {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+      else document.exitFullscreen().catch(() => {});
+    }
+  });
+
+  // INTERACTIVE 1: Slide 2 Pain Matrix Candidate Inspector
+  const candData = {
+    A: { desc: '<strong>Selected #1:</strong> Grades 4-6 pupils reread/memorize; adults cannot see real step-by-step understanding. (规模最大 + 1学期可落地验证)', scores: 'DoN 4 · DoU 4 · Scale 5 · Feasible 4 · Value 4 -> 4.15 / 5' },
+    B: { desc: '<strong>Candidate B:</strong> Left-behind children have no listener at home to hear them explain lessons. (需求强但实地样本接触与可行性受限)', scores: 'DoN 4 · DoU 4 · Scale 3 · Feasible 3 · Value 3 -> 3.45 / 5' },
+    C: { desc: '<strong>Candidate C:</strong> Dual-income parents lack evening time to check homework. (核心在家长时间而非孩子主动讲题机制)', scores: 'DoN 3 · DoU 3 · Scale 4 · Feasible 4 · Value 3 -> 3.40 / 5' },
+    E: { desc: '<strong>Candidate E:</strong> Adult self-learners cannot tell if they mastered concepts. (成人学习工具红海，未满足度DoU偏低)', scores: 'DoN 3 · DoU 2 · Scale 4 · Feasible 4 · Value 3 -> 3.20 / 5' },
+    D: { desc: '<strong>Candidate D:</strong> Minority-language / dialect families face school review barriers. (受众规模小、语音技术门槛高)', scores: 'DoN 3 · DoU 4 · Scale 2 · Feasible 2 · Value 3 -> 2.80 / 5' }
+  };
+  document.querySelectorAll('#painPills .cand-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#painPills .cand-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const d = candData[btn.dataset.cand];
+      document.getElementById('candDesc').innerHTML = d.desc;
+      document.getElementById('candScores').textContent = d.scores;
+    });
+  });
+
+  // INTERACTIVE 2: Slide 4 Age Skin Switcher
+  const skinData = {
+    seed: {
+      role: 'TIER 1 · EARLY STORYTELLING 语音启蒙阶段',
+      title: 'Seed 萌芽版 (Ages 3-6)',
+      desc: 'Voice-only 1-sentence storytelling with parent co-play and a strict 10-minute gentle session limit.',
+      chat: '<strong>Sprout asks:</strong> "Ooh, why did the tiny seed need sunlight to grow tall?"<br><span style="color:#86EFAC;font-size:12.5px;">「哇，小种子为什么晒太阳才能长高高呀？」</span>',
+      chips: ['Voice-Only Input', 'Parent Co-Play', '10-Min Cap']
+    },
+    shoot: {
+      role: 'CORE BEACHHEAD 核心主阵地 · GRADES 4-6 (105.8M PUPILS)',
+      title: 'Shoot 幼苗版 (Ages 7-11)',
+      desc: 'Step-by-step peer teaching on primary math & science, Dual-Gate Memory Wall, Citation Arena & 1.4-min Parent Mastery Card.',
+      chat: '<strong>Sprout asks:</strong> "Wait, if we cut two same pizzas into 3 vs 4 slices, which slice is bigger?"<br><span style="color:#86EFAC;font-size:12.5px;">「等等，把两个一样大的披萨分别切3块和4块，哪一块更大？」</span>',
+      chips: ['Voice + Picture Cards', 'Memory Wall Guard', 'Parent Mastery Card']
+    },
+    tree: {
+      role: 'TIER 3 · EXAM TRANSFER 初中进阶阶段',
+      title: 'Tree 成树版 (Ages 12-15)',
+      desc: 'Calm, non-cartoon typing workspace focusing on WHY / WHAT-IF multi-step proofs and student-owned review notes.',
+      chat: '<strong>Sprout asks:</strong> "You proved Step 1, but what happens if friction doubles on that slope?"<br><span style="color:#86EFAC;font-size:12.5px;">「第一步成立，但如果斜坡摩擦力翻倍，结论还成立吗？」</span>',
+      chips: ['Calm Teen UI', 'WHY / WHAT-IF Probes', 'Self-Owned Notes']
+    }
+  };
+  document.querySelectorAll('#skinTabs .skin-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('#skinTabs .skin-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const s = skinData[tab.dataset.skin];
+      document.getElementById('skinRole').textContent = s.role;
+      document.getElementById('skinTitle').textContent = s.title;
+      document.getElementById('skinDesc').textContent = s.desc;
+      document.getElementById('skinChat').innerHTML = s.chat;
+      document.getElementById('skinChips').innerHTML = s.chips.map(c => '<span class="skin-chip">' + c + '</span>').join('');
+    });
+  });
+
+  // INTERACTIVE 3: Slide 5 Matrix Lightbox Zoom
+  const lightbox = document.getElementById('lightbox');
+  document.getElementById('matrixZoomBtn').addEventListener('click', () => lightbox.classList.add('open'));
+  lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
+  document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+
+  // INTERACTIVE 4: Slide 7 Pugh Concept Inspector
+  const pughData = {
+    Dp: '<strong>Why Concept D+ Wins (#1 · 3.99/5):</strong> Combines Concept B\'s safe Dual-Gate Checker + invite-only quote-free duels (fixing D\'s privacy minus!) + parent mastery card. 融合B的安全校验与私密竞技场，彻底消除隐私风险。',
+    B: '<strong>Concept B (3.80/5 · Safest Solo Core):</strong> Zero privacy risks and strong pedagogical verification (+6 in screening), but lower long-term replay motivation without friendly peer duels. 安全性最高但缺乏竞技激励。',
+    D: '<strong>Concept D (3.62/5 · High Engagement, Privacy Minus):</strong> Open peer battles drive excitement, but exposing children\'s raw spoken quotes created an unacceptable S8 Privacy minus (fixed in D+). 互动强但存在儿童原话隐私隐患。',
+    C: '<strong>Concept C (3.45/5 · Socratic Chat Only):</strong> Pure text questioning without a visible Memory Wall or Arena proof failed to give parents fast visual evidence of mastery. 缺少记忆墙与家长可视化证明。'
+  };
+  document.querySelectorAll('#pughList .pugh-row').forEach(row => {
+    row.addEventListener('click', () => {
+      document.querySelectorAll('#pughList .pugh-row').forEach(r => r.classList.remove('selected'));
+      row.classList.add('selected');
+      document.getElementById('pughInspector').innerHTML = pughData[row.dataset.c];
+    });
+  });
+
+  // INTERACTIVE 5: Slide 8 Live Peer-Teaching Simulator
+  const simStage = document.getElementById('simStage');
+  const simStatus = document.getElementById('simStatus');
+  const simChat = document.getElementById('simChat');
+  const simMemCount = document.getElementById('simMemCount');
+  const simSteps = {
+    1: {
+      cls: 'active-wrong', pillCls: 'sim-status-pill', status: 'BLOCKED AT MEMORY WALL',
+      mem: '0 verified rules saved (Protected)', shake: true,
+      html: '<div class="chat-msg chat-child"><strong>Child 孩子讲解:</strong> "1/4 is bigger than 1/3 because 4 is bigger than 3!"<br><span style="color:#CBD5E1;font-size:13px;">「1/4比1/3大，因为4比3大！」</span></div>' +
+            '<div class="chat-gate blocked"><span>[X]</span><span>DUAL-GATE JUDGE: Inverted denominator trap caught -> BLOCKED BY MEMORY WALL (Not Saved / 拦截未写入)</span></div>' +
+            '<div class="chat-msg chat-sprout"><strong>Sprout (Puzzled Classmate 好奇同桌):</strong> "Wait, let\'s check before I write that down! If we cut two identical pizzas into 3 vs 4 equal slices, which slice is bigger?"<br><span style="color:#86EFAC;font-size:13px;">「等等先别记！把两个一样大的披萨分别切成3块和4块，哪一块更大呀？」</span></div>'
+    },
+    2: {
+      cls: 'active-right', pillCls: 'sim-status-pill ok', status: 'VERIFIED & SAVED TO MEMORY',
+      mem: '1 child-verified rule saved (#M1)', shake: false,
+      html: '<div class="chat-msg chat-child"><strong>Child Self-Corrects 孩子自纠:</strong> "Oh! Cutting into 3 equal slices makes each slice BIGGER than cutting into 4, so 1/3 &gt; 1/4!"<br><span style="color:#CBD5E1;font-size:13px;">「哦！分3份每份比4份更大，所以1/3更大！」</span></div>' +
+            '<div class="chat-gate passed"><span>[OK]</span><span>DUAL-GATE JUDGE: Logic verified -> SAVED CHILD\'S EXACT WORDS TO memory.js (#M1)</span></div>' +
+            '<div class="chat-msg chat-sprout"><strong>Sprout 芽伴:</strong> "Aha, now I get it! I saved your exact pizza rule to my notebook. Ready to test me in the Arena?"<br><span style="color:#86EFAC;font-size:13px;">「我懂啦！已经把你的原话记进笔记本，去竞技场考考我吧！」</span></div>'
+    },
+    3: {
+      cls: 'active-arena', pillCls: 'sim-status-pill arena', status: 'ARENA TRANSFER PASSED (100% CITED)',
+      mem: 'Cited #M1 -> Mastery Card Ready', shake: false,
+      html: '<div class="chat-msg chat-child"><strong>Arena New Question 竞技场新题:</strong> "Which is bigger: 1/5 of a cake or 1/8 of the same cake?"<br><span style="color:#CBD5E1;font-size:13px;">「同一块蛋糕的 1/5 和 1/8 哪个更大？」</span></div>' +
+            '<div class="chat-gate passed"><span>[CITED #M1]</span><span>ARENA PROOF: Sprout answers using ONLY the child\'s saved memory #M1 (Zero LLM cheating)</span></div>' +
+            '<div class="chat-msg chat-sprout"><strong>Sprout Answers:</strong> "1/5 is bigger! From your note [#M1]: fewer equal slices means each piece is bigger!"<br><span style="color:#86EFAC;font-size:13px;">「1/5更大！根据你教我的笔记[#M1]：份数越少，每份越大！」</span></div>'
+    }
+  };
+  document.querySelectorAll('.sim-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.sim-btn').forEach(b => b.classList.remove('active-wrong', 'active-right', 'active-arena'));
+      const d = simSteps[btn.dataset.step];
+      btn.classList.add(d.cls);
+      simStatus.className = d.pillCls;
+      simStatus.textContent = d.status;
+      simChat.innerHTML = d.html;
+      simMemCount.textContent = d.mem;
+      if (d.shake) {
+        simStage.classList.remove('shake');
+        void simStage.offsetWidth;
+        simStage.classList.add('shake');
+      }
+    });
+  });
+
+  // INTERACTIVE 6: Slide 14 Hardware vs Software Team Filter
+  document.querySelectorAll('#teamFilter .filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#teamFilter .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const team = btn.dataset.team;
+      document.querySelectorAll('#tricksGrid .trick-card').forEach((card, idx) => {
+        card.classList.remove('dimmed', 'highlighted');
+        if (team === 'hw') {
+          if (idx === 2 || idx === 3 || idx === 1) card.classList.add('highlighted');
+          else card.classList.add('dimmed');
+        } else if (team === 'sw') {
+          if (idx === 0 || idx === 1 || idx === 3) card.classList.add('highlighted');
+          else card.classList.add('dimmed');
+        }
+      });
+    });
+  });
+
+  // Init slide 1 notes
+  notesText.textContent = speakerNotes[0];
+})();
+</script>
+</body>
+</html>
