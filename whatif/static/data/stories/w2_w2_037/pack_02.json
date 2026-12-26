@@ -362,7 +362,7 @@
               "text": "Tôi kéo khóa áo khoác lên ngang cổ, ngước mắt nhìn thẳng vào cậu ấy qua làn sương: \"Này Kỳ Lẫm, cả đoàn đi theo tuyến phía Nam cơ mà. Sao cậu lại tìm thấy tớ ở đúng ranh giới hàng thông phía Tây nhanh như vậy?\" Kỳ Lẫm khựng lại nửa giây, ánh mắt sâu thẳm không rõ cảm xúc: \"Vì tớ biết tính cậu. Càng bị cấm đoán, cậu càng muốn kiểm chứng xem ở ranh giới phía Tây này thực sự có thứ gì.\"",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -386,7 +386,7 @@
               "text": "Tôi khẽ nói cảm ơn rồi chủ động đứng sát lại cạnh cậu ấy dưới tán thông: \"Nhờ cậu dẫn đường vậy. Sương dày thế này tớ chẳng phân biệt nổi hướng nào về trại.\" Kỳ Lẫm bật chiếc đèn pin cầm tay công suất lớn, ánh sáng vàng ấm xé tan một khoảng sương mờ phía trước: \"Bám sát theo ánh đèn. Đừng rời khỏi tầm mắt tớ nữa.\"",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -410,7 +410,7 @@
               "text": "Tôi nhìn chiếc áo sơ mi dài tay mỏng manh mà Kỳ Lẫm đang mặc bên trong, hơi áy náy: \"Cậu đưa áo khoác cho tớ rồi cậu mặc mỗi sơ mi không lạnh sao?\" Kỳ Lẫm khẽ nhếch môi, giọng bình thản: \"Tớ quen vận động nên không lạnh đâu. Cậu giữ ấm cho mình đi là giúp tớ bớt phiền phức rồi.\"",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -434,7 +434,7 @@
               "text": "Hai chúng tôi bắt đầu men theo con đường mòn hẹp phủ đầy lá thông khô để quay ngược trở lại hướng lán trại. Sương vẫn dày đặc, khiến ánh đèn pin trên tay Kỳ Lẫm tạo thành một quầng sáng mờ ảo giữa không gian tĩnh mịch.",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -458,7 +458,7 @@
               "text": "Đi được một đoạn, tôi bỗng để ý thấy dáng đi của Kỳ Lẫm có chút gì đó rất quen-và cách cậu ấy cầm chiếc đèn pin bằng tay phải, trong khi tay trái khẽ giữ mép bản đồ giấy trong túi quần.",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -482,7 +482,7 @@
               "text": "\"Cậu nhìn gì chăm chú thế?\"",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -584,7 +584,7 @@
               "text": "Tôi chỉ tay về phía gốc thông có vết đánh dấu sơn đỏ: \"Tớ đang nhìn mấy dấu sơn đánh dấu đường mòn của ban quản lý rừng, phòng trường hợp lạc lần nữa.\" Kỳ Lẫm gật nhẹ đầu: \"Thông minh đấy. Khi nào thấy hai vạch sơn đỏ song song nghĩa là sắp ra tới trảng cỏ gần lán trại.\"",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -608,7 +608,7 @@
               "text": "Tôi khẽ níu nhẹ tay áo sơ mi của cậu ấy, hạ giọng thật nhỏ: \"Khoan đã... Cậu có nghe thấy tiếng lá khô bị giẫm nát ở phía sau bên trái chúng ta không?\" Kỳ Lẫm lập tức tắt đèn pin trong hai giây, cả hai đứng im phăng phắc lắng nghe. Quả nhiên, từ sâu trong màn sương phía sau có tiếng cành cây khô khẽ gãy đánh rắc một tiếng rồi im bặt. Ánh mắt Kỳ Lẫm lập tức trở nên sắc bén.",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -632,7 +632,7 @@
               "text": "\"Đưa bản đồ đây tớ cầm cho, cậu vừa soi đèn vừa mở bản đồ một tay bất tiện lắm.\" Kỳ Lẫm nhìn tay tôi một giây rồi đưa tờ bản đồ đã hơi nhàu sang. Khi ngón tay hai người vô tình chạm nhau trong làn gió lạnh, cậu ấy khẽ rụt tay lại chậm hơn bình thường một nhịp.",
               "bgId": "BG_W2037_PINE_FOREST_FOG",
               "bgmId": "BGM_FOGGY_SUSPENSE",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -980,7 +980,7 @@
               "text": "Tôi siết chặt vạt áo khoác của cậu ấy trên vai mình, giọng nói hơi run nhưng dứt khoát: \"Nói thật đi, Kỳ Lẫm. Cậu tìm thấy tớ ở bìa rừng phía Tây nhanh như vậy, lại có đúng vết mực xanh đen trên cổ tay áo... Bức thư #5 là do cậu viết phải không?\" Kỳ Lẫm nhìn thẳng vào mắt tôi, không gật đầu cũng không phủ nhận ngay, chỉ khẽ thở ra một hơi dài: \"Nếu tớ thực sự muốn hại cậu bằng mấy bức thư đó, lúc nãy ở bìa rừng tớ đã không cần chạy đi tìm cậu đâu.\"",
               "bgId": "BG_W2037_FOREST_PATH_TWILIGHT",
               "bgmId": "BGM_SHOCK_REVELATION",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1004,7 +1004,7 @@
               "text": "Tôi hít sâu một hơi, ép mình thu lại ánh nhìn sắc bén vừa rồi và bước tiếp lên phía trước: \"Không có gì, trời tối hẳn rồi, mọi người ở trại chắc đang sốt ruột lắm.\" Kỳ Lẫm nhìn theo bóng lưng tôi hai giây, ánh mắt thoáng hiện nét phức tạp trước khi cậu ấy cài lại cúc cổ tay áo và sải bước theo sau.",
               "bgId": "BG_W2037_FOREST_PATH_TWILIGHT",
               "bgmId": "BGM_SHOCK_REVELATION",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -1028,7 +1028,7 @@
               "text": "Đúng lúc hai chúng tôi vừa bước ra khỏi rặng thông, ánh đèn bão vàng rực từ khu lán trại hiện ra trước mắt.",
               "bgId": "BG_W2037_FOREST_PATH_TWILIGHT",
               "bgmId": "BGM_SHOCK_REVELATION",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1242,7 +1242,7 @@
               "text": "Tôi tháo khóa áo khoác gió, đưa trả lại cho Kỳ Lẫm kèm một lời cảm ơn ngắn gọn: \"Cảm ơn áo của cậu. Nhưng chuyện vết mực này... tối nay chúng ta nên ngồi lại đối chiếu toàn bộ năm bức thư một lần cho rõ ràng.\" Lục Minh Triết gật đầu ngay lập tức, ánh mắt đồng tình tuyệt đối.",
               "bgId": "BG_W2037_PINE_CAMP_NIGHT",
               "bgmId": "BGM_CAMP_CONFRONTATION",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1266,7 +1266,7 @@
               "text": "Tôi vỗ nhẹ lên cánh tay đang căng cứng của Lục Minh Triết: \"Ngoài này gió lạnh lắm, vào trong lán uống trà gừng trước đi. Có chuyện gì vào bên trong rồi tính tiếp.\" Tô Thần Vũ lập tức gật đầu phụ họa: \"Đúng đấy, mọi người vào trong hết đi kẻo cảm lạnh.\"",
               "bgId": "BG_W2037_PINE_CAMP_NIGHT",
               "bgmId": "BGM_CAMP_CONFRONTATION",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -1868,7 +1868,7 @@
               "text": "Tôi mở điện thoại gửi một tin nhắn ngắn sang cho Kỳ Lẫm ngồi hàng ghế cuối: \"Cảm ơn áo khoác của cậu chiều qua. Và xin lỗi vì ánh nhìn lúc nãy nhé.\" Vài giây sau, màn hình sáng lên dòng phản hồi vỏn vẹn ba chữ từ cậu ấy: \"Chuyện nhỏ. Về trường cẩn thận.\" Tôi ngước lên gương chiếu hậu, vừa lúc bắt gặp ánh mắt bình thản của cậu ấy nhìn lại.",
               "bgId": "BG_W2037_CAMP_TENT_INTERIOR",
               "bgmId": "BGM_MYSTERY_LOW",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1892,7 +1892,7 @@
               "text": "Tôi ngồi xuống bên cạnh Tô Thần Vũ, khẽ thở ra một hơi dài sau hai ngày căng thẳng. Cậu ấy đưa cho tôi một viên kẹo bạc hà và lặng lẽ nhường chỗ sát cửa sổ cho tôi tựa đầu: \"Ngủ một lát đi, về đến trường tớ sẽ đi cùng cậu sang phòng lưu trữ hồ sơ cũ của hội học sinh.\"",
               "bgId": "BG_W2037_CAMP_TENT_INTERIOR",
               "bgmId": "BGM_MYSTERY_LOW",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2189,7 +2189,7 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: Tôi nhẹ nhàng đẩy cánh cửa tủ số 17 khép lại, giấu đi sự hụt hẫng trong lòng rồi ngước nhìn lướt qua cả ba người. Lục Minh Triết khẽ gật đầu chào tôi một cách điềm tĩnh; Tô Thần Vũ hơi sững lại nửa giây khi nhìn thấy sắc mặt tôi; còn Kỳ Lẫm lại nheo mắt nhìn chằm chằm vào ổ khóa tủ số 17.",
+              "text": "Tôi nhẹ nhàng đẩy cánh cửa tủ số 17 khép lại, giấu đi sự hụt hẫng trong lòng rồi ngước nhìn lướt qua cả ba người. Lục Minh Triết khẽ gật đầu chào tôi một cách điềm tĩnh; Tô Thần Vũ hơi sững lại nửa giây khi nhìn thấy sắc mặt tôi; còn Kỳ Lẫm lại nheo mắt nhìn chằm chằm vào ổ khóa tủ số 17.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_MORNING",
               "bgmId": "BGM_MYSTERY_BELL_SOFT",
               "cgId": null,
@@ -2208,7 +2208,7 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: MC: (bước tới trước mặt Lục Minh Triết, giọng bình tĩnh) \"Minh Triết, sáng nay Ban Kỷ luật có mở khóa kiểm tra đồ dùng học sinh ở dãy tủ tầng hai không?\"",
+              "text": "MC: (bước tới trước mặt Lục Minh Triết, giọng bình tĩnh) \"Minh Triết, sáng nay Ban Kỷ luật có mở khóa kiểm tra đồ dùng học sinh ở dãy tủ tầng hai không?\"",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_MORNING",
               "bgmId": "BGM_MYSTERY_BELL_SOFT",
               "cgId": null,
@@ -2246,7 +2246,7 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: MC: (nói khẽ với Hạ Vi) \"Cậu qua hỏi thử bàn đầu lớp bên cạnh xem tiết hai vừa rồi có ai đứng lâu ở dãy tủ này không nhé.\"",
+              "text": "MC: (nói khẽ với Hạ Vi) \"Cậu qua hỏi thử bàn đầu lớp bên cạnh xem tiết hai vừa rồi có ai đứng lâu ở dãy tủ này không nhé.\"",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_MORNING",
               "bgmId": "BGM_MYSTERY_BELL_SOFT",
               "cgId": null,
@@ -2284,7 +2284,7 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Tiếng chuông vào tiết ba vang lên. Tôi đành nén nỗi hụt hẫng quay trở về lớp học, nhưng suốt cả buổi chiều hôm ấy, tâm trí tôi vẫn không thể rời khỏi bức thư thứ sáu bị đánh cắp - và tự hỏi liệu người lấy nó có phải chính là người viết năm bức thư trước hay không.",
+              "text": "Tiếng chuông vào tiết ba vang lên. Tôi đành nén nỗi hụt hẫng quay trở về lớp học, nhưng suốt cả buổi chiều hôm ấy, tâm trí tôi vẫn không thể rời khỏi bức thư thứ sáu bị đánh cắp - và tự hỏi liệu người lấy nó có phải chính là người viết năm bức thư trước hay không.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_MORNING",
               "bgmId": "BGM_MYSTERY_BELL_SOFT",
               "cgId": null,
@@ -2564,7 +2564,7 @@
               "sceneId": "ch20.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: Tôi nhanh chóng kẹp tấm ảnh phim vào giữa cuốn sổ tay rồi đóng cửa tủ lại. Nhưng ánh mắt sắc bén của Lục Minh Triết vẫn kịp nhận ra phong bì màu kem vừa lộ ra ở mép sổ của tôi, còn Tô Thần Vũ thì khựng bước lại khi thấy góc cạnh viền trắng quen thuộc của tờ giấy ảnh Kodak.",
+              "text": "Tôi nhanh chóng kẹp tấm ảnh phim vào giữa cuốn sổ tay rồi đóng cửa tủ lại. Nhưng ánh mắt sắc bén của Lục Minh Triết vẫn kịp nhận ra phong bì màu kem vừa lộ ra ở mép sổ của tôi, còn Tô Thần Vũ thì khựng bước lại khi thấy góc cạnh viền trắng quen thuộc của tờ giấy ảnh Kodak.",
               "bgId": "BG_SCHOOL_LOCKER_EVENING_SUNSET",
               "bgmId": "BGM_SUNSET_NOSTALGIA",
               "cgId": null,
@@ -2583,7 +2583,7 @@
               "sceneId": "ch20.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: Tôi giơ thẳng tấm ảnh phim lên ngang tầm mắt, ánh nắng chiều chiếu rọi rõ từng chi tiết lên mặt giấy ảnh: \"Bức thư #6 vừa được trả lại tủ đồ của tôi, kèm theo tấm ảnh chụp từ hai năm trước này. Có ai trong ba người nhận ra góc hành lang quen thuộc này không?\"",
+              "text": "Tôi giơ thẳng tấm ảnh phim lên ngang tầm mắt, ánh nắng chiều chiếu rọi rõ từng chi tiết lên mặt giấy ảnh: \"Bức thư #6 vừa được trả lại tủ đồ của tôi, kèm theo tấm ảnh chụp từ hai năm trước này. Có ai trong ba người nhận ra góc hành lang quen thuộc này không?\"",
               "bgId": "BG_SCHOOL_LOCKER_EVENING_SUNSET",
               "bgmId": "BGM_SUNSET_NOSTALGIA",
               "cgId": null,
@@ -2606,7 +2606,7 @@
               "sceneId": "ch20.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: Tôi tiến lại gần Kỳ Lẫm, đưa tấm ảnh ra trước mặt cậu ấy: \"Kỳ Lẫm, nhìn bóng lưng đứng ở tủ số 17 trong ảnh này đi... hai năm trước là cậu đúng không?\"",
+              "text": "Tôi tiến lại gần Kỳ Lẫm, đưa tấm ảnh ra trước mặt cậu ấy: \"Kỳ Lẫm, nhìn bóng lưng đứng ở tủ số 17 trong ảnh này đi... hai năm trước là cậu đúng không?\"",
               "bgId": "BG_SCHOOL_LOCKER_EVENING_SUNSET",
               "bgmId": "BGM_SUNSET_NOSTALGIA",
               "cgId": null,
@@ -2652,7 +2652,7 @@
               "sceneId": "ch20.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Ánh nắng chiều tắt dần sau dãy nhà Tây, nhuộm đỏ cả hành lang dài. Trước mắt tôi lúc này, mọi bí mật che giấu suốt hai năm qua không còn đường lùi nữa - cuộc đối chất trực diện giữa ba người sắp nổ ra ngay tại phòng sinh hoạt chung tầng hai!",
+              "text": "Ánh nắng chiều tắt dần sau dãy nhà Tây, nhuộm đỏ cả hành lang dài. Trước mắt tôi lúc này, mọi bí mật che giấu suốt hai năm qua không còn đường lùi nữa - cuộc đối chất trực diện giữa ba người sắp nổ ra ngay tại phòng sinh hoạt chung tầng hai!",
               "bgId": "BG_SCHOOL_LOCKER_EVENING_SUNSET",
               "bgmId": "BGM_SUNSET_NOSTALGIA",
               "cgId": null,
@@ -3044,7 +3044,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: MC: \"Cảm ơn Minh Triết đã nói thật với tôi. Nếu hôm đó cậu không nhặt lại, có lẽ Bức thư #4 đã rơi vào tay người khác rồi.\"",
+              "text": "MC: \"Cảm ơn Minh Triết đã nói thật với tôi. Nếu hôm đó cậu không nhặt lại, có lẽ Bức thư #4 đã rơi vào tay người khác rồi.\"",
               "bgId": "BG_CLUB_ROOM_TWILIGHT",
               "bgmId": "BGM_THREE_WAY_CONFRONTATION",
               "cgId": null,
@@ -3090,7 +3090,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: MC: \"Thần Vũ, trong cuộn phim Kodak hai năm trước vẫn còn các tấm chụp liên tiếp trước hoặc sau tấm này chứ? Biết đâu có tấm chụp lúc người đó quay đầu lại!\"",
+              "text": "MC: \"Thần Vũ, trong cuộn phim Kodak hai năm trước vẫn còn các tấm chụp liên tiếp trước hoặc sau tấm này chứ? Biết đâu có tấm chụp lúc người đó quay đầu lại!\"",
               "bgId": "BG_CLUB_ROOM_TWILIGHT",
               "bgmId": "BGM_THREE_WAY_CONFRONTATION",
               "cgId": null,
@@ -3128,7 +3128,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: MC: (nhìn thẳng vào Kỳ Lẫm) \"Còn cậu thì sao, Kỳ Lẫm? Cậu nói bóng lưng trong ảnh không phải cậu, vậy tại sao từ sáng tới giờ cậu luôn có mặt ở hành lang tầng hai đúng lúc tôi mở tủ số 17?\"",
+              "text": "MC: (nhìn thẳng vào Kỳ Lẫm) \"Còn cậu thì sao, Kỳ Lẫm? Cậu nói bóng lưng trong ảnh không phải cậu, vậy tại sao từ sáng tới giờ cậu luôn có mặt ở hành lang tầng hai đúng lúc tôi mở tủ số 17?\"",
               "bgId": "BG_CLUB_ROOM_TWILIGHT",
               "bgmId": "BGM_THREE_WAY_CONFRONTATION",
               "cgId": null,
@@ -3174,7 +3174,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Đúng lúc cuộc đối chất tạm lắng xuống, Hạ Vi gõ cửa bước vào phòng sinh hoạt chung với tờ thông báo mới nhất của Đoàn trường trên tay: tuần sau sẽ diễn ra Lễ hội Văn hóa Trường - và lớp 12A1 phải chốt ngay danh sách cặp phụ trách gian hàng chính vào tối nay!",
+              "text": "Đúng lúc cuộc đối chất tạm lắng xuống, Hạ Vi gõ cửa bước vào phòng sinh hoạt chung với tờ thông báo mới nhất của Đoàn trường trên tay: tuần sau sẽ diễn ra Lễ hội Văn hóa Trường - và lớp 12A1 phải chốt ngay danh sách cặp phụ trách gian hàng chính vào tối nay!",
               "bgId": "BG_CLUB_ROOM_TWILIGHT",
               "bgmId": "BGM_THREE_WAY_CONFRONTATION",
               "cgId": null,
@@ -3440,7 +3440,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A - Tuyến Lục Minh Triết]: Tôi bước nhanh lên bậc thềm đá, đưa bút cho Lục Minh Triết: \"Hội trưởng Lục, tuần tới gian hàng của lớp tôi thiếu một người giỏi sắp xếp và nắm rõ quy định trường như anh. Anh điền tên vào ô cộng sự với tôi nhé?\"",
+              "text": "Tôi bước nhanh lên bậc thềm đá, đưa bút cho Lục Minh Triết: \"Hội trưởng Lục, tuần tới gian hàng của lớp tôi thiếu một người giỏi sắp xếp và nắm rõ quy định trường như anh. Anh điền tên vào ô cộng sự với tôi nhé?\"",
               "bgId": "BG_SCHOOL_COURTYARD_NIGHT",
               "bgmId": "BGM_YOUTH_CROSSROADS",
               "cgId": null,
@@ -3486,7 +3486,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B - Tuyến Tô Thần Vũ]: Tôi mỉm cười chạy nhẹ về phía giàn hoa giấy: \"Thần Vũ, gian hàng Hộp Thư Ký Ức & Ảnh Phim mà thiếu tay máy chính của Câu lạc bộ Nhiếp ảnh thì mất hết ý nghĩa rồi! Tuần tới làm cộng sự của tôi nhé?\"",
+              "text": "Tôi mỉm cười chạy nhẹ về phía giàn hoa giấy: \"Thần Vũ, gian hàng Hộp Thư Ký Ức & Ảnh Phim mà thiếu tay máy chính của Câu lạc bộ Nhiếp ảnh thì mất hết ý nghĩa rồi! Tuần tới làm cộng sự của tôi nhé?\"",
               "bgId": "BG_SCHOOL_COURTYARD_NIGHT",
               "bgmId": "BGM_YOUTH_CROSSROADS",
               "cgId": null,
@@ -3532,7 +3532,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C - Tuyến Kỳ Lẫm]: Tôi bước thẳng tới trước mặt Kỳ Lẫm, đặt tờ giấy đăng ký lên tay cậu ấy không cho từ chối: \"Cậu nói muốn xem kẻ nào dám động vào đồ của tôi đúng không? Vậy tuần tới đứng ngay bên cạnh tôi ở gian hàng Lễ hội Văn hóa đi, đừng trốn ở góc hành lang nữa.\"",
+              "text": "Tôi bước thẳng tới trước mặt Kỳ Lẫm, đặt tờ giấy đăng ký lên tay cậu ấy không cho từ chối: \"Cậu nói muốn xem kẻ nào dám động vào đồ của tôi đúng không? Vậy tuần tới đứng ngay bên cạnh tôi ở gian hàng Lễ hội Văn hóa đi, đừng trốn ở góc hành lang nữa.\"",
               "bgId": "BG_SCHOOL_COURTYARD_NIGHT",
               "bgmId": "BGM_YOUTH_CROSSROADS",
               "cgId": null,
@@ -3578,7 +3578,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Đêm xuống yên bình trên sân trường đầy gió. Hạ Vi mỉm cười thu lại tờ đăng ký đã chốt tên cộng sự, chúc tôi ngủ ngon rồi rẽ về khu ký túc xá.",
+              "text": "Đêm xuống yên bình trên sân trường đầy gió. Hạ Vi mỉm cười thu lại tờ đăng ký đã chốt tên cộng sự, chúc tôi ngủ ngon rồi rẽ về khu ký túc xá.",
               "bgId": "BG_SCHOOL_COURTYARD_NIGHT",
               "bgmId": "BGM_YOUTH_CROSSROADS",
               "cgId": null,
@@ -4228,7 +4228,7 @@
               "text": "Tôi bước tới gần chiếc thang nhôm, ngước nhìn phần khung gỗ phía trên cùng nơi dải đèn lồng giấy nối liền với mái che vải bạt.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4252,7 +4252,7 @@
               "text": "\"Minh Triết, phần móc treo ở góc trái hình như hơi lỏng. Cậu giữ thang giúp tôi, hoặc cậu lên buộc lại nút thắt cho chắc nhé?\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4276,7 +4276,7 @@
               "text": "\"Để tôi lên. Cậu đứng dưới đưa dây cho tôi là được, thang này hơi cao.\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4300,7 +4300,7 @@
               "text": "Cậu ấy bước lên hai bậc thang một cách dứt khoát. Khi tôi giơ tay đưa cuộn dây thừng nhỏ lên, đầu ngón tay tôi vô tình chạm vào mu bàn tay lạnh nhẹ của Minh Triết. Cậu ấy khựng lại một tích tắc, ánh mắt từ trên cao rủ xuống nhìn thẳng vào tôi.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -4324,7 +4324,7 @@
               "text": "\"Tối nay lễ hội đông lắm, nếu có đi đâu ra khỏi khu vực gian hàng nhớ nhắn một tiếng. Đừng tự ý đi một mình qua dãy nhà cũ.\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4348,7 +4348,7 @@
               "text": "Giọng cậu ấy rất nhỏ, chỉ đủ để hai người nghe thấy giữa tiếng nhạc dạo đầu đang vang lên từ sân khấu chính.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4372,7 +4372,7 @@
               "text": "Tôi kéo chiếc ghế gỗ thấp lại gần bàn bưu thiếp, cầm lấy cây bút mực nâu ấm mà Tô Thần Vũ vừa đặt xuống.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -4396,7 +4396,7 @@
               "text": "\"Thần Vũ, tụi mình viết vài mẫu câu mở đầu đặt trên bàn đi, lỡ mọi người ngại không biết viết gì gửi vào hộp thư.\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4420,7 +4420,7 @@
               "text": "\"Ý hay đấy! Nào, cậu viết mặt trước hay mặt sau? À, cậu thích câu kiểu dịu dàng hay hơi bí ẩn một chút?\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -4444,7 +4444,7 @@
               "text": "Cậu ấy nghiêng đầu sang phía tôi, vai áo len mỏng khẽ cọ vào cánh tay tôi. Hương cam bergamot dịu nhẹ hòa với mùi giấy mới khiến lòng tôi tự nhiên thấy nhẹ bẫng, bao nhiêu căng thẳng mấy ngày qua bỗng tan đi một nửa.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -4468,7 +4468,7 @@
               "text": "\"Nếu là tớ, tớ sẽ viết: 'Có những lời không cần địa chỉ, chỉ cần có người chịu đọc hết lòng mình.' Nghe được không?\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4492,7 +4492,7 @@
               "text": "Tôi gật đầu với Kỳ Lẫm rồi rảo bước đi cạnh cậu ấy men theo hành lang rợp bóng cây phong hướng về phía kho dụng cụ cuối sân.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4516,7 +4516,7 @@
               "text": "\"Kỳ Lẫm này, mấy bức ảnh phim mùa thu năm ngoái của câu lạc bộ nhiếp ảnh... cậu còn giữ bản rửa nào ở phòng tối không?\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4540,7 +4540,7 @@
               "text": "Bước chân Kỳ Lẫm chậm lại nửa nhịp. Cậu ấy không nhìn tôi ngay mà đút một tay vào túi áo khoác gió, ánh mắt hướng về phía tòa nhà học cũ đứng im lìm sau rặng cây.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4564,7 +4564,7 @@
               "text": "\"Tự dưng lại hỏi chuyện hai năm trước với năm ngoái làm gì? Cậu đang tò mò chuyện gì ở tủ đồ số 17 đúng không?\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4588,7 +4588,7 @@
               "text": "Câu hỏi thẳng thừng của Kỳ Lẫm khiến tim tôi đập thịch một cái. Cậu ấy quay lại nhìn tôi, ánh mắt sắc bén như thể đã nhìn thấu toàn bộ những gì tôi cố giấu suốt từ đầu tuần.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -4612,7 +4612,7 @@
               "text": "\"Chờ qua tối nay đi. Đừng để không khí lễ hội bị phá hỏng bởi mấy chuyện cũ.\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4636,7 +4636,7 @@
               "text": "Đúng tám giờ ba mươi phút, tiếng trống khai mạc vang dội khắp sân trường, kéo theo tràng pháo giấy rực rỡ tung bay trên bầu trời xanh ngắt. Dòng học sinh, thầy cô và khách mời bắt đầu ùa vào các gian hàng.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4660,7 +4660,7 @@
               "text": "Gian hàng số 04 của chúng tôi nhanh chóng trở thành tâm điểm. Người thì xếp hàng viết bưu thiếp thả vào hòm thư gỗ sồi, người thì trầm trồ trước những bức vẽ màu nước của Thần Vũ và góc ảnh phim do Kỳ Lẫm treo dọc dây đèn.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4684,7 +4684,7 @@
               "text": "\"Trời ơi, mới một tiếng mà hòm thư đã đầy gần một nửa rồi này! Mọi người cố lên, chiều nay còn lượt phát lại bưu thiếp ngẫu nhiên nữa đấy!\"",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4708,7 +4708,7 @@
               "text": "Tôi mỉm cười, tay thoăn thoắt phát từng chiếc phong bì giấy kraft cho khách ghé thăm. Giữa tiếng cười nói rộn ràng, ánh mắt tôi vẫn thỉnh thoảng bắt gặp ánh nhìn của Minh Triết từ phía bàn trực Ban Tổ Chức, cái nháy mắt khích lệ của Thần Vũ, hay dáng đứng lặng lẽ bên máy ảnh của Kỳ Lẫm.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -4732,7 +4732,7 @@
               "text": "Cả bốn người chúng tôi đều đang đứng chung dưới một bầu trời nắng đẹp. Nhưng tôi biết, phía sau những chiếc đèn lồng giấy này, một bí mật đã ngủ yên suốt hai năm sắp sửa chạm tới giới hạn của nó.",
               "bgId": "BG_W2037_SCHOOL_COURTYARD_AUTUMN",
               "bgmId": "BGM_AUTUMN_FESTIVAL_WARM",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5172,14 +5172,16 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A:",
+              "text": "",
               "bgId": "BG_W2037_BACKSTAGE_HALLWAY_DUSK",
               "bgmId": "BGM_MYSTERY_TENSE_SOFT",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5198,7 +5200,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5217,7 +5224,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5236,7 +5248,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5255,7 +5272,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5267,14 +5289,16 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B:",
+              "text": "",
               "bgId": "BG_W2037_BACKSTAGE_HALLWAY_DUSK",
               "bgmId": "BGM_MYSTERY_TENSE_SOFT",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5293,7 +5317,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5312,7 +5341,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5331,7 +5365,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5350,7 +5389,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5362,14 +5406,16 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C:",
+              "text": "",
               "bgId": "BG_W2037_BACKSTAGE_HALLWAY_DUSK",
               "bgmId": "BGM_MYSTERY_TENSE_SOFT",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5388,7 +5434,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5407,7 +5458,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5426,7 +5482,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5445,7 +5506,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5464,7 +5530,12 @@
               "sfxId": "SFX_FOOTSTEPS_HURRY",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n017",
+                  "optionId": "ch24.s01.n017.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5781,14 +5852,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A :",
+              "text": "",
               "bgId": "BG_W2037_SCHOOL_ROOFTOP_NIGHT_LANTERNS",
               "bgmId": "BGM_NIGHT_FESTIVAL_EMOTIONAL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5807,7 +5880,12 @@
               "sfxId": "SFX_FIREWORKS_BURST_DISTANT",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5826,7 +5904,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5845,7 +5928,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5864,7 +5952,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5883,7 +5976,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5902,7 +6000,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5921,7 +6024,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5940,7 +6048,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5959,7 +6072,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5978,7 +6096,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5997,7 +6120,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6009,14 +6137,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B :",
+              "text": "",
               "bgId": "BG_W2037_ROOFTOP_FIREWORKS_MINH_TRIET",
               "bgmId": "BGM_ROMANTIC_PIANO_NIGHT",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6035,7 +6165,12 @@
               "sfxId": "SFX_FIREWORKS_BLOOM",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6054,7 +6189,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6073,7 +6213,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6092,7 +6237,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6111,7 +6261,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6130,7 +6285,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6153,7 +6313,12 @@
                 "expression": "warm"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6172,7 +6337,12 @@
               "sfxId": "SFX_FIREWORKS_CRACKLE",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6191,7 +6361,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6203,14 +6378,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C :",
+              "text": "",
               "bgId": "BG_W2037_ART_BALCONY_FIREWORKS",
               "bgmId": "BGM_ROMANTIC_ACOUSTIC_WARM",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6229,7 +6406,12 @@
               "sfxId": "SFX_CAMERA_SHUTTER",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6248,7 +6430,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6267,7 +6454,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6286,7 +6478,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6305,7 +6502,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6324,7 +6526,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6343,7 +6550,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6362,7 +6574,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6381,7 +6598,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6393,14 +6615,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn D :",
+              "text": "",
               "bgId": "BG_W2037_CLOCK_TOWER_NIGHT",
               "bgmId": "BGM_DEEP_STRINGS_NIGHT",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6419,7 +6643,12 @@
               "sfxId": "SFX_FIREWORKS_CHEER",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6438,7 +6667,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6457,7 +6691,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6476,7 +6715,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6495,7 +6739,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n005",
+                  "optionId": "ch25.s01.n005.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6938,7 +7187,7 @@
               "text": "Tôi ngước nhìn Lục Minh Triết, ánh mắt kiên định chờ đợi một câu trả lời trọn vẹn nhất.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6962,7 +7211,7 @@
               "text": "\"Minh Triết, mảnh giấy nhắn của chị Lâm Tịch hai năm trước hiện giờ đang ở đâu? Tôi nghĩ trong đó có manh mối về người viết bảy bức thư mới này.\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6986,7 +7235,7 @@
               "text": "Minh Triết khẽ gật đầu, đưa tay vào túi trong áo blazer lấy ra một chiếc phong bì nhựa trong suốt đã được ép phẳng cẩn thận. Bên trong là một mảnh giấy ghi chú đã ngả vàng.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7010,7 +7259,7 @@
               "text": "\"Tôi giữ nó suốt hai năm nay. Trên đó chỉ có một câu: 'Đừng mở tủ số 17 cho đến khi có người thực sự cần một nơi để lắng nghe.' Khi cậu vô tình nhận nhầm chiếc chìa khóa ở phòng giáo vụ hồi đầu học kỳ... tôi đã nghĩ đó là sự sắp đặt.\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7034,7 +7283,7 @@
               "text": "Tôi bước tới gần Tô Thần Vũ, giọng nói dịu lại khi thấy nét u buồn hiếm hoi thoáng qua trong mắt cậu ấy.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7058,7 +7307,7 @@
               "text": "\"Thần Vũ này... tấm bưu thiếp cậu vẽ hôm qua, và cả sự nhiệt tình của cậu với gian hàng Hộp Thư Mùa Thu... có phải tất cả đều vì cậu không muốn ai phải biến mất lặng lẽ như chị Lâm Tịch nữa không?\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7082,7 +7331,7 @@
               "text": "Thần Vũ khựng lại, đôi vai hơi hạ xuống rồi khẽ mỉm cười gượng.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7106,7 +7355,7 @@
               "text": "\"Cậu tinh ý thật đấy... Đúng vậy. Hai năm trước, tớ đã ước giá như mình kịp đưa cho chị ấy một lời tạm biệt đàng hoàng. Nên lần này, tớ không muốn bỏ lỡ bất kỳ ai nữa - nhất là cậu.\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7130,7 +7379,7 @@
               "text": "Tôi nhấc nhẹ tấm ảnh phim lên, chỉ vào góc phải phía sau lưng bốn người trong ảnh - nơi cánh cửa tủ số 17 năm xưa đang hé mở một khe nhỏ.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7154,7 +7403,7 @@
               "text": "\"Kỳ Lẫm, cậu nói cả ba người đã thề khóa kín tủ số 17 hai năm trước. Nhưng trước khi tôi tìm thấy bức thư đầu tiên vào tháng Chín, ổ khóa này rõ ràng đã từng được tra dầu mới. Ai là người quay lại mở nó?\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7178,7 +7427,7 @@
               "text": "Kỳ Lẫm nheo mắt nhìn vào chi tiết tôi vừa chỉ, rồi khẽ nhếch môi - một nụ cười pha lẫn sự công nhận.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7202,7 +7451,7 @@
               "text": "\"Mắt quan sát của cậu sắc hơn tôi tưởng đấy. Không phải tôi, không phải Minh Triết, cũng không phải Thần Vũ. Ngoài ba bọn tôi ra... hai năm trước vẫn còn một người thứ năm đứng sau ống kính chụp bức ảnh này.\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -7226,7 +7475,7 @@
               "text": "Câu nói của Kỳ Lẫm rơi xuống hành lang tĩnh lặng như một viên đá ném vào mặt hồ phẳng lặng.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7250,7 +7499,7 @@
               "text": "Người thứ năm.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7274,7 +7523,7 @@
               "text": "Tôi nhìn lại bức ảnh phim trên tay. Bốn người trong khung hình đang mỉm cười rạng rỡ, và phía bên kia ống kính - nơi không bao giờ xuất hiện trong tấm ảnh - chính là người đã giữ một bản sao chìa khóa suốt hai năm qua.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7298,7 +7547,7 @@
               "text": "\"Nhưng trước khi tìm người thứ năm đó, có một chuyện chúng ta cần kiểm tra ngay bây giờ.\"",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7322,7 +7571,7 @@
               "text": "Minh Triết quay người lại, đưa tay tra chìa khóa vào ổ khóa tủ đồ số 17 và kéo mở cánh cửa sắt.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7346,7 +7595,7 @@
               "text": "Cạch.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7370,7 +7619,7 @@
               "text": "Bên trong chiếc tủ trống trơn, ngay chính giữa ngăn sắt lạnh lẽo, một phong bì màu trắng mới tinh không ghi địa chỉ đang nằm lặng lẽ - như vừa mới được ai đó thả vào ngay trong đêm pháo hoa hôm qua.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -7394,7 +7643,7 @@
               "text": "Bức thư thứ tám... hay lời hồi đáp đầu tiên? Cả bốn người chúng tôi đồng loạt nín thở nhìn vào tờ giấy trắng trước mặt, biết rằng Hồi 3 chỉ vừa mới thực sự bắt đầu.",
               "bgId": "BG_W2037_OLD_BUILDING_CORRIDOR_MORNING",
               "bgmId": "BGM_REVELATION_PIANO_MELANCHOLY",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7708,14 +7957,16 @@
               "sceneId": "ch27.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 1 - CHƯƠNG 27: PHẢN ỨNG KHI NHẬN ĐƯỢC BỨC THƯ #7",
+              "text": "",
               "bgId": "BG_W2037_CORRIDOR_B_RENOVATION_SUNSET",
               "bgmId": "BGM_NOSTALGIC_SCHOOL_BELL_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -7906,14 +8157,16 @@
               "sceneId": "ch27.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[DIỄN BIẾN TIẾP THEO - CHƯƠNG 27]",
+              "text": "",
               "bgId": "BG_W2037_CORRIDOR_B_RENOVATION_SUNSET",
               "bgmId": "BGM_NOSTALGIC_SCHOOL_BELL_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -8043,14 +8296,16 @@
               "sceneId": "ch27.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 2 - CHƯƠNG 27: CHUẨN BỊ CHO CUỘC HẸN NGÀY MAI",
+              "text": "",
               "bgId": "BG_W2037_CORRIDOR_B_RENOVATION_SUNSET",
               "bgmId": "BGM_NOSTALGIC_SCHOOL_BELL_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -8180,14 +8435,16 @@
               "sceneId": "ch27.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[HỘI TỤ CHƯƠNG 27]",
+              "text": "",
               "bgId": "BG_W2037_CORRIDOR_B_RENOVATION_SUNSET",
               "bgmId": "BGM_NOSTALGIC_SCHOOL_BELL_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -8655,14 +8912,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 1 - CHƯƠNG 28: XÁC NHẬN CHI TIẾT CUỐI CÙNG TRONG BỨC THƯ",
+              "text": "",
               "bgId": "BG_W2037_STUDY_DESK_NIGHT_LAMP",
               "bgmId": "BGM_MEMORY_PUZZLE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -8739,14 +8998,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[DIỄN BIẾN TIẾP THEO - CHƯƠNG 28]",
+              "text": "",
               "bgId": "BG_W2037_STUDY_DESK_NIGHT_LAMP",
               "bgmId": "BGM_MEMORY_PUZZLE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -8819,14 +9080,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 2 - CHƯƠNG 28: TÂM THẾ CHUẨN BỊ CHO CUỘC GẶP MẶT NGÀY MAI",
+              "text": "",
               "bgId": "BG_W2037_STUDY_DESK_NIGHT_LAMP",
               "bgmId": "BGM_MEMORY_PUZZLE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -8899,14 +9162,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[HỘI TỤ CHƯƠNG 28]",
+              "text": "",
               "bgId": "BG_W2037_STUDY_DESK_NIGHT_LAMP",
               "bgmId": "BGM_MEMORY_PUZZLE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9257,14 +9522,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 1 - CHƯƠNG 29: CẢM XÚC TRƯỚC LỜI THÚ NHẬN CỦA LỤC MINH TRIẾT",
+              "text": "",
               "bgId": "BG_W2037_OLD_BUILDING_ROOFTOP_SUNSET",
               "bgmId": "BGM_CONFESSION_GOLDEN_HOUR_STRINGS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -9459,14 +9726,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[DIỄN BIẾN TIẾP THEO - CHƯƠNG 29]",
+              "text": "",
               "bgId": "BG_W2037_OLD_BUILDING_ROOFTOP_SUNSET",
               "bgmId": "BGM_CONFESSION_GOLDEN_HOUR_STRINGS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9581,14 +9850,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 2 - CHƯƠNG 29: LỜI HẸN CHUNG CHO CHẶNG ĐƯỜNG CUỐI",
+              "text": "",
               "bgId": "BG_W2037_OLD_BUILDING_ROOFTOP_SUNSET",
               "bgmId": "BGM_CONFESSION_GOLDEN_HOUR_STRINGS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -9695,14 +9966,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[HỘI TỤ CHƯƠNG 29]",
+              "text": "",
               "bgId": "BG_W2037_OLD_BUILDING_ROOFTOP_SUNSET",
               "bgmId": "BGM_CONFESSION_GOLDEN_HOUR_STRINGS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10015,7 +10288,7 @@
               "text": "Tôi khẽ đưa ngón tay miết nhẹ dòng chữ cuối trên phong thư, ánh mắt dừng lại nơi Lục Minh Triết. Vị lớp trưởng vốn luôn giữ vẻ điềm đạm bất động bỗng khẽ khựng lại nửa giây ở cổ tay đang ôm chồng sổ, vành tai dưới ánh nắng chiều hơi ửng hồng rất khẽ.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -10039,7 +10312,7 @@
               "text": "(đẩy nhẹ gọng kính, giọng trầm ổn) \"Tủ số 17... cậu dọn xong đồ chưa? Nếu cần mang sách xuống sân, tôi phụ một tay.\"",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -10063,7 +10336,7 @@
               "text": "Tôi đưa phong thư lại gần hơn một chút - mùi giấy cotton pha lẫn hương màu nước dịu nhẹ quen thuộc lập tức gợi nhớ tới xưởng vẽ tầng ba. Tô Thần Vũ khẽ mỉm cười, ngón tay dính vệt màu vàng nắng vô thức giấu ra sau lưng.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -10087,7 +10360,7 @@
               "text": "(giọng ấm áp như nắng chiều) \"Nắng chiều nay đẹp thật đấy... Đứng ở góc tủ số 17 này nhìn ra cửa sổ, màu nắng hắt lên tóc cậu trông như một bức tranh vậy.\"",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -10111,7 +10384,7 @@
               "text": "Tôi nhìn thẳng vào đôi mắt đen sắc sảo của Kỳ Lẫm. Cậu trùm trường vẫn giữ vẻ mặt bất cần quen thuộc, nhưng ánh mắt khi lướt qua phong thư trên tay tôi lại dịu đi lạ thường.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -10135,7 +10408,7 @@
               "text": "(nhún vai khẽ cười) \"Ai biết được. Có lẽ tại khu B này có người ngày nào cũng đi ngang qua canh giúp cậu thôi.\"",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -10159,7 +10432,7 @@
               "text": "Hạ Vi đứng bên cạnh lén giơ máy ảnh phim bấm tách một tấm, thu trọn khoảnh khắc bốn ánh mắt giao nhau dưới dải nắng vàng rực trước cánh cửa tủ số 17.",
               "bgId": "BG_SCHOOL_LOCKER_HALLWAY_KODAK_SUNSET",
               "bgmId": "BGM_KODAK_MEMORIES_PIANO",
-              "cgId": null,
+              "cgId": "CG_W2037_FOG_JACKET_RESCUE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],

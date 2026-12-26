@@ -533,7 +533,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s02.n002",
+                  "optionId": "ch16.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -640,14 +645,16 @@
               "sceneId": "ch16.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "(KẾT THÚC CHƯƠNG 16 - SÓNG GIÓ QUA ĐI, ĐỘI TUYỂN AURORA SẴN SÀNG BỨT PHÁ)",
+              "text": "",
               "bgId": "BG_W2036_16B",
               "bgmId": "BGM_MORNING_COUNTERATTACK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1031,7 +1038,7 @@
               "text": "Tôi hít sâu một hơi, cố giữ giọng không run: \"Tối thứ Tư lúc chín giờ mười lăm, sau khi họp xong chiến thuật vòng bảng, tôi tự tay khóa máy vào ngăn số bốn rồi đưa chìa khóa cho quản lý thiết bị.\" Lục Tư Thành khẽ gật đầu, ánh mắt sắc bén lướt nhanh qua danh sách nhân sự ra vào phòng chờ: \"Chín giờ mười lăm. Vậy kẻ lấy máy chỉ có thể hành động trong khoảng thời gian giữa buổi họp và lúc khóa cửa tầng.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -1055,7 +1062,7 @@
               "text": "Tôi ngẩng đầu nhìn thẳng vào Lục Tư Thành và HLV Minh Triết: \"Tủ khóa phòng chờ không thể tự mở được. Chúng ta cần trích xuất ngay camera hành lang tầng hai từ tối thứ Tư để xem ai là người cuối cùng tiếp cận khu vực đó.\" HLV Minh Triết gật đầu tán thành: \"Đúng hướng rồi. Tôi sẽ liên hệ bộ phận kỹ thuật tòa nhà trích xuất băng ghi hình ngay trong đêm.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1079,7 +1086,7 @@
               "text": "Tôi nhìn quầng thâm mờ dưới mắt Lục Tư Thành, giọng hạ xuống đôi chút: \"Sáng mai cậu vẫn phải đánh tập kín với đội khách mời, đừng để tin đồn nhắm vào tôi làm phân tâm nhịp tay của cậu.\" Đồng tử Lục Tư Thành khẽ dao động. Cậu ấy đặt nhẹ một lon cà phê đen lên mép bàn trước mặt tôi, giọng trầm xuống: \"Chuyện của thành viên trong đội cũng là chuyện của tôi. Cậu lo giữ tỉnh táo, việc trên sàn đấu tôi tự lo được.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1103,7 +1110,7 @@
               "text": "Tô Nhiên-quản lý truyền thông của đội-bước nhanh từ cầu thang lên với tập tài liệu kẹp chặt dưới cánh tay. Đôi mắt cô ấy quét nhanh qua màn hình máy tính rồi dừng lại ở chỗ Lục Tư Thành.",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1127,7 +1134,7 @@
               "text": "\"Phía nhà tài trợ chính vừa gọi điện gây áp lực. Họ đề nghị tạm thời gạch tên chuyên viên phân tích khỏi danh sách dự họp báo sáng mai để cắt đứt liên kết rủi ro truyền thông.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1151,7 +1158,7 @@
               "text": "\"Cắt đứt cái gì? Chưa điều tra rõ trắng đen đã đẩy người của mình ra chịu trận à?!\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1175,7 +1182,7 @@
               "text": "Lục Tư Thành không nâng giọng, nhưng từng chữ cậu ấy thốt ra đều lạnh như băng khiến cả căn phòng lặng ngắt.",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -1199,7 +1206,7 @@
               "text": "\"Chuyên viên phân tích sẽ ngồi ngay cạnh tôi trong buổi họp báo sáng mai. Nếu nhà tài trợ không chờ nổi đến mười giờ sáng để nghe sự thật, đội Aurora sẵn sàng trả lại tài trợ.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1223,7 +1230,7 @@
               "text": "Tô Nhiên sững người vài giây trước thái độ cứng rắn tuyệt đối của đội trưởng, cuối cùng chỉ đành gật đầu nhẹ: \"Được. Vậy từ giờ đến sáng, mọi người phải tìm ra bằng chứng xác thực về nguồn gốc giao dịch kia.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -1325,7 +1332,7 @@
               "text": "Tôi gật đầu dứt khoát với Lục Tư Thành: \"Cảm ơn đội trưởng. Tôi sẽ mở ngay cổng quản trị máy chủ để lọc toàn bộ IP lạ truy cập từ tối thứ Tư đến nay.\" Lục Tư Thành kéo chiếc ghế bên cạnh ngồi xuống ngay sát tôi: \"Tôi xem cùng cậu. Hai người rà soát sẽ nhanh hơn.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1349,7 +1356,7 @@
               "text": "\"Tin đồn này bùng lên lúc hai giờ sáng nhưng ảnh chụp màn hình đã được cắt ghép rất chỉn chu. Cô giúp tôi kiểm tra xem tòa soạn nào đăng bài đầu tiên và ai là người gửi thông cáo nặc danh cho họ.\" Tô Nhiên nhíu mày suy nghĩ một giây rồi rút điện thoại ra: \"Được, tôi có đầu mối bên ban biên tập, để tôi hỏi thẳng.\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1373,7 +1380,7 @@
               "text": "\"Giang Dã, Tiểu Kiều, hai cậu rà lại toàn bộ bản lưu trữ trận bán kết xem có pha di chuyển nào bị cắt ghép để quy chụp lỗi chiến thuật không. Tôi không muốn kẻ xấu mượn cớ chuyên môn để bôi nhọ cả đội.\" Giang Dã siết chặt nắm tay, cười khẩy: \"Yên tâm, trận đó bọn tớ đánh sòng phẳng từng giây một, để xem ai dám bịa chuyện!\"",
               "bgId": "BG_W2036_GAMING_HOUSE_NIGHT",
               "bgmId": "BGM_ESPORTS_CRISIS",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1689,7 +1696,7 @@
               "text": "Tôi siết nhẹ cổ áo khoác rộng lớn còn vương hương bạc hà, nhìn thẳng vào đôi mắt đen thẫm của cậu ấy: \"Cảm ơn cậu, Lục Tư Thành. Sáng mai ở buổi họp báo, tôi nhất định sẽ không để cậu phải thất vọng.\" Lục Tư Thành khẽ cong khóe môi-một nụ cười cực nhạt nhưng đủ làm tim tôi lỡ mất một nhịp: \"Ừ. Có tôi ở đây.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1713,7 +1720,7 @@
               "text": "Tôi hít sâu lấy lại tinh thần, chỉ ngón tay lên dòng log màu đỏ vừa nháy sáng ở góc màn hình: \"Nhìn đây này! Có một phiên đăng nhập từ máy tính bảng dự phòng lúc ba giờ sáng hôm thứ Năm, nhưng tọa độ kết nối lại không nằm trong tòa nhà Gaming House.\" Lục Tư Thành lập tức nghiêng người sát lại gần nhìn màn hình, hơi thở ấm áp lướt qua bên tai khiến tôi hơi cứng người trong nửa giây: \"Tách được dải IP đó ra là chúng ta có nửa phần thắng rồi.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1737,7 +1744,7 @@
               "text": "\"Chiếc máy tính bảng chỉ cất trong tủ khóa phòng chờ tuyển thủ. Liệu trong đội ngũ nhân viên kỹ thuật hoặc quản lý có ai cố tình tiếp tay cho bên ngoài không?\" Lục Tư Thành trầm ngâm vài giây rồi đáp dứt khoát: \"Không loại trừ khả năng đó. Nhưng trước khi có bằng chứng xác thực từ nhật ký máy chủ, đừng đánh rắn động cỏ.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1761,7 +1768,7 @@
               "text": "Đúng lúc ấy, Giang Dã và Tiểu Kiều đẩy cửa chạy vào, trên tay cầm theo một chiếc USB màu bạc.",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1785,7 +1792,7 @@
               "text": "\"Lục đội! Có biến rồi! Camera tầng hai cho thấy tối thứ Tư lúc mười giờ rưỡi, có một người mặc áo khoác nhân viên kỹ thuật đi vào phòng chờ lấy đúng chiếc máy tính bảng dự phòng, nhưng mặt bị mũ lưỡi trai che khuất!\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1809,7 +1816,7 @@
               "text": "HLV Minh Triết cũng bước theo ngay phía sau, vẻ mặt nghiêm trọng hơn hẳn lúc đầu đêm.",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -1833,7 +1840,7 @@
               "text": "\"Phía Ban tổ chức giải vừa gửi bản sao biên bản giao dịch ngân hàng mà bên tố cáo nộp lên. Họ yêu cầu chúng ta đối chiếu toàn bộ nhật ký IP và mã giao dịch trước tám giờ sáng mai. Nếu không giải trình được điểm bất hợp lý, buổi họp báo sẽ biến thành lễ công bố án phạt.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1857,7 +1864,7 @@
               "text": "Tôi đứng bật dậy, cảm giác căng thẳng dâng lên đỉnh điểm nhưng đầu óc lại tỉnh táo lạ thường. Cuối cùng thì đối thủ cũng lộ sơ hở khi dám nộp bản sao \"chứng cứ\" giả mạo lên hệ thống chính thức.",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1959,7 +1966,7 @@
               "text": "Tôi chìa tay nhận chiếc USB từ tay HLV Minh Triết: \"Anh cho em kết nối thẳng tệp dữ liệu giao dịch này vào hệ thống kiểm định của đội. Bất kỳ chứng cứ giả mạo nào cũng sẽ để lại dấu vết sai lệch về thời gian hoặc chữ ký số.\" HLV Minh Triết gật đầu ngay lập tức: \"Làm đi. Cả đội tin vào khả năng phân tích của em.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1983,7 +1990,7 @@
               "text": "\"Cậu giữ kín đoạn băng camera này nhé, đừng để lọt ra ngoài trước mười giờ sáng mai. Kẻ đứng sau chắc chắn đang nghĩ chúng ta không biết chiếc máy đã bị lấy cắp.\" Giang Dã vỗ ngực cái bốp, ánh mắt lóe lên vẻ hả hê: \"Hiểu luôn! Để bọn chúng tự tin bước vào tròng rồi úp sọt một thể.\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2007,7 +2014,7 @@
               "text": "\"Cậu giúp tôi xuất toàn bộ biểu đồ tỷ lệ thắng và lịch sử cấm chọn của đội suốt vòng bảng ra file trình chiếu nhé. Chúng ta phải minh oan cả về mặt kỹ thuật lẫn danh dự chuyên môn.\" Tiểu Kiều gật đầu lia lịa: \"Em làm ngay đây! Đảm bảo nhìn vào là thấy rõ đội mình đánh hoàn toàn vì chiến thuật, không hề có chuyện bán độ!\"",
               "bgId": "BG_W2036_TRAINING_ROOM_LATE",
               "bgmId": "BGM_QUIET_TENSION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -2573,7 +2580,7 @@
               "text": "Tôi nhấn nút gửi tệp nén có mật khẩu sang hòm thư riêng của Lục Tư Thành rồi quay sang nhắc khẽ: \"Đội trưởng, tôi gửi thêm một bản dự phòng cho cậu rồi đấy. Nếu thiết bị trình chiếu tại hội trường gặp trục trặc, cậu dùng máy của cậu mở lên ngay.\" Lục Tư Thành rút điện thoại kiểm tra thông báo đến, gật đầu chắc nịch: \"Nhận được rồi. Sáng nay sẽ không có bất kỳ sự cố nào lọt qua được đâu.\"",
               "bgId": "BG_W2036_SERVER_ANALYSIS_DAWN",
               "bgmId": "BGM_INVESTIGATION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2597,7 +2604,7 @@
               "text": "Tôi hít sâu một hơi, thu gọn sổ tay và cầm theo bộ đồng phục sạch sẽ: \"Tôi đi chuẩn bị đây. Sáng nay tôi muốn tự mình đọc từng dòng chứng cứ trước mặt những người đã nghi ngờ đội mình.\" HLV Minh Triết mỉm cười nhẹ: \"Đúng khí phách của Aurora rồi đấy.\"",
               "bgId": "BG_W2036_SERVER_ANALYSIS_DAWN",
               "bgmId": "BGM_INVESTIGATION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -2621,7 +2628,7 @@
               "text": "Tôi quay sang ôm nhẹ vai Giang Dã và vỗ vai Tiểu Kiều: \"Cảm ơn hai cậu nhiều lắm. Không có đoạn camera với bản đối chiếu của hai cậu, một mình tôi chắc chắn không xoay sở kịp trong một đêm.\" Tiểu Kiều cười tít mắt: \"Chúng ta là một đội mà! Lát nữa lên họp báo cứ ngẩng cao đầu mà bước đi nhé!\"",
               "bgId": "BG_W2036_SERVER_ANALYSIS_DAWN",
               "bgmId": "BGM_INVESTIGATION",
-              "cgId": null,
+              "cgId": "CG_W2036_CH16_MIDNIGHT_REPLAY",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3034,7 +3041,7 @@
               "text": "Tôi bật micro, giọng nói vang lên rõ ràng và vững chãi khắp hội trường: \"Suốt sáu tháng qua, từng con số phân tích của tôi đều phục vụ cho một mục tiêu duy nhất: đưa chiếc cúp Giải Mùa Xuân về cho Aurora. Cảm ơn Ban tổ chức đã làm rõ sự thật, và cảm ơn những người đồng đội đã không bỏ rơi tôi trong đêm khó khăn nhất.\" Tiếng vỗ tay vang dội khắp khán phòng, át hẳn mọi tiếng xì xào trước đó.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3058,7 +3065,7 @@
               "text": "Tôi cầm tập hồ sơ pháp lý đặt ngay ngắn trên bàn, nhìn thẳng vào ống kính máy quay: \"Bên cạnh việc minh oan tại đây, công ty chủ quản của đội Aurora đã hoàn tất thủ tục gửi đơn trình báo cơ quan chức năng về hành vi trộm cắp thiết bị và vu khống có tổ chức. Chúng tôi sẽ theo đuổi vụ việc đến cùng.\" Các phóng viên đồng loạt gật đầu tán thưởng trước thái độ cứng rắn, chuyên nghiệp không khoan nhượng của tôi.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3082,7 +3089,7 @@
               "text": "Tôi hơi nghiêng đầu nhìn Lục Tư Thành dưới ánh đèn sân khấu rực rỡ, rồi mới hướng về micro: \"Khi mọi tin đồn còn chưa kịp lắng xuống, chính đội trưởng và toàn đội Aurora đã chọn đứng về phía sự thật trước cả khi chứng cứ được công bố. Với tư cách là chuyên viên phân tích của đội, tôi sẽ dùng trận chung kết sắp tới để chứng minh sự tin tưởng này là hoàn toàn xứng đáng.\" Trên màn hình lớn của luồng livestream, bình luận của người hâm mộ chạy nhanh đến mức không kịp đọc, tràn ngập những dòng cổ vũ cho sự ăn ý giữa đội trưởng Đường Giữa và chuyên viên phân tích.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3106,7 +3113,7 @@
               "text": "Chiều muộn, vừa bước chân qua cánh cửa Gaming House, một tiếng nổ pháo giấy giòn tan đã vang lên ngay trên đầu chúng tôi.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3130,7 +3137,7 @@
               "text": "Giang Dã cầm ống pháo giấy đã bắn hết, cười toe toét nhảy ra chặn ngay cửa: \"Chào mừng hai ngôi sao sáng nhất mạng xã hội hôm nay trở về! Cậu có biết đoạn Lục đội tắt micro của cậu rồi tuyên bố 'người quan trọng nhất' đang đứng top một tìm kiếm nóng rồi không?!\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3154,7 +3161,7 @@
               "text": "Tiểu Kiều cũng giơ điện thoại lên reo ầm ĩ: \"Fanpage của đội tăng thêm năm mươi nghìn người theo dõi chỉ trong một buổi trưa! Còn anh quản lý cũ bên đội đối thủ cũng vừa bị Ban tổ chức giải cấm vĩnh viễn khỏi mọi hoạt động Esports rồi!\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -3178,7 +3185,7 @@
               "text": "Tôi bất giác đỏ mặt khi nghe Giang Dã nhắc lại câu nói lúc sáng của Lục Tư Thành. Tôi quay sang nhìn cậu ấy, định trêu một câu cho đỡ ngại thì thấy Lục Tư Thành đã lặng lẽ đi về phía ban công tầng hai hóng gió.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3202,7 +3209,7 @@
               "text": "Tôi bước theo ra ban công. Gió chiều đầu xuân thổi nhẹ qua mái tóc, mang theo không khí trong lành sau cơn mưa đêm qua.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3226,7 +3233,7 @@
               "text": "Lục Tư Thành tựa khuỷu tay lên lan can sắt, nhìn xuống con đường rợp bóng cây phía dưới. Khi nghe tiếng bước chân tôi đến gần, cậu ấy khẽ quay đầu lại.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3250,7 +3257,7 @@
               "text": "\"Sợ à? Bị cả cộng đồng mạng réo tên như vậy.\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3353,7 +3360,7 @@
               "text": "Tôi bước tới đứng cạnh cậu ấy, hai tay đặt lên lan can lạnh mát, khẽ bật cười: \"Lúc ở trên sân khấu tôi thực sự đứng hình luôn đấy. Bình thường phỏng vấn sau trận đấu cậu toàn trả lời không quá mười chữ cơ mà.\" Lục Tư Thành khẽ nhếch môi, ánh mắt dịu dàng hiếm có phản chiếu ánh hoàng hôn vàng rực: \"Tôi không nói lời hoa mỹ. Tôi chỉ nói sự thật.\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -3377,7 +3384,7 @@
               "text": "Tôi quay sang nhìn thẳng vào đôi mắt đen sâu của cậu ấy, tim đập hơi nhanh: \"Này Lục Tư Thành, câu nói lúc sáng của cậu làm cả gaming house phát cuồng lên rồi đấy. Cậu nói thế là để bảo vệ tôi trước truyền thông, hay...\" Lục Tư Thành không né tránh ánh nhìn của tôi. Cậu ấy bước sát lại gần hơn nửa bước, giọng trầm ấm vang lên giữa tiếng gió chiều: \"Với tôi, từ trước đến giờ chưa bao giờ chỉ là chuyện trước ống kính.\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -3401,7 +3408,7 @@
               "text": "\"Cơn bão qua rồi, từ ngày mai chúng ta quay lại lịch tập luyện nước rút cho trận chung kết thôi. Đội trưởng nhớ giữ cổ tay cho tốt đấy.\" Lục Tư Thành nhận lấy chai nước, đầu ngón tay khẽ chạm qua mu bàn tay tôi một nhịp thật nhanh rồi gật đầu: \"Ừ. Tuần sau, chúng ta cùng nâng cúp.\"",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3425,7 +3432,7 @@
               "text": "Phía sau cánh cửa kính phòng huấn luyện, tiếng cười đùa ồn ào của Giang Dã, Tiểu Kiều và HLV Minh Triết vẫn vang lên rộn ràng. Scandal bán độ đã hoàn toàn lùi lại phía sau, nhường chỗ cho chặng đường rực rỡ nhất của Giải Mùa Xuân đang chờ đón phía trước.",
               "bgId": "BG_W2036_PRESS_CONFERENCE_HALL",
               "bgmId": "BGM_CLIMAX_HEROIC",
-              "cgId": null,
+              "cgId": "CG_W2036_PRESS_CONFERENCE_PROTECT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3682,7 +3689,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: MC: (giọng vang lên dứt khoát giữa phòng chờ) \"Tin đồn bẩn chỉ có thể bị nghiền nát bằng cúp vô địch! Hôm nay chúng ta đánh không chỉ vì vé Chung kết, mà còn để chứng minh sự trong sạch của cả cái tên Valkyrie!\"",
+              "text": "MC: (giọng vang lên dứt khoát giữa phòng chờ) \"Tin đồn bẩn chỉ có thể bị nghiền nát bằng cúp vô địch! Hôm nay chúng ta đánh không chỉ vì vé Chung kết, mà còn để chứng minh sự trong sạch của cả cái tên Valkyrie!\"",
               "bgId": "BG_ESPORTS_LOCKER_ROOM",
               "bgmId": "BGM_ESPORTS_PREGAME_TENSION",
               "cgId": null,
@@ -3728,7 +3735,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: MC: (chỉ thẳng vào sơ đồ cấm chọn trên bảng của HLV Minh Triết) \"HLV Minh Triết, Tô Nhiên nghĩ rằng dính scandal thì tụi mình sẽ co cụm đánh thủ an toàn. Em đề nghị ván đầu tiên chọn luôn đội hình lao vào giao tranh mạnh ngay từ phút thứ tám để đánh phủ đầu!\"",
+              "text": "MC: (chỉ thẳng vào sơ đồ cấm chọn trên bảng của HLV Minh Triết) \"HLV Minh Triết, Tô Nhiên nghĩ rằng dính scandal thì tụi mình sẽ co cụm đánh thủ an toàn. Em đề nghị ván đầu tiên chọn luôn đội hình lao vào giao tranh mạnh ngay từ phút thứ tám để đánh phủ đầu!\"",
               "bgId": "BG_ESPORTS_LOCKER_ROOM",
               "bgmId": "BGM_ESPORTS_PREGAME_TENSION",
               "cgId": null,
@@ -3785,7 +3792,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: Tôi bước tới bàn thiết bị bên cạnh Lục Tư Thành, kiểm tra lại dây tai nghe và độ nhạy chuột. Anh khẽ nghiêng người nói nhỏ đủ để hai người nghe: \"Đừng để ý tới lời khiêu khích của Tô Nhiên trên kênh chat chung. Cứ bám sát theo nhịp chiêu cuối của tôi.\"",
+              "text": "Tôi bước tới bàn thiết bị bên cạnh Lục Tư Thành, kiểm tra lại dây tai nghe và độ nhạy chuột. Anh khẽ nghiêng người nói nhỏ đủ để hai người nghe: \"Đừng để ý tới lời khiêu khích của Tô Nhiên trên kênh chat chung. Cứ bám sát theo nhịp chiêu cuối của tôi.\"",
               "bgId": "BG_ESPORTS_LOCKER_ROOM",
               "bgmId": "BGM_ESPORTS_PREGAME_TENSION",
               "cgId": null,
@@ -3913,7 +3920,7 @@
               "sceneId": "ch21.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ]: Trận Bán kết Giải Mùa Xuân chính thức bắt đầu! Suốt bốn ván đấu đầu tiên, hai đội giằng co nghẹt thở từng mục tiêu lớn một, kéo tỷ số về thế cân bằng 2 - 2 để bước vào ván 5 quyết định sinh tử!",
+              "text": "Trận Bán kết Giải Mùa Xuân chính thức bắt đầu! Suốt bốn ván đấu đầu tiên, hai đội giằng co nghẹt thở từng mục tiêu lớn một, kéo tỷ số về thế cân bằng 2 - 2 để bước vào ván 5 quyết định sinh tử!",
               "bgId": "BG_ESPORTS_LOCKER_ROOM",
               "bgmId": "BGM_ESPORTS_PREGAME_TENSION",
               "cgId": null,
@@ -4305,7 +4312,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B - Miễn phí]: Tôi dồn toàn bộ sát thương cuối cùng cùng Giang Dã cướp thành công bùa lợi Baron trong gang tấc, giữ lại được nhà chính và giành chiến thắng vất vả sau năm mươi phút giằng co nghẹt thở!",
+              "text": "Tôi dồn toàn bộ sát thương cuối cùng cùng Giang Dã cướp thành công bùa lợi Baron trong gang tấc, giữ lại được nhà chính và giành chiến thắng vất vả sau năm mươi phút giằng co nghẹt thở!",
               "bgId": "BG_ESPORTS_MAIN_STAGE_GAME5",
               "bgmId": "BGM_GAME5_FINAL_TEAMFIGHT",
               "cgId": null,
@@ -4324,7 +4331,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C - Miễn phí]: Lục Tư Thành buộc phải tự mình mạo hiểm lao lên đổi mạng lấy hai chủ lực của Tô Nhiên, giúp cả đội thắng sát nút trong thế mười phần nguy hiểm.",
+              "text": "Lục Tư Thành buộc phải tự mình mạo hiểm lao lên đổi mạng lấy hai chủ lực của Tô Nhiên, giúp cả đội thắng sát nút trong thế mười phần nguy hiểm.",
               "bgId": "BG_ESPORTS_MAIN_STAGE_GAME5",
               "bgmId": "BGM_GAME5_FINAL_TEAMFIGHT",
               "cgId": null,
@@ -4343,7 +4350,7 @@
               "sceneId": "ch22.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Đội tuyển Valkyrie chính thức giành chiến thắng 3 - 2 nghẹt thở trước ShadowWing, hiên ngang tiến thẳng vào trận Chung kết Giải Mùa Xuân! Còn Tô Nhiên ngồi chết lặng trong buồng kính đối diện, hoàn toàn sụp đổ trước màn lội ngược dòng không tưởng của chúng tôi.",
+              "text": "Đội tuyển Valkyrie chính thức giành chiến thắng 3 - 2 nghẹt thở trước ShadowWing, hiên ngang tiến thẳng vào trận Chung kết Giải Mùa Xuân! Còn Tô Nhiên ngồi chết lặng trong buồng kính đối diện, hoàn toàn sụp đổ trước màn lội ngược dòng không tưởng của chúng tôi.",
               "bgId": "BG_ESPORTS_MAIN_STAGE_GAME5",
               "bgmId": "BGM_GAME5_FINAL_TEAMFIGHT",
               "cgId": null,
@@ -4579,7 +4586,7 @@
               "sceneId": "ch23.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: MC: (cầm micro ngẩng cao đầu nhìn thẳng vào ống kính máy quay chính) \"Hai tuần qua, nhiều người đã nghi ngờ sự trong sạch và bản lĩnh của Valkyrie. Hôm nay, chiếc cúp này và tấm vé tới Chung kết Thế giới là câu trả lời rõ ràng nhất của chúng tôi: kẻ chơi bẩn có thể tạo ra tin đồn, nhưng chỉ có thực lực mới đứng được trên bục vinh quang!\"",
+              "text": "MC: (cầm micro ngẩng cao đầu nhìn thẳng vào ống kính máy quay chính) \"Hai tuần qua, nhiều người đã nghi ngờ sự trong sạch và bản lĩnh của Valkyrie. Hôm nay, chiếc cúp này và tấm vé tới Chung kết Thế giới là câu trả lời rõ ràng nhất của chúng tôi: kẻ chơi bẩn có thể tạo ra tin đồn, nhưng chỉ có thực lực mới đứng được trên bục vinh quang!\"",
               "bgId": "BG_ESPORTS_FINALS_PODIUM",
               "bgmId": "BGM_CHAMPIONSHIP_TRIUMPH",
               "cgId": null,
@@ -4621,7 +4628,7 @@
               "sceneId": "ch23.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: MC: (mỉm cười quay sang nhìn Lục Tư Thành đứng ngay bên cạnh) \"Nếu phải chọn một người giúp tôi giữ vững niềm tin nhất giữa tâm bão vừa rồi, đó chính là tuyển thủ Đường Giữa của chúng tôi - Lục Tư Thành. Cảm ơn anh vì chưa từng buông tay khỏi nhịp giao tranh nào!\"",
+              "text": "MC: (mỉm cười quay sang nhìn Lục Tư Thành đứng ngay bên cạnh) \"Nếu phải chọn một người giúp tôi giữ vững niềm tin nhất giữa tâm bão vừa rồi, đó chính là tuyển thủ Đường Giữa của chúng tôi - Lục Tư Thành. Cảm ơn anh vì chưa từng buông tay khỏi nhịp giao tranh nào!\"",
               "bgId": "BG_ESPORTS_FINALS_PODIUM",
               "bgmId": "BGM_CHAMPIONSHIP_TRIUMPH",
               "cgId": null,
@@ -4663,7 +4670,7 @@
               "sceneId": "ch23.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: MC: \"Vinh quang hôm nay không chỉ thuộc về năm người ngồi trên sân khấu, mà thuộc về từng đêm thức trắng phân tích băng hình của Tiểu Kiều, những pha cướp rừng liều mạng của Giang Dã và chiến thuật thép của HLV Minh Triết!\"",
+              "text": "MC: \"Vinh quang hôm nay không chỉ thuộc về năm người ngồi trên sân khấu, mà thuộc về từng đêm thức trắng phân tích băng hình của Tiểu Kiều, những pha cướp rừng liều mạng của Giang Dã và chiến thuật thép của HLV Minh Triết!\"",
               "bgId": "BG_ESPORTS_FINALS_PODIUM",
               "bgmId": "BGM_CHAMPIONSHIP_TRIUMPH",
               "cgId": null,
@@ -4701,7 +4708,7 @@
               "sceneId": "ch23.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Sau lễ trao giải, cả đội tổ chức một buổi ký tặng chớp nhoáng cho người hâm mộ rồi lên xe trở về khu vực hậu cần thu dọn thiết bị. Nhưng trước khi lên xe buýt về đại bản doanh ăn mừng, tôi nhận được một tin nhắn ngắn từ Lục Tư Thành: \"Đừng lên xe vội. Lên sân thượng nhà thi đấu một lát.\"",
+              "text": "Sau lễ trao giải, cả đội tổ chức một buổi ký tặng chớp nhoáng cho người hâm mộ rồi lên xe trở về khu vực hậu cần thu dọn thiết bị. Nhưng trước khi lên xe buýt về đại bản doanh ăn mừng, tôi nhận được một tin nhắn ngắn từ Lục Tư Thành: \"Đừng lên xe vội. Lên sân thượng nhà thi đấu một lát.\"",
               "bgId": "BG_ESPORTS_FINALS_PODIUM",
               "bgmId": "BGM_CHAMPIONSHIP_TRIUMPH",
               "cgId": null,
@@ -4789,7 +4796,7 @@
               "sceneId": "ch23.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ]: Đêm mùa xuân lộng gió trên sân thượng nhà thi đấu Trung tâm đang chờ đón khoảnh khắc lắng đọng nhất của cả mùa giải.",
+              "text": "Đêm mùa xuân lộng gió trên sân thượng nhà thi đấu Trung tâm đang chờ đón khoảnh khắc lắng đọng nhất của cả mùa giải.",
               "bgId": "BG_ESPORTS_FINALS_PODIUM",
               "bgmId": "BGM_CHAMPIONSHIP_TRIUMPH",
               "cgId": null,
@@ -5122,7 +5129,7 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn A]: Lục Tư Thành khẽ siết chặt lấy bàn tay tôi, ánh mắt đen sâu thẳm bỗng sáng rực lên niềm hạnh phúc khó giấu: \"Được. Tôi sẽ giữ chặt tay cậu từ bây giờ cho tới tận bục vô địch Thế giới.\"",
+              "text": "Lục Tư Thành khẽ siết chặt lấy bàn tay tôi, ánh mắt đen sâu thẳm bỗng sáng rực lên niềm hạnh phúc khó giấu: \"Được. Tôi sẽ giữ chặt tay cậu từ bây giờ cho tới tận bục vô địch Thế giới.\"",
               "bgId": "BG_ARENA_ROOFTOP_NIGHT",
               "bgmId": "BGM_SILENT_PROMISE_PIANO",
               "cgId": null,
@@ -5145,7 +5152,7 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn B]: Tiếng keng trong trẻo của hai chiếc huy chương vàng va vào nhau vang lên giữa đêm tĩnh mịch. Lục Tư Thành bật cười khẽ đầy sủng nịch: \"Vậy thì tôi sẽ đánh thật nhanh ở Chung kết Thế giới để sớm nghe câu trả lời của cậu.\"",
+              "text": "Tiếng keng trong trẻo của hai chiếc huy chương vàng va vào nhau vang lên giữa đêm tĩnh mịch. Lục Tư Thành bật cười khẽ đầy sủng nịch: \"Vậy thì tôi sẽ đánh thật nhanh ở Chung kết Thế giới để sớm nghe câu trả lời của cậu.\"",
               "bgId": "BG_ARENA_ROOFTOP_NIGHT",
               "bgmId": "BGM_SILENT_PROMISE_PIANO",
               "cgId": null,
@@ -5168,7 +5175,7 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Nếu chọn C]: Lục Tư Thành khẽ gật đầu đầy tôn trọng: \"Đúng vậy. Cả năm người chúng ta sẽ cùng nhau bước lên đỉnh cao nhất của Esports thế giới.\"",
+              "text": "Lục Tư Thành khẽ gật đầu đầy tôn trọng: \"Đúng vậy. Cả năm người chúng ta sẽ cùng nhau bước lên đỉnh cao nhất của Esports thế giới.\"",
               "bgId": "BG_ARENA_ROOFTOP_NIGHT",
               "bgmId": "BGM_SILENT_PROMISE_PIANO",
               "cgId": null,
@@ -5191,7 +5198,7 @@
               "sceneId": "ch24.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[Hội tụ sau lựa chọn]: Đúng lúc hai người chuẩn bị bước xuống cầu thang để về hội quân cùng cả đội ăn tiệc mừng chiến thắng, điện thoại của tôi và Lục Tư Thành đồng loạt rung lên tin nhắn từ HLV Minh Triết kèm đường link danh sách bốc thăm bảng đấu Chung kết Thế giới: \"Tin nóng: Đội tuyển hạt giống số 1 khu vực Âu-Mỹ - đương kim vô địch thế giới năm ngoái - vừa nằm chung bảng tử thần với Valkyrie! Chuẩn bị tinh thần bước vào đợt tập huấn địa ngục từ tuần sau đi các chàng trai cô gái!\"",
+              "text": "Đúng lúc hai người chuẩn bị bước xuống cầu thang để về hội quân cùng cả đội ăn tiệc mừng chiến thắng, điện thoại của tôi và Lục Tư Thành đồng loạt rung lên tin nhắn từ HLV Minh Triết kèm đường link danh sách bốc thăm bảng đấu Chung kết Thế giới: \"Tin nóng: Đội tuyển hạt giống số 1 khu vực Âu-Mỹ - đương kim vô địch thế giới năm ngoái - vừa nằm chung bảng tử thần với Valkyrie! Chuẩn bị tinh thần bước vào đợt tập huấn địa ngục từ tuần sau đi các chàng trai cô gái!\"",
               "bgId": "BG_ARENA_ROOFTOP_NIGHT",
               "bgmId": "BGM_SILENT_PROMISE_PIANO",
               "cgId": null,
@@ -5505,14 +5512,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Sát cánh khẳng định khí thế cùng Lục Tư Thành)",
+              "text": "",
               "bgId": "BG_W2036_25_WORLDS_ARENA_EXTERIOR",
               "bgmId": "BGM_ESPORTS_WORLDS_ANTHEM_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5531,7 +5540,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5550,7 +5564,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5569,7 +5588,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5581,14 +5605,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Thổi bùng tinh thần đồng đội cùng Giang Dã)",
+              "text": "",
               "bgId": "BG_W2036_25_WORLDS_ARENA_EXTERIOR",
               "bgmId": "BGM_ESPORTS_WORLDS_ANTHEM_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5607,7 +5633,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5626,7 +5657,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5645,7 +5681,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5657,14 +5698,16 @@
               "sceneId": "ch25.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Lập tức phân tích dữ liệu đối thủ cùng Tô Nhiên)",
+              "text": "",
               "bgId": "BG_W2036_25_WORLDS_ARENA_EXTERIOR",
               "bgmId": "BGM_ESPORTS_WORLDS_ANTHEM_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5683,7 +5726,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5702,7 +5750,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5721,7 +5774,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5752,7 +5810,12 @@
               "sfxId": "SFX_MECHANICAL_KEYBOARD_CLACK",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n008",
+                  "optionId": "ch25.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5884,14 +5947,16 @@
               "sceneId": "ch25.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Xin nghỉ giải lao bảo vệ cổ tay cho Lục Tư Thành)",
+              "text": "",
               "bgId": "BG_W2036_25_HOTEL_SCRIM_ROOM_NIGHT",
               "bgmId": "BGM_SCRIM_TRAINING_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5910,7 +5975,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5929,7 +5999,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5948,7 +6023,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5960,14 +6040,16 @@
               "sceneId": "ch25.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Nhờ Tô Nhiên chuẩn bị đồ hỗ trợ y tế)",
+              "text": "",
               "bgId": "BG_W2036_25_HOTEL_SCRIM_ROOM_NIGHT",
               "bgmId": "BGM_SCRIM_TRAINING_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5986,7 +6068,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5998,14 +6085,16 @@
               "sceneId": "ch25.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Theo dõi sát nhịp thao tác trong ván tập)",
+              "text": "",
               "bgId": "BG_W2036_25_HOTEL_SCRIM_ROOM_NIGHT",
               "bgmId": "BGM_SCRIM_TRAINING_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6024,7 +6113,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6043,7 +6137,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s02.n004",
+                  "optionId": "ch25.s02.n004.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6282,14 +6381,16 @@
               "sceneId": "ch26.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Mở giao tranh khóa chặt đội hình địch cho Lục Tư Thành)",
+              "text": "",
               "bgId": "BG_W2036_26_ESPORTS_MAIN_STAGE_BOOTHS",
               "bgmId": "BGM_FINAL_TEAMFIGHT_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6308,7 +6409,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6327,7 +6433,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6346,7 +6457,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6358,14 +6474,16 @@
               "sceneId": "ch26.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Làm lá chắn sống bảo vệ Đường Giữa)",
+              "text": "",
               "bgId": "BG_W2036_26_ESPORTS_MAIN_STAGE_BOOTHS",
               "bgmId": "BGM_FINAL_TEAMFIGHT_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6384,7 +6502,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6396,14 +6519,16 @@
               "sceneId": "ch26.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Đánh úp sườn phải cùng Giang Dã)",
+              "text": "",
               "bgId": "BG_W2036_26_ESPORTS_MAIN_STAGE_BOOTHS",
               "bgmId": "BGM_FINAL_TEAMFIGHT_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6422,7 +6547,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6441,7 +6571,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6472,7 +6607,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6491,7 +6631,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s02.n002",
+                  "optionId": "ch26.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6825,14 +6970,16 @@
               "sceneId": "ch27.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Tự tay chăm sóc và đề xuất chiến thuật giảm tải)",
+              "text": "",
               "bgId": "BG_W2036_27_PRACTICE_ROOM_DARK_NIGHT",
               "bgmId": "BGM_GENTLE_CARE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6851,7 +6998,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6870,7 +7022,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6889,7 +7046,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6908,7 +7070,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6920,14 +7087,16 @@
               "sceneId": "ch27.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Nhờ bác sĩ thể thao trị liệu chuyên sâu)",
+              "text": "",
               "bgId": "BG_W2036_27_PRACTICE_ROOM_DARK_NIGHT",
               "bgmId": "BGM_GENTLE_CARE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6946,7 +7115,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6965,7 +7139,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6984,7 +7163,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6996,14 +7180,16 @@
               "sceneId": "ch27.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Chủ động gánh vác áp lực giao tranh cho anh)",
+              "text": "",
               "bgId": "BG_W2036_27_PRACTICE_ROOM_DARK_NIGHT",
               "bgmId": "BGM_GENTLE_CARE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7022,7 +7208,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7041,7 +7232,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7072,7 +7268,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7091,7 +7292,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7110,7 +7316,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s02.n002",
+                  "optionId": "ch27.s02.n002.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7306,14 +7517,16 @@
               "sceneId": "ch28.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A",
+              "text": "",
               "bgId": "BG_W2036_28_HOTEL_BALCONY_NIGHT_SKYLINE",
               "bgmId": "BGM_ROMANTIC_CHAMPION_PROMISE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7332,7 +7545,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7351,7 +7569,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7370,7 +7593,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7389,7 +7617,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7408,7 +7641,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7427,7 +7665,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7439,14 +7682,16 @@
               "sceneId": "ch28.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B",
+              "text": "",
               "bgId": "BG_W2036_28_HOTEL_BALCONY_NIGHT_SKYLINE",
               "bgmId": "BGM_ROMANTIC_CHAMPION_PROMISE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7465,7 +7710,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7484,7 +7734,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7503,7 +7758,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7515,14 +7775,16 @@
               "sceneId": "ch28.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C",
+              "text": "",
               "bgId": "BG_W2036_28_HOTEL_BALCONY_NIGHT_SKYLINE",
               "bgmId": "BGM_ROMANTIC_CHAMPION_PROMISE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7541,7 +7803,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7560,7 +7827,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7579,7 +7851,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7591,14 +7868,16 @@
               "sceneId": "ch28.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn D (Giữ tâm trí tĩnh lặng trước ngày Chung kết)",
+              "text": "",
               "bgId": "BG_W2036_28_HOTEL_BALCONY_NIGHT_SKYLINE",
               "bgmId": "BGM_ROMANTIC_CHAMPION_PROMISE_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7617,7 +7896,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7648,7 +7932,12 @@
               "sfxId": "SFX_ARENA_EXPLOSION_CROWD_DEAFENING",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7667,7 +7956,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7686,7 +7980,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s02.n000",
+                  "optionId": "ch28.s02.n000.c_d"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7747,14 +8046,16 @@
               "sceneId": "ch28.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Khí thế quyết tâm giành cúp vô địch)",
+              "text": "",
               "bgId": "BG_W2036_28_GRAND_FINALS_WALKOUT_TUNNEL",
               "bgmId": "BGM_GRAND_FINALS_TRIUMPH_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7773,7 +8074,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s03.n003",
+                  "optionId": "ch28.s03.n003.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7785,14 +8091,16 @@
               "sceneId": "ch28.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Bản lĩnh vững vàng tận hưởng sân khấu lớn)",
+              "text": "",
               "bgId": "BG_W2036_28_GRAND_FINALS_WALKOUT_TUNNEL",
               "bgmId": "BGM_GRAND_FINALS_TRIUMPH_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7811,7 +8119,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s03.n003",
+                  "optionId": "ch28.s03.n003.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7830,7 +8143,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s03.n003",
+                  "optionId": "ch28.s03.n003.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -8215,14 +8533,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 1 - CHƯƠNG 29: KHÍ THẾ TRƯỚC KHI BƯỚC RA SÂN KHẤU VÁN 4",
+              "text": "",
               "bgId": "BG_W2036_WORLDS_ARENA_STAGE_LIGHTS",
               "bgmId": "BGM_ESPORTS_FINALS_ANTHEM_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -8451,14 +8771,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[DIỄN BIẾN TIẾP THEO - CHƯƠNG 29]",
+              "text": "",
               "bgId": "BG_W2036_WORLDS_ARENA_STAGE_LIGHTS",
               "bgmId": "BGM_ESPORTS_FINALS_ANTHEM_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -8531,14 +8853,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 2 - CHƯƠNG 29: PHẢN ỨNG GIỮA GIỜ NGHỈ TRƯỚC VÁN 5",
+              "text": "",
               "bgId": "BG_W2036_STAGE_BOOTH_BLUE_GLOW",
               "bgmId": "BGM_ESPORTS_FINALS_ANTHEM_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -8729,14 +9053,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[HỘI TỤ CHƯƠNG 29]",
+              "text": "",
               "bgId": "BG_W2036_STAGE_BOOTH_BLUE_GLOW",
               "bgmId": "BGM_ESPORTS_FINALS_ANTHEM_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9026,14 +9352,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 1 - CHƯƠNG 30: PHẢN ỨNG KHI ĐỐI THỦ BỊ BẮT BÀI BAN/PICK",
+              "text": "",
               "bgId": "BG_W2036_DRAFT_PHASE_HOLOGRAM_STAGE",
               "bgmId": "BGM_BAN_PICK_CYBER_TENSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -9190,14 +9518,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[DIỄN BIẾN TIẾP THEO - CHƯƠNG 30]",
+              "text": "",
               "bgId": "BG_W2036_DRAFT_PHASE_HOLOGRAM_STAGE",
               "bgmId": "BGM_BAN_PICK_CYBER_TENSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9285,14 +9615,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN 2 - CHƯƠNG 30: CHIẾN THUẬT PHÚT ĐẦU VÁN 5",
+              "text": "",
               "bgId": "BG_W2036_DRAFT_PHASE_HOLOGRAM_STAGE",
               "bgmId": "BGM_BAN_PICK_CYBER_TENSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -9361,14 +9693,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "[HỘI TỤ CHƯƠNG 30]",
+              "text": "",
               "bgId": "BG_W2036_DRAFT_PHASE_HOLOGRAM_STAGE",
               "bgmId": "BGM_BAN_PICK_CYBER_TENSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},

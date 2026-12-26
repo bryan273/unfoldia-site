@@ -536,14 +536,16 @@
               "sceneId": "ch31.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Hết Chương 31 - Đón đọc Chương 32: \"Phán Quyết Trước Toàn Dân & Lời Cầu Hôn Phương Bắc\")",
+              "text": "",
               "bgId": "BG_ROYAL_GARDEN_NIGHT_AMBUSH",
               "bgmId": "BGM_ROYAL_DAWN_PEACE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1456,14 +1458,19 @@
               "sceneId": "ch33.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Bạn nhìn thẳng vào chiếc nhẫn trên tay nhà vua. Hoàng Đế khẽ gật đầu, tháo chiếc nhẫn ngọc đỏ rực như máu phượng hoàng xuống đặt vào lòng bàn tay bạn. Ông cho biết chỉ có chiếc nhẫn này kết hợp với lời thề đồng tâm của người đứng đầu hai dòng máu mới mở được phong ấn băng.",
+              "text": "Bạn nhìn thẳng vào chiếc nhẫn trên tay nhà vua. Hoàng Đế khẽ gật đầu, tháo chiếc nhẫn ngọc đỏ rực như máu phượng hoàng xuống đặt vào lòng bàn tay bạn. Ông cho biết chỉ có chiếc nhẫn này kết hợp với lời thề đồng tâm của người đứng đầu hai dòng máu mới mở được phong ấn băng.",
               "bgId": "BG_ROYAL_STUDY_CHAMBER",
               "bgmId": "BGM_SOLEMN_DESTINY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch33.s01.n016",
+                  "optionId": "ch33.s01.n016.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1481,7 +1488,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch33.s01.n016",
+                  "optionId": "ch33.s01.n016.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1494,14 +1506,19 @@
               "sceneId": "ch33.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C: Hoàng Đế đồng ý ngay lập tức với sự tính toán cẩn trọng của bạn. Việc lùi lễ đăng quang ba ngày vừa giúp ổn định triều chính sau vụ phế truất Cedric, vừa tạo khoảng thời gian quý giá để hoàn tất nghi lễ giải trừ lời nguyền cho tân vương.",
+              "text": "Hoàng Đế đồng ý ngay lập tức với sự tính toán cẩn trọng của bạn. Việc lùi lễ đăng quang ba ngày vừa giúp ổn định triều chính sau vụ phế truất Cedric, vừa tạo khoảng thời gian quý giá để hoàn tất nghi lễ giải trừ lời nguyền cho tân vương.",
               "bgId": "BG_ROYAL_STUDY_CHAMBER",
               "bgmId": "BGM_SOLEMN_DESTINY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch33.s01.n016",
+                  "optionId": "ch33.s01.n016.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1520,7 +1537,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch33.s01.n016",
+                  "optionId": "ch33.s01.n016.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1539,7 +1561,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch33.s01.n016",
+                  "optionId": "ch33.s01.n016.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1722,14 +1749,16 @@
               "sceneId": "ch34.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A",
+              "text": "",
               "bgId": "BG_SACRED_ALTAR_MOONLIGHT_FOREST",
               "bgmId": "BGM_SOUL_BOND_AWAKENING",
-              "cgId": "CG_W2093_ICE_CURSE_RITUAL",
-              "sfxId": "SFX_PHOENIX_CHIME_ICE_SHATTER",
+              "cgId": null,
+              "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1744,11 +1773,16 @@
               "text": "Bạn không chút do dự bước thẳng qua ranh giới ngọn lửa thánh. Hơi lạnh khủng khiếp từ người Kaelen lập tức ập tới, nhưng ngay khi bạn nắm lấy bàn tay run rẩy của anh và lồng chiếc nhẫn Hoàng Gia vào ngón áp út, một luồng ánh sáng vàng đỏ rực rỡ bùng nổ từ điểm chạm giữa hai bàn tay.",
               "bgId": "BG_SACRED_ALTAR_MOONLIGHT_FOREST",
               "bgmId": "BGM_SOUL_BOND_AWAKENING",
-              "cgId": null,
-              "sfxId": null,
+              "cgId": "CG_W2093_ICE_CURSE_RITUAL",
+              "sfxId": "SFX_PHOENIX_CHIME_ICE_SHATTER",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch34.s01.n005",
+                  "optionId": "ch34.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1767,7 +1801,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch34.s01.n005",
+                  "optionId": "ch34.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2452,7 +2491,7 @@
               "sceneId": "ch36.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn A) Tiếng búa phán quyết vang lên dứt khoát khắp đại sảnh. Các nghị sĩ đồng loạt gật đầu tán thưởng trước sự công minh không thiên vị của bạn.",
+              "text": "Tiếng búa phán quyết vang lên dứt khoát khắp đại sảnh. Các nghị sĩ đồng loạt gật đầu tán thưởng trước sự công minh không thiên vị của bạn.",
               "bgId": "Ph_ng_X___n_T_i_Cao_Ho_ng_Cung",
               "bgmId": "Nhạc đàn dây trầm lắng, trang nghiêm",
               "cgId": null,
@@ -2471,7 +2510,7 @@
               "sceneId": "ch36.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn B) Số tài sản thu hồi đủ để xây dựng lại ba cảng lương thực lớn cho dân chúng vùng tuyết. Tiếng vỗ tay khâm phục vang lên từ hàng ghế công dân dự thính.",
+              "text": "Số tài sản thu hồi đủ để xây dựng lại ba cảng lương thực lớn cho dân chúng vùng tuyết. Tiếng vỗ tay khâm phục vang lên từ hàng ghế công dân dự thính.",
               "bgId": "Ph_ng_X___n_T_i_Cao_Ho_ng_Cung",
               "bgmId": "Nhạc đàn dây trầm lắng, trang nghiêm",
               "cgId": null,
@@ -2490,7 +2529,7 @@
               "sceneId": "ch36.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn C) Cedric run rẩy cúi đầu nói lời xin lỗi trước hàng trăm quý tộc. Danh dự gia tộc bạn được khôi phục trọn vẹn và rực rỡ hơn bao giờ hết.",
+              "text": "Cedric run rẩy cúi đầu nói lời xin lỗi trước hàng trăm quý tộc. Danh dự gia tộc bạn được khôi phục trọn vẹn và rực rỡ hơn bao giờ hết.",
               "bgId": "Ph_ng_X___n_T_i_Cao_Ho_ng_Cung",
               "bgmId": "Nhạc đàn dây trầm lắng, trang nghiêm",
               "cgId": null,
@@ -2644,7 +2683,7 @@
               "sceneId": "ch37.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn A) Lợi ích kinh tế rõ ràng khiến hơn hai phần ba quý tộc thủ đô lập tức đổi phe, đặt bút ký thông qua bộ luật ngay trong buổi sáng.",
+              "text": "Lợi ích kinh tế rõ ràng khiến hơn hai phần ba quý tộc thủ đô lập tức đổi phe, đặt bút ký thông qua bộ luật ngay trong buổi sáng.",
               "bgId": "i_S_nh_H_i___ng_L_p_Ph_p",
               "bgmId": "Nhạc piano và cello nhịp nhàng, mang sắc thái kiến tạo",
               "cgId": null,
@@ -2663,7 +2702,7 @@
               "sceneId": "ch37.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn B) Nước cờ sắc bén khiến những kẻ ngoan cố nhất cũng phải tái mặt và nhanh chóng giơ tay biểu quyết thuận để tránh bị điều tra.",
+              "text": "Nước cờ sắc bén khiến những kẻ ngoan cố nhất cũng phải tái mặt và nhanh chóng giơ tay biểu quyết thuận để tránh bị điều tra.",
               "bgId": "i_S_nh_H_i___ng_L_p_Ph_p",
               "bgmId": "Nhạc piano và cello nhịp nhàng, mang sắc thái kiến tạo",
               "cgId": null,
@@ -2682,7 +2721,7 @@
               "sceneId": "ch37.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn C) Sự xuất hiện đầy uy quyền của Đại Công Tước Kaelen bên cạnh bạn đã tạo nên sức nặng tuyệt đối, giúp bộ luật mới được thông qua với tỷ lệ phiếu gần như tuyệt đối.",
+              "text": "Sự xuất hiện đầy uy quyền của Đại Công Tước Kaelen bên cạnh bạn đã tạo nên sức nặng tuyệt đối, giúp bộ luật mới được thông qua với tỷ lệ phiếu gần như tuyệt đối.",
               "bgId": "i_S_nh_H_i___ng_L_p_Ph_p",
               "bgmId": "Nhạc piano và cello nhịp nhàng, mang sắc thái kiến tạo",
               "cgId": null,
@@ -2853,7 +2892,7 @@
               "sceneId": "ch38.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn A) Khoảnh khắc bạn và Kaelen cùng nâng tay chào thần dân dưới ánh nắng xuân trở thành bức họa huyền thoại được truyền tụng khắp đế quốc.",
+              "text": "Khoảnh khắc bạn và Kaelen cùng nâng tay chào thần dân dưới ánh nắng xuân trở thành bức họa huyền thoại được truyền tụng khắp đế quốc.",
               "bgId": "Qu_ng_Tr__ng___i_Th_nh____ng_Ph__ng_B_c",
               "bgmId": "Nhạc giao hưởng đăng quang hùng tráng, rực rỡ",
               "cgId": null,
@@ -2872,7 +2911,7 @@
               "sceneId": "ch38.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn B) Giọng nói vang vọng đầy nội lực của bạn khiến cả quảng trường lặng đi rồi bùng nổ những tràng pháo tay không ngớt.",
+              "text": "Giọng nói vang vọng đầy nội lực của bạn khiến cả quảng trường lặng đi rồi bùng nổ những tràng pháo tay không ngớt.",
               "bgId": "Qu_ng_Tr__ng___i_Th_nh____ng_Ph__ng_B_c",
               "bgmId": "Nhạc giao hưởng đăng quang hùng tráng, rực rỡ",
               "cgId": null,
@@ -2891,7 +2930,7 @@
               "sceneId": "ch38.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn C) Gareth khẽ đặt tay lên ngực cúi chào, đôi mắt ánh lên niềm tự hào vô bờ bến dành cho chủ nhân mà anh thề bảo vệ suốt đời.",
+              "text": "Gareth khẽ đặt tay lên ngực cúi chào, đôi mắt ánh lên niềm tự hào vô bờ bến dành cho chủ nhân mà anh thề bảo vệ suốt đời.",
               "bgId": "Qu_ng_Tr__ng___i_Th_nh____ng_Ph__ng_B_c",
               "bgmId": "Nhạc giao hưởng đăng quang hùng tráng, rực rỡ",
               "cgId": null,
@@ -3062,7 +3101,7 @@
               "sceneId": "ch39.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn A) Kaelen khẽ siết chặt vòng tay, đặt lên trán bạn một nụ hôn ấm áp: \"Đó là giao dịch lời nhất cuộc đời anh.\"",
+              "text": "Kaelen khẽ siết chặt vòng tay, đặt lên trán bạn một nụ hôn ấm áp: \"Đó là giao dịch lời nhất cuộc đời anh.\"",
               "bgId": "Ph_ng_K_nh_M_i_V_m_L_u___i_Tuy_t",
               "bgmId": "Nhạc piano và violon ngọt ngào, êm dịu",
               "cgId": null,
@@ -3085,7 +3124,7 @@
               "sceneId": "ch39.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn B) Vị Đại Công Tước nổi tiếng lạnh lùng hiếm khi đỏ mặt, khẽ ho nhẹ một tiếng khiến bạn cười vang khắp căn phòng ấm áp.",
+              "text": "Vị Đại Công Tước nổi tiếng lạnh lùng hiếm khi đỏ mặt, khẽ ho nhẹ một tiếng khiến bạn cười vang khắp căn phòng ấm áp.",
               "bgId": "Ph_ng_K_nh_M_i_V_m_L_u___i_Tuy_t",
               "bgmId": "Nhạc piano và violon ngọt ngào, êm dịu",
               "cgId": null,
@@ -3104,7 +3143,7 @@
               "sceneId": "ch39.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn C) Ánh mắt hai người giao nhau đầy ăn ý - vừa là tri kỷ nơi chính trường, vừa là bạn đời trọn kiếp.",
+              "text": "Ánh mắt hai người giao nhau đầy ăn ý - vừa là tri kỷ nơi chính trường, vừa là bạn đời trọn kiếp.",
               "bgId": "Ph_ng_K_nh_M_i_V_m_L_u___i_Tuy_t",
               "bgmId": "Nhạc piano và violon ngọt ngào, êm dịu",
               "cgId": null,
@@ -3269,14 +3308,16 @@
               "sceneId": "ch40.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Hệ thống tổng kết các chỉ số Chính Trị, Quý Tộc, Mưu Trí, Tình Cảm và lựa chọn tại Chương 40 để mở ra 1 trong 5 Kết Cục Đầy Đủ dưới đây.)",
+              "text": "",
               "bgId": "Ban_C_ng____Tr_ng_L_u___i_Tuy_t_d__i_b_u_tr_i___m___y_sao",
               "bgmId": "Nhạc nền sâu lắng, cao trào cảm xúc",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3571,7 +3612,7 @@
               "sceneId": "ch41.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "(Điều kiện: Chọn B tại Chương 40, Chính Trị >= 14, Mưu Trí >= 13)",
+              "text": "",
               "bgId": "i_S_nh_Ngai_V_ng___i_c_a____Qu_c_Th_ng_Nh_t",
               "bgmId": "Nhạc giao hưởng lãng mạn, hào hùng và vĩnh cửu",
               "cgId": null,
@@ -3579,8 +3620,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 2
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -3737,7 +3777,7 @@
               "sceneId": "ch41.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "(Điều kiện: Chọn C tại Chương 40, Tình Cảm >= 12, Mưu Trí >= 11)",
+              "text": "",
               "bgId": "Qu_ng_Tr__ng_Ph_o___i_Tuy_t_Ph__ng_B_c",
               "bgmId": "Nhạc hành khúc hùng tráng, kiêu hãnh",
               "cgId": null,
@@ -3745,8 +3785,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 3
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -3903,7 +3942,7 @@
               "sceneId": "ch41.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "(Điều kiện: Chọn D tại Chương 40 với Chính Trị >= 11 và Quý Tộc >= 11)",
+              "text": "",
               "bgId": "Trang_Vi_n_Hoa_O_i_H__ng_b_n_b__h__mi_n_Trung",
               "bgmId": "Nhạc guitar và piano ấm áp, bình yên",
               "cgId": null,
@@ -3911,8 +3950,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 4
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -4035,7 +4073,7 @@
               "sceneId": "ch41.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "[Quay lại Chương 40]",
+              "text": "",
               "bgId": "H_nh_Lang_Tu_Vi_n_Ph__ng_Nam",
               "bgmId": "Nhạc cello trầm buồn nhưng thanh thản",
               "cgId": null,
@@ -4043,8 +4081,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 4
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -4069,7 +4106,7 @@
               "sceneId": "ch41.s05",
               "type": "narration",
               "speakerId": null,
-              "text": "(Điều kiện: Chọn D tại Chương 40 nhưng Chính Trị < 11 hoặc Mưu Trí < 10)",
+              "text": "",
               "bgId": "H_nh_Lang_Tu_Vi_n_Ph__ng_Nam",
               "bgmId": "Nhạc cello trầm buồn nhưng thanh thản",
               "cgId": null,
@@ -4077,8 +4114,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 5
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},

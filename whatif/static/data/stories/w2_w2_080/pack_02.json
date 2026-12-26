@@ -232,14 +232,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Tôi thu người hạ thấp trọng tâm, kiên nhẫn di chuyển vòng tròn giữ nhịp thở đều đặn. K nheo mắt quan sát nửa nhịp rồi bất ngờ tung cú áp sát cực nhanh-nhưng nhờ đã chuẩn bị sẵn, tôi kịp xoay hông trượt khỏi hướng tấn công của anh!",
+              "text": "Tôi thu người hạ thấp trọng tâm, kiên nhẫn di chuyển vòng tròn giữ nhịp thở đều đặn. K nheo mắt quan sát nửa nhịp rồi bất ngờ tung cú áp sát cực nhanh-nhưng nhờ đã chuẩn bị sẵn, tôi kịp xoay hông trượt khỏi hướng tấn công của anh!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n006",
+                  "optionId": "ch16.s01.n006.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -251,14 +256,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C: Ánh mắt tôi và K giao nhau trong tích tắc. Tôi không đánh từ xa mà lách thẳng vào khoảng trống bên hông trái của anh ở cự ly gần đến mức nghe rõ tiếng hít thở-khiến K khẽ khựng lại nửa giây trước sự táo bạo ấy!",
+              "text": "Ánh mắt tôi và K giao nhau trong tích tắc. Tôi không đánh từ xa mà lách thẳng vào khoảng trống bên hông trái của anh ở cự ly gần đến mức nghe rõ tiếng hít thở-khiến K khẽ khựng lại nửa giây trước sự táo bạo ấy!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n006",
+                  "optionId": "ch16.s01.n006.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -363,14 +373,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Cú bật nhảy chuẩn xác giúp tôi thoát gọn đòn quét trụ hiểm hóc và tung ngược một cú chỏ xoay sượt qua mép vai áo của K! Anh khẽ gật đầu công nhận phản xạ sắc bén ấy!",
+              "text": "Cú bật nhảy chuẩn xác giúp tôi thoát gọn đòn quét trụ hiểm hóc và tung ngược một cú chỏ xoay sượt qua mép vai áo của K! Anh khẽ gật đầu công nhận phản xạ sắc bén ấy!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n014",
+                  "optionId": "ch16.s01.n014.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -382,14 +397,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Tôi lùi gọn đúng nửa bước khiến cú quét của K trượt dài trên sàn gỗ, mất đi hoàn toàn lực quán tính ban đầu!",
+              "text": "Tôi lùi gọn đúng nửa bước khiến cú quét của K trượt dài trên sàn gỗ, mất đi hoàn toàn lực quán tính ban đầu!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n014",
+                  "optionId": "ch16.s01.n014.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -477,14 +497,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Cổ tay tôi lách thoát êm ru khỏi gọng kìm sắt của K chỉ trong nửa giây! Cú húc vai dứt khoát buộc anh phải lùi lại hai bước để giữ thăng bằng!",
+              "text": "Cổ tay tôi lách thoát êm ru khỏi gọng kìm sắt của K chỉ trong nửa giây! Cú húc vai dứt khoát buộc anh phải lùi lại hai bước để giữ thăng bằng!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n019",
+                  "optionId": "ch16.s01.n019.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -496,14 +521,19 @@
               "sceneId": "ch16.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Động tác thả lỏng bất ngờ khiến K mất điểm tựa lực ép; tôi luồn gọn qua dưới cánh tay anh, áp sát lưng vào ngực anh và xoay ngược thế trận trong sự ngỡ ngàng hiếm thấy của K!",
+              "text": "Động tác thả lỏng bất ngờ khiến K mất điểm tựa lực ép; tôi luồn gọn qua dưới cánh tay anh, áp sát lưng vào ngực anh và xoay ngược thế trận trong sự ngỡ ngàng hiếm thấy của K!",
               "bgId": "BG_W2080_SECRET_DOJO_DOCK",
               "bgmId": "BGM_UNDERGROUND_TRAINING_BASS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n019",
+                  "optionId": "ch16.s01.n019.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -993,14 +1023,19 @@
               "sceneId": "ch17.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Tiếng hộp ngọc trai rơi lăn lóc thu hút ngay sự chú ý của một tên bảo kê! Tôi nhân cơ hội lướt êm như mèo ra sau lưng tên còn lại, tung một cú chặt nhẹ vào gáy khiến hắn bất tỉnh không một tiếng động!",
+              "text": "Tiếng hộp ngọc trai rơi lăn lóc thu hút ngay sự chú ý của một tên bảo kê! Tôi nhân cơ hội lướt êm như mèo ra sau lưng tên còn lại, tung một cú chặt nhẹ vào gáy khiến hắn bất tỉnh không một tiếng động!",
               "bgId": "BG_W2080_THAM_MAN_OFFICE_NEON",
               "bgmId": "BGM_CASINO_INTRIGUE_JAZZ",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch17.s01.n015",
+                  "optionId": "ch17.s01.n015.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1012,14 +1047,19 @@
               "sceneId": "ch17.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Tiếng đồng xu va chạm cùng ánh lửa nhỏ từ cầu dao phụ khiến hai tên bảo kê vội vã chạy về cuối hành lang-đủ để tôi mở cửa lẻn gọn vào phòng số 4!",
+              "text": "Tiếng đồng xu va chạm cùng ánh lửa nhỏ từ cầu dao phụ khiến hai tên bảo kê vội vã chạy về cuối hành lang-đủ để tôi mở cửa lẻn gọn vào phòng số 4!",
               "bgId": "BG_W2080_THAM_MAN_OFFICE_NEON",
               "bgmId": "BGM_CASINO_INTRIGUE_JAZZ",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch17.s01.n015",
+                  "optionId": "ch17.s01.n015.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1107,14 +1147,19 @@
               "sceneId": "ch17.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Nằm kẹp ngay giữa tập hồ sơ bìa đỏ là bản nháp hợp đồng vay nợ có chữ ký tập viết thử của tay thư ký Long Bá! Tôi lập tức chụp rõ từng trang bằng máy ảnh siêu nhỏ!",
+              "text": "Nằm kẹp ngay giữa tập hồ sơ bìa đỏ là bản nháp hợp đồng vay nợ có chữ ký tập viết thử của tay thư ký Long Bá! Tôi lập tức chụp rõ từng trang bằng máy ảnh siêu nhỏ!",
               "bgId": "BG_W2080_THAM_MAN_OFFICE_NEON",
               "bgmId": "BGM_CASINO_INTRIGUE_JAZZ",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch17.s01.n020",
+                  "optionId": "ch17.s01.n020.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1126,14 +1171,19 @@
               "sceneId": "ch17.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Dãy bốn số hiện rõ qua lớp bột phấn mịn! Màn hình bật sáng, để lộ toàn bộ lịch sử tin nhắn chỉ đạo dàn xếp tỷ số trận đấu tối nay của Long Bá!",
+              "text": "Dãy bốn số hiện rõ qua lớp bột phấn mịn! Màn hình bật sáng, để lộ toàn bộ lịch sử tin nhắn chỉ đạo dàn xếp tỷ số trận đấu tối nay của Long Bá!",
               "bgId": "BG_W2080_THAM_MAN_OFFICE_NEON",
               "bgmId": "BGM_CASINO_INTRIGUE_JAZZ",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch17.s01.n020",
+                  "optionId": "ch17.s01.n020.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1419,14 +1469,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Tôi và K bám theo thang sắt bên sườn container leo lên êm ru như hai bóng ma! Khi vừa tới đúng vị trí phía trên cửa thùng thép, hai chúng tôi đồng loạt tung mình đáp xuống tạo thành hai cú đá cắt kéo chuẩn xác hạ gục ngay hai tên gác cửa trước khi chúng kịp kêu lên một tiếng!",
+              "text": "Tôi và K bám theo thang sắt bên sườn container leo lên êm ru như hai bóng ma! Khi vừa tới đúng vị trí phía trên cửa thùng thép, hai chúng tôi đồng loạt tung mình đáp xuống tạo thành hai cú đá cắt kéo chuẩn xác hạ gục ngay hai tên gác cửa trước khi chúng kịp kêu lên một tiếng!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n007",
+                  "optionId": "ch18.s01.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1438,14 +1493,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Viên đá nhỏ tôi ném chuẩn xác làm hệ thống chống trộm của xe cẩu hú còi inh ỏi! Long Bá lập tức cau mày xua hai tên vệ sĩ chạy đi kiểm tra-để lại khoảng trống hoàn hảo cho tôi và K xông thẳng vào kho container!",
+              "text": "Viên đá nhỏ tôi ném chuẩn xác làm hệ thống chống trộm của xe cẩu hú còi inh ỏi! Long Bá lập tức cau mày xua hai tên vệ sĩ chạy đi kiểm tra-để lại khoảng trống hoàn hảo cho tôi và K xông thẳng vào kho container!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n007",
+                  "optionId": "ch18.s01.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1457,14 +1517,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C: Ánh sáng từ màn hình điện thoại chiếu rõ văn bản ký giả mạo khiến nụ cười ngạo mạn trên môi Long Bá đột ngột đông cứng lại! Trong tích tắc hắn còn đang sững sờ gào lên hỏi thuộc hạ, K đã lướt qua cửa hông vào tới bên cạnh Lục Hổ!",
+              "text": "Ánh sáng từ màn hình điện thoại chiếu rõ văn bản ký giả mạo khiến nụ cười ngạo mạn trên môi Long Bá đột ngột đông cứng lại! Trong tích tắc hắn còn đang sững sờ gào lên hỏi thuộc hạ, K đã lướt qua cửa hông vào tới bên cạnh Lục Hổ!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n007",
+                  "optionId": "ch18.s01.n007.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1588,14 +1653,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Cú đá hậu chuẩn xác trúng thẳng vào khớp gối khiến tên vệ sĩ khuỵu xuống rên xiết, thanh gậy sắt rơi loảng choảng xuống sàn thép!",
+              "text": "Cú đá hậu chuẩn xác trúng thẳng vào khớp gối khiến tên vệ sĩ khuỵu xuống rên xiết, thanh gậy sắt rơi loảng choảng xuống sàn thép!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n016",
+                  "optionId": "ch18.s01.n016.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1607,14 +1677,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Thanh gỗ kê hàng chặn đứng lực đập kinh hồn, rồi tôi thừa thế xoay người tung cú đấm thẳng hạ gục hắn chỉ trong một nhịp thở!",
+              "text": "Thanh gỗ kê hàng chặn đứng lực đập kinh hồn, rồi tôi thừa thế xoay người tung cú đấm thẳng hạ gục hắn chỉ trong một nhịp thở!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n016",
+                  "optionId": "ch18.s01.n016.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1702,14 +1777,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Cú đấm móc dứt khoát đánh gục tên cận vệ cuối cùng ngay tại chỗ! Tôi lập tức đỡ lấy K và cùng Lục Hổ lao vút ra cổng phụ nơi chiếc xe của Thẩm Mạn đã nổ máy chờ sẵn!",
+              "text": "Cú đấm móc dứt khoát đánh gục tên cận vệ cuối cùng ngay tại chỗ! Tôi lập tức đỡ lấy K và cùng Lục Hổ lao vút ra cổng phụ nơi chiếc xe của Thẩm Mạn đã nổ máy chờ sẵn!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n021",
+                  "optionId": "ch18.s01.n021.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1721,14 +1801,19 @@
               "sceneId": "ch18.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Ánh sáng đỏ rực chói lòa bùng lên giữa màn sương mù khiến Long Bá và đám tay chân phải giơ tay che mắt-đủ để cả ba chúng tôi leo gọn lên xe và phóng vút vào đêm tối!",
+              "text": "Ánh sáng đỏ rực chói lòa bùng lên giữa màn sương mù khiến Long Bá và đám tay chân phải giơ tay che mắt-đủ để cả ba chúng tôi leo gọn lên xe và phóng vút vào đêm tối!",
               "bgId": "BG_W2080_PORT_CONTAINER_FOG_NIGHT",
               "bgmId": "BGM_DOCKYARD_AMBUSH_PERCUSSION",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch18.s01.n021",
+                  "optionId": "ch18.s01.n021.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1991,14 +2076,19 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: K ngoan ngoãn để yên bàn tay cho tôi xử lý vết xước, ánh mắt anh dừng lại trên từng cử động cẩn thận của tôi suốt hồi lâu không rời.",
+              "text": "K ngoan ngoãn để yên bàn tay cho tôi xử lý vết xước, ánh mắt anh dừng lại trên từng cử động cẩn thận của tôi suốt hồi lâu không rời.",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n005",
+                  "optionId": "ch19.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2016,7 +2106,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n005",
+                  "optionId": "ch19.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2122,14 +2217,19 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Vòng băng hình số 8 ôm khít lấy bàn tay K vừa vặn hoàn hảo, cố định chắc chắn khớp xương mà vẫn giữ nguyên độ linh hoạt! K khẽ nắm thử các ngón tay rồi gật đầu tán thưởng.",
+              "text": "Vòng băng hình số 8 ôm khít lấy bàn tay K vừa vặn hoàn hảo, cố định chắc chắn khớp xương mà vẫn giữ nguyên độ linh hoạt! K khẽ nắm thử các ngón tay rồi gật đầu tán thưởng.",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n013",
+                  "optionId": "ch19.s01.n013.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2141,14 +2241,19 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Hơi ấm dịu nhẹ của dầu thảo dược nhanh chóng làm dịu cơn nhức buốt trên mu bàn tay anh.",
+              "text": "Hơi ấm dịu nhẹ của dầu thảo dược nhanh chóng làm dịu cơn nhức buốt trên mu bàn tay anh.",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n013",
+                  "optionId": "ch19.s01.n013.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2236,14 +2341,19 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A: Chỉ sau ba nhịp thở sâu, từng thớ cơ căng cứng trên vai và cánh tay tôi hoàn toàn thả lỏng, đầu óc trở nên minh mẫn lạ thường!",
+              "text": "Chỉ sau ba nhịp thở sâu, từng thớ cơ căng cứng trên vai và cánh tay tôi hoàn toàn thả lỏng, đầu óc trở nên minh mẫn lạ thường!",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2255,14 +2365,19 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B: Trong tiếng gió biển rì rào, nhịp thở của tôi và K dần hòa chung một tiết tấu êm ả, bình yên đến lạ lùng.",
+              "text": "Trong tiếng gió biển rì rào, nhịp thở của tôi và K dần hòa chung một tiết tấu êm ả, bình yên đến lạ lùng.",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2281,7 +2396,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2293,14 +2413,16 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN ĐẶC BIỆT - BÍ MẬT VẾT SẸO SAU LƯNG K & LỜI THỀ DƯỚI ÁNH ĐÈN HẢI ĐĂNG",
+              "text": "",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": [],
@@ -2312,14 +2434,16 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A :",
+              "text": "",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_HARBOR_NIGHT_ACOUSTIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2338,7 +2462,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2357,7 +2486,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2380,7 +2514,12 @@
                 "expression": "neutral"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2399,7 +2538,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2422,7 +2566,12 @@
                 "expression": "neutral"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2445,7 +2594,12 @@
                 "expression": "warm"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2468,7 +2622,12 @@
                 "expression": "neutral"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2480,14 +2639,16 @@
               "sceneId": "ch19.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Miễn phí):",
+              "text": "",
               "bgId": "BG_W2080_PORT_ROOFTOP_LIGHTHOUSE",
               "bgmId": "BGM_SCAR_CONFESSION_CELLO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2510,7 +2671,12 @@
                 "expression": "cold"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2529,7 +2695,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch19.s01.n018",
+                  "optionId": "ch19.s01.n018.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4163,7 +4334,7 @@
               "text": "Hoàn hảo - Trạng Thái Đỉnh Cao):",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4187,7 +4358,7 @@
               "text": "Tôi tự tay quấn chặt từng vòng băng vải chữ X quanh cổ tay, thoa đều lớp nhựa thông lên đế giày rồi khắc sâu nhịp ra đòn của tên sát thủ vào trí nhớ!",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4211,7 +4382,7 @@
               "text": "K: \"Ánh mắt cậu sẵn sàng rồi đấy. Đêm nay, chúng ta sẽ cho Long Bá thấy thế nào là võ sĩ thật sự.\"",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4235,7 +4406,7 @@
               "text": "Phân Tích Băng Hình Cùng K):",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4259,7 +4430,7 @@
               "text": "Tôi và K chụm đầu vào màn hình nhỏ phân tích từng khung hình ra đòn của hai tên sát thủ thuê ngoài, phát hiện góc hở bên sườn phải của chúng mỗi khi thu tay về!",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4283,7 +4454,7 @@
               "text": "Củng Cố Hậu Phương):",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4307,7 +4478,7 @@
               "text": "Tôi giấu kỹ hồ sơ vào tủ khóa cá nhân rồi vỗ vai Lục Hổ dặn dò anh ấy giữ chặt lối thoát phòng chờ nếu Long Bá trở mặt giữa trận!",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4331,7 +4502,7 @@
               "text": "BOONG!!",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4355,7 +4526,7 @@
               "text": "Tiếng cồng đồng ngân vang rền khắp đấu trường ngầm, báo hiệu trận bán kết đầu tiên chính thức bắt đầu!",
               "bgId": "BG_W2080_09",
               "bgmId": "BGM_ARENA_PREFIGHT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4887,7 +5058,7 @@
               "text": "Hoàn hảo - Cú Lật Kèo Ngoạn Mục):",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4911,7 +5082,7 @@
               "text": "Ngay khi hiệp hai vừa điểm chuông, tôi đập mạnh tay vào thành sắt hô vang mật hiệu đã thống nhất!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4935,7 +5106,7 @@
               "text": "K lập tức lách gọn người sang trái né trọn cú đấm ngàn cân của \"Búa Tạ\", rồi tung một cú đá quét cực mạnh thẳng vào nhượng chân trái của gã khổng lồ! Tên sát thủ khuỵu gối đánh rầm xuống sàn đấu - và ngay khoảnh khắc đó, đầu gối của K vung lên chuẩn xác trúng thẳng chấn thủy khiến gã ngã gục bất tỉnh tại chỗ!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -4959,7 +5130,7 @@
               "text": "Cả khán đài chết lặng một giây rồi bùng nổ tiếng hò reo vang dội! K đứng thẳng giữa lồng sắt thở dốc, quay đầu nhìn thẳng xuống vị trí tôi đứng với ánh mắt rực sáng!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -4983,7 +5154,7 @@
               "text": "Truyền Đạt Chiến Thuật Giữa Hiệp):",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5007,7 +5178,7 @@
               "text": "Trong ba mươi giây nghỉ ngơi ít ỏi, tôi ghé sát lưới sắt chỉ rõ vị trí dây chằng yếu ở chân trái đối thủ cho K! Bước vào hiệp hai, K lập tức dùng đòn khóa chân sở trường buộc gã khổng lồ phải đập tay xin hàng!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5031,7 +5202,7 @@
               "text": "Công Kích Tâm Lý Đối Thủ):",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5055,7 +5226,7 @@
               "text": "Tôi hét lớn điểm yếu chấn thương cũ khiến tên sát thủ khựng lại đầy giận dữ và tung đòn sơ hở, tạo cơ hội cho K phản công hạ đo ván ngay sau đó!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
@@ -5079,7 +5250,7 @@
               "text": "Trên khán đài VIP, Long Bá giận dữ bóp nát điếu xì gà trong tay, ánh mắt độc địa lập tức chuyển thẳng sang tôi - người chuẩn bị bước vào trận bán kết thứ hai!",
               "bgId": "BG_W2080_10",
               "bgmId": "BGM_SEMIFINAL_STEEL_CAGE",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
@@ -5473,7 +5644,7 @@
               "text": "Hoàn hảo - Bậc Thầy Phản Đòn):",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5497,7 +5668,7 @@
               "text": "Tôi ngừng lùi lại, bất ngờ bước thẳng vào tâm vòng đánh của \"Bóng Đêm\" khiến cú đá của hắn mất hoàn toàn khoảng vung lực! Ngay khi bàn tay phải của hắn định đánh lén vào cổ họng tôi, tôi chụp gọn cổ tay hắn, xoay người ghì chặt đòn quật qua vai!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -5521,7 +5692,7 @@
               "text": "RẦM!!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5545,7 +5716,7 @@
               "text": "Thân hình tên sát thủ đập mạnh xuống mặt sàn bọc da! Tôi lập tức khóa cứng khớp vai hắn bằng đòn siết chuẩn xác cho tới khi trọng tài buộc phải chạy tới gõ tay tuyên bố kết thúc trận đấu!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5569,7 +5740,7 @@
               "text": "\"Quá đỉnh!! Thắng tuyệt đối rồi!!\"",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5593,7 +5764,7 @@
               "text": "Đổi Đòn Gan Lì):",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5617,7 +5788,7 @@
               "text": "Tôi gồng cứng cơ vai chịu trọn một cú đánh sượt của đối thủ rồi tung cú móc ngược tay phải trúng thẳng quai hàm khiến \"Bóng Đêm\" ngã gục xuống sàn bất tỉnh!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5641,7 +5812,7 @@
               "text": "Mượn Lực Lưới Sắt):",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5665,7 +5836,7 @@
               "text": "Tôi đạp chân bật mạnh vào lưới thép lồng bát giác, xoay người tung cú đá tạt ngang cực hiểm trúng mạn sườn làm tên sát thủ văng thẳng vào góc đài không thể gượng dậy!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5689,7 +5860,7 @@
               "text": "Cả đấu trường ngầm rung chuyển trong tiếng gào thét tán thưởng! Hai trận bán kết khép lại với chiến thắng thuộc về cả K và tôi - đồng nghĩa với việc ngày mai, chính hai chúng tôi sẽ bước vào trận chung kết đối mặt nhau trên đỉnh cao nhất của sào huyệt Long Bá!",
               "bgId": "BG_W2080_11",
               "bgmId": "BGM_SHADOW_ASSASSIN_DUEL",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6060,7 +6231,7 @@
               "text": "Tôi nhanh chóng đọc khớp cả ba chi tiết quan trọng trong bản hợp đồng ngầm - dấu vân tay Long Bá, số tài khoản bảo kê và mốc 23:30 tối mai - để Thẩm Mạn chụp ảnh gửi thẳng ra ngoài trước khi rút lui!",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6084,7 +6255,7 @@
               "text": "Khi Lục Hổ khép cửa bước ra ngoài canh gác hành lang, căn phòng chỉ còn lại hai chúng tôi dưới ánh đèn vàng ấm dịu. K kéo ghế ngồi sát lại đối diện tôi, nhẹ nhàng gỡ bỏ cuộn băng cũ thấm máu trên bàn tay tôi rồi cẩn thận thoa thuốc và quấn lại từng vòng băng mới êm ái.",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -6108,7 +6279,7 @@
               "text": "K: \"Tay cậu run rồi kìa... Lúc trên lồng sắt đánh liều như thế, chẳng thấy cậu sợ chút nào cả.\"",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6132,7 +6303,7 @@
               "text": "\"Đứng đối diện với 'Bóng Đêm' tôi không sợ. Nhưng nghĩ tới việc ngày mai phải bước lên sàn chung kết đối diện với anh... tôi chỉ sợ Long Bá giở trò bẩn sau lưng anh thôi.\"",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6156,7 +6327,7 @@
               "text": "K khẽ bật cười trầm ấm, giữ chặt lấy bàn tay vừa băng xong của tôi đặt lên ngực trái của anh ấy:",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -6180,7 +6351,7 @@
               "text": "K: \"Ngày mai, khi tiếng cồng chung kết vang lên, hai chúng ta không đánh để giết nhau. Chúng ta sẽ diễn một trận chung kết đẹp nhất - đủ lâu để lực lượng bên ngoài ập vào khóa chặt đường thoát của Long Bá.\"",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6204,7 +6375,7 @@
               "text": "Miễn phí - Lên Kịch Bản Diễn Chung Kết):",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6228,7 +6399,7 @@
               "text": "Tôi chụp rõ từng chi tiết mật trên hợp đồng giao cho Thẩm Mạn, rồi cùng K và Lục Hổ vạch ra kịch bản kéo dài trận chung kết ngày mai đúng mười lăm phút để chờ giờ hành động!",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6252,7 +6423,7 @@
               "text": "Miễn phí - Chuyển Chứng Cứ Cho Đặc Nhiệm):",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6276,7 +6447,7 @@
               "text": "Tôi và Thẩm Mạn mã hóa toàn bộ bản hợp đồng gửi khẩn cho đội đặc nhiệm thành phố ngay trong đêm, khóa chặt đường lui của Long Bá trước khi bình minh lên!",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6300,7 +6471,7 @@
               "text": "Đêm bán kết sinh tử chính thức khép lại. Với bằng chứng phạm tội của Long Bá đã nằm gọn trong tay và hai tấm vé bước vào chung kết thuộc về tôi cùng K, Hồi 3 sẵn sàng bước vào màn lật đổ cuối cùng tại Đấu Trường Ngầm Thành Phố Cảng!",
               "bgId": "BG_W2080_12",
               "bgmId": "BGM_LOCKER_ROOM_QUIET_WARM",
-              "cgId": null,
+              "cgId": "CG_W2080_04",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],

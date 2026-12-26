@@ -2213,7 +2213,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s01.n010",
+                  "optionId": "ch05.s01.n010.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2251,7 +2256,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s01.n010",
+                  "optionId": "ch05.s01.n010.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2680,7 +2690,12 @@
                 "expression": "warm"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch06.s01.n014",
+                  "optionId": "ch06.s01.n014.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2718,7 +2733,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch06.s01.n014",
+                  "optionId": "ch06.s01.n014.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3075,7 +3095,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch07.s01.n010",
+                  "optionId": "ch07.s01.n010.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3151,7 +3176,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch07.s01.n010",
+                  "optionId": "ch07.s01.n010.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3492,14 +3522,16 @@
               "sceneId": "ch08.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 8.1:",
+              "text": "",
               "bgId": "BG_W2058_01_BA_LY_TEA_HOUSE_DUSK",
               "bgmId": "BGM_OLD_STREET_TEA_GUZHENG",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4253,14 +4285,16 @@
               "sceneId": "ch10.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 10.1:",
+              "text": "",
               "bgId": "BG_W2058_03_SECRET_RITUAL_CHAMBER",
               "bgmId": "BGM_RITUAL_CANDLE_CHIME",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4755,14 +4789,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 11.1:",
+              "text": "",
               "bgId": "BG_W2058_04_ANTIQUE_SHOP_DAWN",
               "bgmId": "BGM_DAWN_HOPE_GUZHENG",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6535,7 +6571,7 @@
               "text": "Bạn nhẹ nhàng lau sạch từng vệt máu thấm trên bả vai Thẩm Mặc, quấn từng vòng băng gạc trắng muốt thật cẩn thận như sợ chỉ cần mạnh tay một chút sẽ làm anh đau thêm. Hơi thở ấm áp của hai người hòa vào nhau trong căn phòng tĩnh lặng chỉ còn tiếng mưa rơi ngoài hiên.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6559,7 +6595,7 @@
               "text": "Băng bó xong, bạn không rút tay về mà cầm lấy chiếc kim bạc nhỏ trên bàn, khẽ trích một giọt máu đỏ thắm nơi đầu ngón tay mình đặt lên lòng bàn tay đang mở sẵn của Thẩm Mặc.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6583,7 +6619,7 @@
               "text": "(giọng kiên định nhưng dịu dàng) \"Thẩm Mặc, từ giờ anh không phải một mình gánh vác nữa. Nếu có khế ước này, tôi cũng có thể chia sẻ gánh nặng và cảm nhận được khi nào anh gặp nguy hiểm.\"",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -6607,7 +6643,7 @@
               "text": "Thẩm Mặc nhìn giọt máu hòa quyện tạo thành một vòng ấn ký màu vàng nhạt lóe lên rồi ẩn vào cổ tay cả hai người. Anh từ từ khép các ngón tay lại, bao bọc trọn vẹn bàn tay nhỏ hơn của bạn vào lòng bàn tay ấm nóng của mình.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -6631,7 +6667,7 @@
               "text": "(giọng trầm khàn đầy trân trọng) \"Khế ước đã thành. Từ đêm nay, dù Tô Diệp hay bất kỳ thế lực nào ở nhà hát cũ muốn chạm vào cậu... đều phải bước qua tôi trước.\" | +20 Linh Khí Phòng Thân | +10 Chỉ Số Tỉnh Táo",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6655,7 +6691,7 @@
               "text": "Bên ngoài tiệm đồ cổ, màn đêm dần chuyển sang sắc xanh thẫm trước bình minh. Đúng lúc này, một tờ giấy nhắn viết tay dưới khe cửa bất ngờ lọt vào phòng-dấu hiệu cho thấy Bà Lý đã quay về và Hồi 2 sắp bước vào màn điều tra trực diện với Tô Diệp.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -6679,7 +6715,7 @@
               "text": "LỰA CHỌN ĐỊNH HƯỚNG HỒI TIẾP THEO:",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6703,7 +6739,7 @@
               "text": "A. Chờ Bà Lý mở cửa tiệm lúc sáng sớm để hỏi rõ thân thế thật sự của Tiểu Oanh và chiếc trâm ngọc vỡ.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6727,7 +6763,7 @@
               "text": "B. Cùng Thẩm Mặc kiểm tra lại danh sách các cổ vật còn lại mà Tô Diệp đang nhắm tới để giăng bẫy phản công.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6751,7 +6787,7 @@
               "text": "C. Trò chuyện riêng với Tiểu Oanh thông qua Mảnh Ký Ức #1 để đánh thức thêm manh mối về căn phòng bí mật dưới sân khấu.",
               "bgId": "BG_W2058_15_ANTIQUE_SHOP_BACKROOM",
               "bgmId": "BGM_W2_058_MAIN",
-              "cgId": null,
+              "cgId": "CG_W2058_15_BLOOD_PACT_BANDAGE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],

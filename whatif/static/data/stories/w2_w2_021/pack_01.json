@@ -558,14 +558,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Đề nghị chặt đứt chín sợi xiềng xích đổi lấy mạng sống)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -584,7 +586,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -603,7 +610,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -615,14 +627,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Dùng máu Thủy Linh Mạch làm dịu vết thương phong ấn)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -645,7 +659,12 @@
                 "expression": "shocked"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -657,14 +676,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Tự cắt dây trói, đối thoại ngang hàng với Hắc Long)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -683,7 +704,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -714,7 +740,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -733,7 +764,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n007",
+                  "optionId": "ch01.s03.n007.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -860,14 +896,16 @@
               "sceneId": "ch01.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Dứt khoát cắt đứt mọi vương vấn, hướng về giao kèo với Ngao Chước)",
+              "text": "",
               "bgId": "BG_W2021_01_ABYSS_ALTAR_NIGHT",
               "bgmId": "BGM_W2021_QUIET_OCEAN_SORROW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -890,7 +928,12 @@
                 "expression": "cold"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n005",
+                  "optionId": "ch01.s04.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -902,14 +945,16 @@
               "sceneId": "ch01.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Giữ niềm tin sống sót trở lên gặp lại Nam Kiều)",
+              "text": "",
               "bgId": "BG_W2021_01_ABYSS_ALTAR_NIGHT",
               "bgmId": "BGM_W2021_QUIET_OCEAN_SORROW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -928,7 +973,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n005",
+                  "optionId": "ch01.s04.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -959,7 +1009,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n005",
+                  "optionId": "ch01.s04.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1183,7 +1238,7 @@
               "chapter": 1,
               "sceneId": "ch01.s05",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 1) Giữa hang động sâu ngàn trượng dưới đáy Vực Long Uyên, chiếc đầu khổng lồ của Hắc Long Ngao Chước từ từ cúi sát xuống ngang tầm mắt bạn, hơi thở nóng rực quấn lấy cả hai người.",
+              "text": "Giữa hang động sâu ngàn trượng dưới đáy Vực Long Uyên, chiếc đầu khổng lồ của Hắc Long Ngao Chước từ từ cúi sát xuống ngang tầm mắt bạn, hơi thở nóng rực quấn lấy cả hai người.",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_QUIET_OCEAN_SORROW",
               "cgId": null,
@@ -1603,14 +1658,16 @@
               "sceneId": "ch02.s01_2",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Đặt điều kiện đồng minh ngang hàng & hứa không bỏ mặc Ngao Chước)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1629,7 +1686,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s01_2.n013",
+                  "optionId": "ch02.s01_2.n013.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1641,14 +1703,16 @@
               "sceneId": "ch02.s01_2",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Hỏi khéo về danh nghĩa Hôn Ước Long Tộc)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1667,7 +1731,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s01_2.n013",
+                  "optionId": "ch02.s01_2.n013.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1679,14 +1748,16 @@
               "sceneId": "ch02.s01_2",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Kiểm tra thực tế khả năng hóa hình thoát vực)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1705,7 +1776,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s01_2.n013",
+                  "optionId": "ch02.s01_2.n013.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1736,7 +1812,12 @@
               "sfxId": "SFX_WATER_SWIRL_MAGIC - Tiếng dòng nước phát sáng xanh lam xoay tròn quanh bàn tay MC",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s01_2.n013",
+                  "optionId": "ch02.s01_2.n013.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1860,14 +1941,16 @@
               "sceneId": "ch02.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Điều tiết Thủy Linh Mạch đón nhận Long Tâm Huyết)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_ANCIENT_DRAGON_LORE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1886,7 +1969,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n004",
+                  "optionId": "ch02.s03.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1898,14 +1986,16 @@
               "sceneId": "ch02.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Chạm nhẹ lên vảy rồng dưới mũi Ngao Chước)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_ANCIENT_DRAGON_LORE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1924,7 +2014,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n004",
+                  "optionId": "ch02.s03.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1955,7 +2050,12 @@
               "sfxId": "SFX_MAGIC_FLASHBACK_ECHO - Tiếng sóng thần gào thét hòa cùng tiếng xiềng xích đâm xuyên xương cốt vang vọng từ quá khứ",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n004",
+                  "optionId": "ch02.s03.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2377,7 +2477,7 @@
               "chapter": 2,
               "sceneId": "ch02.s05",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 2) ONG…!!",
+              "text": "ONG…!!",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_DRAGON_AWAKENS_EPIC",
               "cgId": null,
@@ -2681,7 +2781,7 @@
               "text": "Ấn ký vẫn thành hình nhưng để lại vết bỏng nhói nhẹ trên cổ tay bạn! .",
               "bgId": "BG_W2021_03_BLOOD_PACT_RITUAL",
               "bgmId": "BGM_W2021_MINIGAME_DRAGON_PACT",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2965,14 +3065,16 @@
               "sceneId": "ch03.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Chạm vào vết hằn xiềng xích trên cổ tay Ngao Chước)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_HUMAN_FORM_REVEAL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2991,7 +3093,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s02.n005",
+                  "optionId": "ch03.s02.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3003,14 +3110,16 @@
               "sceneId": "ch03.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Thử nghiệm sức mạnh Ngự Triều hóa Thủy Kiếm)",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_HUMAN_FORM_REVEAL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3029,7 +3138,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s02.n005",
+                  "optionId": "ch03.s02.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3041,14 +3155,16 @@
               "sceneId": "ch03.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C",
+              "text": "",
               "bgId": "BG_W2021_02_ABYSS_DRAGON_LAIR",
               "bgmId": "BGM_W2021_HUMAN_FORM_REVEAL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3067,7 +3183,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s02.n005",
+                  "optionId": "ch03.s02.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3098,7 +3219,12 @@
               "sfxId": "SFX_WATER_TUNNEL_OPEN - Tiếng dòng nước biển tách làm đôi tạo thành một đường hầm pha lê sáng rực hướng lên phía trên",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s02.n005",
+                  "optionId": "ch03.s02.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3961,14 +4087,16 @@
               "sceneId": "ch04.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Chất vấn thẳng lý do Thủy Cung hủy hôn)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_THREE_WAY_STANDOFF",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3987,7 +4115,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s02.n005",
+                  "optionId": "ch04.s02.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3999,14 +4132,16 @@
               "sceneId": "ch04.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Kiên quyết bảo vệ đồng minh Ngao Chước)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_THREE_WAY_STANDOFF",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4025,7 +4160,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s02.n005",
+                  "optionId": "ch04.s02.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4037,14 +4177,16 @@
               "sceneId": "ch04.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Khéo léo thu kiếm khai thác bí mật từ Thủy Cung)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_THREE_WAY_STANDOFF",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4063,7 +4205,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s02.n005",
+                  "optionId": "ch04.s02.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4094,7 +4241,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s02.n005",
+                  "optionId": "ch04.s02.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4222,14 +4374,16 @@
               "sceneId": "ch04.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Hẹn liên minh ngầm trong – ngoài cùng Nam Kiều)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_QUIET_OCEAN_SORROW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4248,7 +4402,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n004",
+                  "optionId": "ch04.s03.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4260,14 +4419,16 @@
               "sceneId": "ch04.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Tiễn Nam Kiều rời đi giữ an toàn cho cả hai phía)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_QUIET_OCEAN_SORROW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4286,7 +4447,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n004",
+                  "optionId": "ch04.s03.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4317,7 +4483,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n004",
+                  "optionId": "ch04.s03.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4670,7 +4841,7 @@
               "chapter": 4,
               "sceneId": "ch04.s04",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 4) Khi chiếc thuyền nhỏ của Nam Kiều khuất dần sau màn sương biển bạc trắng, không gian trong Hang Triều Tịch chỉ còn lại bạn và Ngao Chước.",
+              "text": "Khi chiếc thuyền nhỏ của Nam Kiều khuất dần sau màn sương biển bạc trắng, không gian trong Hang Triều Tịch chỉ còn lại bạn và Ngao Chước.",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_THREE_WAY_STANDOFF",
               "cgId": null,
@@ -4931,7 +5102,7 @@
               "text": "Làn nước biển ấm áp dưới ánh trăng bao bọc lấy cả hai người.",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -4955,7 +5126,7 @@
               "text": "Ngay khoảnh khắc Ngao Chước vòng tay ôm chặt lấy eo bạn kéo sát vào lồng ngực nóng rực của chàng, những mảnh vảy rồng đen bóng ánh vàng nơi xương quai xanh chàng khẽ cọ nhẹ vào gò má bạn - lạnh lẽo như ngọc nhưng lại mang theo nhịp tim đập dồn dập đầy sức sống!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -4979,7 +5150,7 @@
               "text": "Chàng ấn nhẹ cổ tay mang Ấn Ký Long Hồn của bạn thẳng lên vị trí trái tim đang đập mạnh trong lồng ngực mình. Ngay lập tức, dòng Thủy Linh Mạch dịu mát từ bạn và luồng Long Tức bá đạo từ chàng tuôn chảy qua lại không ngừng nghỉ, cuốn phăng toàn bộ những đường vân độc tố đen đỏ trên cổ Ngao Chước!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -5003,7 +5174,7 @@
               "text": "(gục trán tựa nhẹ lên vai bạn, hơi thở nóng hổi phả qua vành tai cùng giọng nói trầm khàn đầy chiếm hữu) \"Nghe cho rõ đây, khế ước giả của ta… Từ đêm nay trở đi, nửa sinh mạng của bổn tọa thuộc về ngươi - và trên thế gian này, cũng chỉ có một mình bổn tọa mới được phép chạm vào nhịp tim của ngươi!\"",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5027,7 +5198,7 @@
               "text": "Khi ánh sáng xanh vàng từ từ lắng xuống mặt hồ, sợi dây liên kết Khế Ước Cộng Sinh Máu giữa bạn và vị Long Vương ngàn năm đã trở nên bền chặt không gì phá vỡ nổi!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5051,7 +5222,7 @@
               "text": "Bạn ngồi vững vàng trên phiến đá sát mép hồ, nắm chặt hai bàn tay lạnh buốt của Ngao Chước, nhắm mắt vận chuyển tâm pháp Ngự Triều vừa thức tỉnh trong huyết mạch!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -5075,7 +5246,7 @@
               "text": "ÀO…!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5099,7 +5270,7 @@
               "text": "Dòng nước biển trong hồ san hô tự động dâng cao lên thành hai dải lụa ánh sáng xanh lam, nhẹ nhàng quấn quanh hai bờ vai và cần cổ đầy vết sẹo xiềng xích của Ngao Chước. Luồng Thủy Linh tinh khiết hòa nhịp cùng Long Tức chảy qua lòng bàn tay đang nắm chặt nhau của hai người, từng chút một đẩy lùi hoàn toàn tàn dư độc tính Phá Long Liên!",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5123,7 +5294,7 @@
               "text": "(mở mắt ra khi cơn đau đã tan biến hoàn toàn, ánh mắt vàng kim nhìn bạn đầy nể trọng lẫn dịu dàng hiếm thấy) \"Không ngờ một kẻ phàm nhân mới tiếp nhận Long Tức chưa đầy nửa đêm lại có thể khống chế thủy triều chuẩn xác tới mức này… Ngươi quả nhiên không làm bổn tọa thất vọng.\"",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DRAGON_SYMBIOSIS_INTIMATE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -5293,14 +5464,16 @@
               "sceneId": "ch05.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Hiên ngang xuất hiện tại Lễ Tạ Biển của Thẩm Gia)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DAWN_RECKONING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5319,7 +5492,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n004",
+                  "optionId": "ch05.s02.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5331,14 +5509,16 @@
               "sceneId": "ch05.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Thu thập chứng cứ cấu kết trước rồi hợp lực cùng Nam Kiều đánh úp)",
+              "text": "",
               "bgId": "BG_W2021_04_TIDAL_SEA_CAVE_MOON",
               "bgmId": "BGM_W2021_DAWN_RECKONING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5357,7 +5537,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n004",
+                  "optionId": "ch05.s02.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5388,7 +5573,12 @@
               "sfxId": "SFX_MORNING_WAVES_CRASH - Tiếng sóng biển buổi sớm đánh vào vách đá tung bọt trắng xóa đầy khí thế",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n004",
+                  "optionId": "ch05.s02.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5868,14 +6058,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "(Hết Chương 5 - Kết thúc Hồi 1. Chuẩn bị bước vào Hồi 2: Đại Náo Lễ Tạ Biển Thẩm Gia, Vạch Trần Âm Mưu Trường Sinh & Giải Khóa Phong Ấn Thứ Hai!)",
+              "text": "",
               "bgId": "BG_W2021_05_CLIFF_DAWN_OCEAN",
               "bgmId": "BGM_W2021_DAWN_RECKONING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5887,14 +6079,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "WHAT IF? (W2 DREAMLIFE) - STORY W2-021: HÔN ƯỚC VỚI LONG TỘC BỊ PHONG ẤN",
+              "text": "",
               "bgId": "BG_W2021_05_CLIFF_DAWN_OCEAN",
               "bgmId": "BGM_W2021_DAWN_RECKONING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5906,14 +6100,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "KỊCH BẢN CHƠI CHI TIẾT - CHƯƠNG 6 ĐẾN CHƯƠNG 10 (HỒI 1: CUNG ĐIỆN SAN HÔ, NUÔI DƯỠNG LONG LỰC & CHỮA LÀNH VẾT THƯƠNG NGÀN NĂM)",
+              "text": "",
               "bgId": "BG_W2021_05_CLIFF_DAWN_OCEAN",
               "bgmId": "BGM_W2021_DAWN_RECKONING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6330,7 +6526,7 @@
               "text": "Ngay khoảnh khắc da thịt chạm nhau, chiếc nhẫn bạc vảy rồng trên tay bạn bỗng phát ra một tia sáng xanh dịu dàng chạy dọc theo cánh tay chàng - làm cơn co giật âm ỉ nơi ngực Ngao Chước lập tức dịu xuống hẳn!",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -6354,7 +6550,7 @@
               "text": "(Cả người cứng đờ trong giây lát, đôi mắt vàng kim trợn nhẹ nhìn bàn tay bạn đang nắm chặt lấy tay mình rồi khẽ hừ lạnh quay mặt đi nhưng hoàn toàn không rút tay về) \"...Gan ngươi đúng là to bằng trời. Dám chạm thẳng vào Long Chủ như thế... Thôi được, nể mặt ngươi muốn chịu trách nhiệm với nửa mảnh hôn ước này, sáng mai giờ Thìn tới Vườn Linh Thảo - ta sẽ đích thân dạy ngươi cách dẫn dắt Long Lực!\"",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -6378,7 +6574,7 @@
               "text": "Bạn không cố ép chàng phải thừa nhận nỗi đau của mình, chỉ khẽ mỉm cười điềm tĩnh đứng chắp tay hành lễ như một người cộng sự đáng tin cậy:",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6402,7 +6598,7 @@
               "text": "\"Ngươi nói đúng, hiện tại ta quả thực chưa biết cách sử dụng nguồn Long Lực ngủ yên trong cơ thể mình. Nhưng ta học rất nhanh! Nếu ngươi muốn Cung Điện San Hô này trụ vững qua kỳ phản phệ ba ngày tới, hãy giao chìa khóa Vườn Linh Thảo và Long Châu Cổ cho ta - ta nhất định sẽ không làm ngươi thất vọng.\"",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6426,7 +6622,7 @@
               "text": "Ngao Chước nhìn sâu vào đôi mắt sáng rực kiên định của bạn hồi lâu, vẻ lạnh lùng giễu cợt trên gương mặt chàng dần tan biến, nhường chỗ cho sự tán thưởng kín đáo: \"...Được. Hải Lam, đưa người này tới Điện Tịnh Tâm nghỉ ngơi trước, sáng mai dẫn tới Vườn Linh Thảo gặp ta.\"",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -6450,7 +6646,7 @@
               "text": "Bạn không vội tranh cãi về vết thương, mà quay đầu nhìn thẳng ra khoảng không tối đen bên ngoài lớp kết giới san hô nơi những luồng điện sáng mờ ảo đang chạy dọc theo các vết nứt, giọng nói trầm tĩnh cất lên:",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -6474,7 +6670,7 @@
               "text": "\"Ngao Chước, vết nứt trên kết giới kia mang theo khí tức Lôi Đạo của Thiên Đình, nhưng luồng máu vàng rỉ ra từ ngực ngươi lại mang theo dấu ấn của chính khế ước cổ xưa... Rốt cuộc ngàn năm trước, kẻ nào đã phong ấn ngươi xuống đáy biển này? Và tại sao Hôn Ước của ngươi lại rơi vào tay một người như ta?\"",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6498,7 +6694,7 @@
               "text": "Ngao Chước sững người lại một nhịp thở trước sự nhạy bén đáng kinh ngạc của bạn. Chàng chậm rãi thu bàn tay nắm chặt lan can về, ánh mắt vàng kim sâu thẳm nhìn bạn đầy phức tạp: \"...Đừng tò mò quá sớm. Khi ngươi đủ sức đánh thức Long Châu trong Vườn Linh Thảo, tự nhiên ngươi sẽ nhìn thấy câu trả lời khắc trên Hành Lang Kính Thâm Hải.\"",
               "bgId": "BG_W2021_07_CORAL_BALCONY_ABYSS_VIEW",
               "bgmId": "BGM_W2021_LONELY_DRAGON_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -6989,7 +7185,7 @@
               "text": "XÈO -! Ánh sáng vàng ấm áp chạm vào tà khí đen kịt lập tức phát ra tiếng bốc hơi dữ dội! Chỉ trong vòng năm nhịp thở, toàn bộ tà khí Thâm Hải bị thiêu rụi hoàn toàn, trả lại nền cát trắng tinh khiết và cứu sống kịp thời hàng chục gốc linh thảo xung quanh!",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7013,7 +7209,7 @@
               "text": "(Nhìn theo thao tác dứt khoát chuẩn mực của bạn, ánh mắt tràn đầy sự tin cậy hiếm thấy) \"Phản ứng nhanh lắm. Xem ra luồng Long Lực trong người ngươi chính là khắc tinh tự nhiên của thứ tà khí Thâm Hải kia.\"",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7037,7 +7233,7 @@
               "text": "(Giọng nói nghiêm túc phân tích với Ngao Chước và Hải Lam vừa chạy tới) \"Kết giới phía Đông mới vừa được vá lại, tại sao tà khí Thâm Hải lại có thể xuất hiện ở góc Tây Vườn Linh Thảo mà không hề kích hoạt chuông báo động? Ta giữ mẫu vật này lại để kiểm tra xem trên tường kết giới phía Tây có lỗ hổng bí mật nào không!\"",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -7061,7 +7257,7 @@
               "text": "(Kính phục cúi đầu lĩnh mệnh) \"Quý Nhân suy xét thật chu toàn! Thuộc hạ lập tức cho người phong tỏa và rà soát toàn bộ hành lang phía Tây ngay đêm nay!\"",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7085,7 +7281,7 @@
               "text": "Ngay khi ngửi thấy mùi tanh tưởi đặc trưng của tà khí Thâm Hải, bạn lập tức bước ngang chắn trước mặt Ngao Chước, đưa tay đẩy nhẹ vai chàng lùi lại ba bước:",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7109,7 +7305,7 @@
               "text": "\"Đừng tới gần đây, Ngao Chước! Thứ tà khí này có mùi ăn mòn rất mạnh - nếu lỡ dính vào vết thương nơi ngực ngươi, kỳ phản phệ đêm nay sẽ càng thảm khốc hơn đấy! Để ta dùng kết giới thanh tẩy xử lý chỗ này!\"",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7133,7 +7329,7 @@
               "text": "Ngao Chước khựng lại nhìn bóng lưng nhỏ bé nhưng kiên quyết chắn trước mặt mình. Suốt ngàn năm qua, lúc nào cũng chỉ có một mình chàng đứng mũi chịu sào bảo vệ cả Giao Nhân tộc - đây là lần đầu tiên có một người đứng chắn trước mặt chàng chỉ vì sợ chàng bị đau thêm một chút!",
               "bgId": "BG_W2021_09_SEA_SPIRIT_GARDEN_GLOW",
               "bgmId": "BGM_W2021_MYSTICAL_GARDEN_FLUTE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7484,7 +7680,7 @@
               "text": "Không còn thời gian do dự thêm một giây nào nữa! Trong ánh mắt sững sờ tột độ của Ngao Chước, bạn khẽ cúi người xuống, đặt nhẹ đôi môi ấm nóng của mình lên vết thương Nghịch Lân đang rỉ máu vàng kim ngay giữa lồng ngực chàng!",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -7508,7 +7704,7 @@
               "text": "BÙNG -! Một quầng sáng vàng hồng ấm áp như mặt trời mọc từ đáy biển bất ngờ bùng lên bao phủ lấy cả hai người! Toàn bộ hàn khí đen kịt đang gặm nhấm trái tim Ngao Chước lập tức tan chảy thành làn khói trắng biến mất sạch sẽ! Dưới dấu ấn ấm áp của bạn, lớp da thịt rách toác suốt một ngàn năm qua từ từ khép miệng lại một cách kỳ diệu, để lại một đường vảy rồng mới lấp lánh ánh vàng kim tuyệt đẹp!",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7532,7 +7728,7 @@
               "text": "(Hơi thở dồn dập nóng rực, bàn tay run rẩy đưa lên ôm chặt lấy sau gáy giữ bạn tựa vào lồng ngực mình không buông, giọng nói trầm khàn vang lên đầy mê hoặc pha lẫn chấn động) \"...Ngươi biết hành động vừa rồi có ý nghĩa gì đối với Long Tộc không, {name}? Chạm vào Nghịch Lân bằng đôi môi của mình... Từ đêm nay trở đi, bất luận là trời cao hay biển sâu, ngươi vĩnh viễn chỉ có thể là của một mình ta thôi.\"",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7556,7 +7752,7 @@
               "text": "Từng tia hàn khí đen buốt giá bị đẩy ngược ra ngoài rồi tan biến vào không khí. Cơn run rẩy trên đôi vai rộng của Ngao Chước dần lắng xuống, hơi thở nặng nhọc cũng trở nên đều đặn êm ái hơn. Sau khi vết thương ngừng chảy máu vàng, bạn cẩn thận lấy cuộn băng lụa mềm mại quấn nhẹ quanh bờ vai và ngực cho chàng.",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7580,7 +7776,7 @@
               "text": "(Tựa lưng vào thành sập ngọc đen, ánh mắt vàng kim nhìn đôi bàn tay khéo léo của bạn hồi lâu rồi khẽ nói nhỏ) \"...Cảm ơn. Suốt ngàn năm qua, đây là đêm đầu tiên ta không phải chịu đau đến tận bình minh.\"",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7604,7 +7800,7 @@
               "text": "Trong lúc hai bàn tay vẫn áp sát truyền Long Lực ấm áp vào lồng ngực chàng, bạn khẽ nghiêng đầu tựa nhẹ vầng trán lên bờ vai rắn rỏi của Ngao Chước để chàng dựa vào mình tìm điểm tựa, giọng nói nhẹ nhàng vang lên trong căn phòng tĩnh lặng:",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7628,7 +7824,7 @@
               "text": "\"Đau lắm đúng không? Nếu không chịu nổi thì cứ nắm chặt tay ta đi... Nhưng hãy nói cho ta biết, kẻ nào năm xưa đã nhẫn tâm bẻ gãy Nghịch Lân rồi giam cầm ngươi dưới đáy biển sâu thế này?\"",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7652,7 +7848,7 @@
               "text": "Trong khoảnh khắc yếu mềm hiếm hoi khi hơi ấm của bạn bao bọc lấy thân thể lạnh lẽo, Ngao Chước khẽ nhắm mắt lại, giọng trầm buồn cất lên: \"...Là Thiên Đế và chính người đã từng ký kết Hôn Ước với ta ở kiếp trước. Họ sợ sức mạnh của Long Tộc uy hiếp ngôi vị Cửu Trùng Thiên nên đã gài bẫy ta ngay trong đêm đại hôn... Nhưng kỳ lạ thay, Hôn Ước của ngươi bây giờ lại tỏa ra hơi ấm chân thật mà năm xưa ta chưa từng cảm nhận được.\"",
               "bgId": "BG_W2021_10_DRAGON_LORD_SANCTUM_NIGHT",
               "bgmId": "BGM_W2021_PAIN_AND_TENDERNESS_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_02_HEALING_DRAGON_SCALE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8013,7 +8209,7 @@
               "text": "\"Ngàn năm trước Thiên Đế dùng âm mưu hèn hạ chia rẽ chúng ta, nhưng ngàn năm sau ông ta tuyệt đối không ngờ ta lại tự mình bước xuống đáy biển này! Từ hôm nay trở đi, ta không chỉ ở đây vài ngày nữa - ta sẽ ở lại cùng ngươi phá tan cái phong ấn chết tiệt này!\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8037,7 +8233,7 @@
               "text": "Ngao Chước nhìn khuôn mặt kiên định tỏa sáng rực rỡ dưới ánh đèn san hô của bạn, trái tim kiêu hãnh của vị Long Chủ khẽ rung động mạnh mẽ. Chàng cúi đầu chạm nhẹ trán mình vào trán bạn, giọng nói trầm ấm như lời thề khắc vào biển sâu: \"...Vậy thì đừng bao giờ buông tay ta ra nữa, {name}.\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -8061,7 +8257,7 @@
               "text": "(Chỉ tay vào ba điểm giao nhau của các luồng linh lực trên bản đồ cổ) \"Ngao Chước, nhìn kỹ chỗ này xem! Đại Trận Phong Ấn Biển Sâu không phải không thể phá - nó được chống đỡ bởi ba Trụ Lôi Ngọc chôn ở ba hướng Đông, Nam, Bắc bên ngoài kết giới! Chỉ cần chúng ta phá hủy được ba trụ đá ấy, sức mạnh của Long Châu sẽ lập tức khôi phục một trăm phần trăm!\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -8085,7 +8281,7 @@
               "text": "Ngao Chước bước sát lại nhìn theo ngón tay bạn, đôi mắt vàng kim sáng rực lên đầy kinh ngạc xen lẫn tán thưởng: \"Mắt ngươi sắc bén thật đấy... Ta bị nhốt ở đây suốt một ngàn năm mà chưa từng phát hiện ra nét khắc ẩn dưới lớp rêu này!\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -8109,7 +8305,7 @@
               "text": "Bạn quay sang ra hiệu cho Hải Lam vừa mới tuần tra xong bước tới gần bức phù điêu đang phát sáng rực rỡ, giọng nói vang lên đầy khí thế:",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8133,7 +8329,7 @@
               "text": "\"Hải Lam, hãy gọi các trưởng lão Giao Nhân tới xem bức phù điêu này đi! Bao nhiêu năm qua tộc nhân các ngươi vẫn luôn gánh chịu lời nguyền và sự giam cầm oan khuất vì tin vào lời dối trá của Thiên Đình... Đã đến lúc cả Thủy Cung phải biết sự thật và đứng lên bảo vệ ngôi nhà của chính mình rồi!\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8157,7 +8353,7 @@
               "text": "(Quỳ sụp xuống trước bức phù điêu phát sáng với đôi mắt rưng rưng xúc động) \"Quý Nhân nói đúng lắm! Toàn thể chiến sĩ Giao Nhân nguyện thề chết đi theo Long Chủ và Quý Nhân, tuyệt đối không lùi bước trước bất kỳ kẻ thù nào!\"",
               "bgId": "BG_W2021_11_GLASS_CORRIDOR_OCEAN_VIEW",
               "bgmId": "BGM_W2021_ANCIENT_TRUTH_CELLO",
-              "cgId": null,
+              "cgId": "CG_W2021_03_ANCIENT_MURAL_CONTRACT",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8380,7 +8576,7 @@
               "sceneId": "ch10.s02",
               "type": "choice",
               "speakerId": "mc",
-              "text": "PHỐI HỢP CÙNG NGAO CHƯỚC ĐẨY LÙI ĐỢT TẤN CÔNG ĐẦU TIÊN (KẾT THÚC HỒI 1)",
+              "text": "PHỐI HỢP CÙNG NGAO CHƯỚC ĐẨY LÙI ĐỢT TẤN CÔNG ĐẦU TIÊN",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
               "cgId": null,
@@ -8468,7 +8664,7 @@
               "text": "(Ánh mắt sáng rực rạng rỡ nhìn thẳng vào Ngao Chước) \"Cùng làm thôi, Long Chủ đại nhân! Để cho chúng thấy sức mạnh thật sự của Hôn Ước Long Tộc!\"",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8492,7 +8688,7 @@
               "text": "ONG -! Ngay khoảnh khắc hai bàn tay nắm chặt vào nhau, viên Long Châu Cổ Đại từ phía Vườn Linh Thảo bay vút tới lơ lửng ngay trên đỉnh đầu hai người! Một cột sáng vàng kim pha lẫn ánh xanh ngọc bích khổng lồ bùng phát đánh thẳng ra ngoài cửa Đông, cuốn phăng toàn bộ đám Hải Ma Xúc Tu thành làn sương trắng và hàn gắn hoàn toàn khe nứt ba trượng trên vòm pha lê chỉ trong chớp mắt!",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8516,7 +8712,7 @@
               "text": "Đứng ngoài kết giới, tên Sứ Giả Thiên Đình hoảng hốt hét lên: \"Không thể nào! Hôn Ước Long Tộc đã thực sự thức tỉnh rồi! Rút quân! Mau báo về Cửu Trùng Thiên!\"",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -8540,7 +8736,7 @@
               "text": "Hiểu rõ Ngao Chước vừa mới khỏi thương đêm qua không nên tiêu hao quá nhiều nội lực một mình, bạn lập tức ra hiệu cho Hải Lam cùng đội tinh nhuệ Giao Nhân chạy nhanh về phía Đài Sen Bạch Ngọc giữa Vườn Linh Thảo:",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8564,7 +8760,7 @@
               "text": "\"Hải Lam, bảo vệ vòng ngoài Đài Sen! Ta sẽ trực tiếp truyền Long Lực từ Long Châu qua sợi dây liên kết Hôn Ước tiếp sức cho Ngao Chước ở cửa Đông!\"",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -8588,7 +8784,7 @@
               "text": "Nhờ nguồn Long Lực dồi dào không dứt truyền tới từ hậu phương vững chắc của bạn và Hải Lam, Ngao Chước hoàn toàn không còn nỗi lo cạn kiệt linh lực, vung tay tạo ra hàng trăm thanh Long Kiếm bằng ánh sáng vàng quét sạch toàn bộ đợt tấn công của Thâm Hải Ma Triều trong vòng nửa khắc!",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8612,7 +8808,7 @@
               "text": "Bạn giơ tay phải lên, ngưng tụ toàn bộ Nguyên Thủy Long Lực thành một mũi tên ánh sáng vàng rực sắc lẹm, rồi phóng thẳng xuyên qua khe nứt hẹp trên vòm kết giới! PHỤT! Mũi tên ánh sáng xé toạc màn nước đánh trúng bả vai phải của tên Sứ Giả Thiên Đình khiến hắn hét thảm một tiếng, đánh rơi cây Phá Giới Chùy xuống vực thẳm rồi vội vã ra lệnh cho toàn quân tháo chạy tán loạn!",
               "bgId": "BG_W2021_12_CORAL_PALACE_BARRIER_SIEGE",
               "bgmId": "BGM_W2021_ABYSSAL_SIEGE_DRUMS",
-              "cgId": null,
+              "cgId": "CG_W2021_04_DRAGON_LORD_DEFENDING_PALACE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -9177,14 +9373,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 11.1:",
+              "text": "",
               "bgId": "BG_FOUR_SEAS_BOUNDARY_DUSK",
               "bgmId": "BGM_PRIEST_NAM_KIEU_THEME",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9253,14 +9451,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (bước lùi nửa bước đứng ngang hàng với Thương Uyên, ánh mắt kiên định nhìn thẳng vào Nam Kiều) Dù gia tộc ta từng ký kết khế ước gì với Hải Thần Điện ba trăm năm trước, đó là chuyện của người đời trước! Hiện tại Thương Uyên là người mang hôn ước đồng sinh cộng tử với ta, ta không cho phép bất kỳ ai dùng lời lẽ chia rẽ chúng ta! THƯƠNG UYÊN: (khẽ sững người nhìn bóng lưng chắn trước mặt mình, tia nghi kỵ trong đôi mắt hổ phách dần tan đi, nhường chỗ cho một tia ấm áp hiếm thấy) ...Ngươi đúng là cứng đầu thật đấy. NAM KIỀU: (khẽ nhướng mày, nụ cười trên môi có chút thú vị) Hào khí lắm. Chỉ sợ sau khi nhìn thấy sự thật trên Tế Đàn San Hô, ngươi sẽ không còn nói được câu này nữa đâu.",
+              "text": "MC: (bước lùi nửa bước đứng ngang hàng với Thương Uyên, ánh mắt kiên định nhìn thẳng vào Nam Kiều) Dù gia tộc ta từng ký kết khế ước gì với Hải Thần Điện ba trăm năm trước, đó là chuyện của người đời trước! Hiện tại Thương Uyên là người mang hôn ước đồng sinh cộng tử với ta, ta không cho phép bất kỳ ai dùng lời lẽ chia rẽ chúng ta! THƯƠNG UYÊN: (khẽ sững người nhìn bóng lưng chắn trước mặt mình, tia nghi kỵ trong đôi mắt hổ phách dần tan đi, nhường chỗ cho một tia ấm áp hiếm thấy) ...Ngươi đúng là cứng đầu thật đấy. NAM KIỀU: (khẽ nhướng mày, nụ cười trên môi có chút thú vị) Hào khí lắm. Chỉ sợ sau khi nhìn thấy sự thật trên Tế Đàn San Hô, ngươi sẽ không còn nói được câu này nữa đâu.",
               "bgId": "BG_FOUR_SEAS_BOUNDARY_DUSK",
               "bgmId": "BGM_PRIEST_NAM_KIEU_THEME",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n023",
+                  "optionId": "ch11.s01.n023.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9272,14 +9475,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (khoanh tay trước ngực, giọng nói bình tĩnh nhưng đầy uy nghiêm) Tế Tư đại nhân không cần phải khích tướng ta. Ta không phải con rối để gia tộc hay Hải Thần Điện tùy ý điều khiển. Nếu ngươi thực sự nắm giữ chân tướng về hôn ước này, cứ việc dẫn đường tới Tế Đàn San Hô, tự mắt ta sẽ phán xét đúng sai! NAM KIỀU: (gật đầu hài lòng, ánh mắt xám bạc lóe lên tia tán thưởng) Rất tỉnh táo. Không hổ danh là người được chọn để nối lại ấn ký cổ xưa.",
+              "text": "MC: (khoanh tay trước ngực, giọng nói bình tĩnh nhưng đầy uy nghiêm) Tế Tư đại nhân không cần phải khích tướng ta. Ta không phải con rối để gia tộc hay Hải Thần Điện tùy ý điều khiển. Nếu ngươi thực sự nắm giữ chân tướng về hôn ước này, cứ việc dẫn đường tới Tế Đàn San Hô, tự mắt ta sẽ phán xét đúng sai! NAM KIỀU: (gật đầu hài lòng, ánh mắt xám bạc lóe lên tia tán thưởng) Rất tỉnh táo. Không hổ danh là người được chọn để nối lại ấn ký cổ xưa.",
               "bgId": "BG_FOUR_SEAS_BOUNDARY_DUSK",
               "bgmId": "BGM_PRIEST_NAM_KIEU_THEME",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n023",
+                  "optionId": "ch11.s01.n023.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9291,7 +9499,7 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (cúi đầu nhẹ theo đúng lễ nghi cổ của gia tộc dành cho thần chức Hải Thần Điện) Đã là đồng minh ba trăm năm, vậy Tế Tư đại nhân có thể nói trước cho tại hạ biết, trưởng bối nhà ta đã gửi gắm điều gì tại Hải Thần Điện trước khi ta rời khỏi kinh thành không? NAM KIỀU: (mỉm cười dịu dàng hơn đôi chút) Trưởng bối của ngươi chỉ dặn một câu: \"Nếu Long Tử không chịu khuất phục, hãy dùng Tế Đàn San Hô để nhắc nhở hậu duệ của chúng ta nhớ rõ bổn phận.\" THƯƠNG UYÊN: (hừ lạnh một tiếng đầy khinh miệt, siết chặt nắm tay khiến xích sắt kêu leng keng) Quả nhiên, người một nhà thì luôn nói chuyện hợp ý nhau hơn nhỉ?",
+              "text": "MC: (cúi đầu nhẹ theo đúng lễ nghi cổ của gia tộc dành cho thần chức Hải Thần Điện) Đã là đồng minh ba trăm năm, vậy Tế Tư đại nhân có thể nói trước cho tại hạ biết, trưởng bối nhà ta đã gửi gắm điều gì tại Hải Thần Điện trước khi ta rời khỏi kinh thành không? NAM KIỀU: (mỉm cười dịu dàng hơn đôi chút) Trưởng bối của ngươi chỉ dặn một câu: \"Nếu Long Tử không chịu khuất phục, hãy dùng Tế Đàn San Hô để nhắc nhở hậu duệ của chúng ta nhớ rõ bổn phận.\" THƯƠNG UYÊN: (hừ lạnh một tiếng đầy khinh miệt, siết chặt nắm tay khiến xích sắt kêu leng keng) Quả nhiên, người một nhà thì luôn nói chuyện hợp ý nhau hơn nhỉ?",
               "bgId": "BG_FOUR_SEAS_BOUNDARY_DUSK",
               "bgmId": "BGM_PRIEST_NAM_KIEU_THEME",
               "cgId": null,
@@ -9302,7 +9510,12 @@
                 "expression": "vulnerable"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n023",
+                  "optionId": "ch11.s01.n023.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9656,14 +9869,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 11. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_CORAL_ALTAR_PATH_MIST",
               "bgmId": "BGM_SUBMERGED_OMEN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -9922,7 +10137,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 1A - Kết quả chuẩn) MC: (ấn nhẹ vào viên ngọc màu xanh ngọc bích ở góc Đông trên bia đá) Đông Hải khởi triều, dẫn thủy quy nguyên!",
+              "text": "MC: (ấn nhẹ vào viên ngọc màu xanh ngọc bích ở góc Đông trên bia đá) Đông Hải khởi triều, dẫn thủy quy nguyên!",
               "bgId": "BG_CORAL_ALTAR_SUNKEN",
               "bgmId": "BGM_ANCIENT_ALTAR_REVELATION",
               "cgId": null,
@@ -9941,7 +10156,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 1B - Kết quả sai) MC: (bị luồng hàn khí từ Bắc Hải dội ngược lại làm tê buốt đầu ngón tay) Không đúng! Bắt đầu từ Bắc Hải sẽ làm đóng băng toàn bộ ấn ký! Phải bắt đầu từ Đông Hải!",
+              "text": "MC: (bị luồng hàn khí từ Bắc Hải dội ngược lại làm tê buốt đầu ngón tay) Không đúng! Bắt đầu từ Bắc Hải sẽ làm đóng băng toàn bộ ấn ký! Phải bắt đầu từ Đông Hải!",
               "bgId": "BG_CORAL_ALTAR_SUNKEN",
               "bgmId": "BGM_ANCIENT_ALTAR_REVELATION",
               "cgId": null,
@@ -9979,7 +10194,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 2A - Kết quả chuẩn) MC: (dùng ngón tay kéo lớp ánh sáng của chiếc Nhẫn Ngọc sang một bên, làm lộ ra biểu tượng Sợi Xích Vàng chằng chịt ẩn giấu bên dưới!) Quả nhiên... hôn ước chỉ là lớp vỏ bọc bên ngoài!",
+              "text": "MC: (dùng ngón tay kéo lớp ánh sáng của chiếc Nhẫn Ngọc sang một bên, làm lộ ra biểu tượng Sợi Xích Vàng chằng chịt ẩn giấu bên dưới!) Quả nhiên... hôn ước chỉ là lớp vỏ bọc bên ngoài!",
               "bgId": "BG_CORAL_ALTAR_SUNKEN",
               "bgmId": "BGM_ANCIENT_ALTAR_REVELATION",
               "cgId": null,
@@ -9998,7 +10213,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 2B - Kết quả sai) MC: (đọc lướt qua vài dòng chữ sáo rỗng ca ngợi hòa bình trên tầng mặt, lập tức lắc đầu) Đây chỉ là bản văn công khai để lừa dối người ngoài! Sự thật nằm ẩn sâu bên dưới lớp biểu tượng này!",
+              "text": "MC: (đọc lướt qua vài dòng chữ sáo rỗng ca ngợi hòa bình trên tầng mặt, lập tức lắc đầu) Đây chỉ là bản văn công khai để lừa dối người ngoài! Sự thật nằm ẩn sâu bên dưới lớp biểu tượng này!",
               "bgId": "BG_CORAL_ALTAR_SUNKEN",
               "bgmId": "BGM_ANCIENT_ALTAR_REVELATION",
               "cgId": null,
@@ -10283,14 +10498,16 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 12.1:",
+              "text": "",
               "bgId": "BG_STELE_BLOOD_PROJECTION",
               "bgmId": "BGM_BETRAYAL_SHOCK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10359,14 +10576,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (không chút do dự rút phăng thanh đoản kiếm bên hông ra, đặt lưỡi thép sắc lạnh lên chính mu bàn tay mang dấu ấn hôn ước của mình, nhìn thẳng vào mắt Thương Uyên!) Thương Uyên! Ta lấy tính mạng của chính mình ra thề: Trước khoảnh khắc này ta hoàn toàn không biết khế ước này là Khóa Hồn Sống! Nếu sự tồn tại của dấu ấn này là xiềng xích trói buộc ngươi, ngay tại đây ta tự tay chém nát nó trả lại tự do cho ngươi! THƯƠNG UYÊN: (đồng tử rồng co rút mạnh khi thấy dòng máu tươi rỉ ra từ làn da dưới mũi dao của bạn, hắn lao vút tới chụp chặt lấy cổ tay bạn ngăn lại!) Ngươi điên rồi sao?! Hôn ước liên kết với nguyên thần, tự ý hủy ấn ký ngươi sẽ tan hồn phách ngay lập tức đấy!",
+              "text": "MC: (không chút do dự rút phăng thanh đoản kiếm bên hông ra, đặt lưỡi thép sắc lạnh lên chính mu bàn tay mang dấu ấn hôn ước của mình, nhìn thẳng vào mắt Thương Uyên!) Thương Uyên! Ta lấy tính mạng của chính mình ra thề: Trước khoảnh khắc này ta hoàn toàn không biết khế ước này là Khóa Hồn Sống! Nếu sự tồn tại của dấu ấn này là xiềng xích trói buộc ngươi, ngay tại đây ta tự tay chém nát nó trả lại tự do cho ngươi! THƯƠNG UYÊN: (đồng tử rồng co rút mạnh khi thấy dòng máu tươi rỉ ra từ làn da dưới mũi dao của bạn, hắn lao vút tới chụp chặt lấy cổ tay bạn ngăn lại!) Ngươi điên rồi sao?! Hôn ước liên kết với nguyên thần, tự ý hủy ấn ký ngươi sẽ tan hồn phách ngay lập tức đấy!",
               "bgId": "BG_STELE_BLOOD_PROJECTION",
               "bgmId": "BGM_BETRAYAL_SHOCK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n032",
+                  "optionId": "ch12.s01.n032.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10378,14 +10600,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (ánh mắt sắc như dao hướng thẳng về phía Nam Kiều) Hải Thần Điện tự xưng là đại diện cho chính nghĩa đại dương, vậy mà lại dùng một bản khế ước dối trá để lừa gạt cả Long Tộc lẫn chính hậu duệ của Thủ Hộ Thế Gia?! Các ngươi sợ sự thật gì ở dưới đáy biển tới mức phải khóa chặt Long Tộc suốt ba trăm năm nay?! NAM KIỀU: (nụ cười trên môi dần biến mất, giọng nói trở nên lạnh lẽo) Chuyện của thần linh, kẻ phàm trần như ngươi không có tư cách chất vấn!",
+              "text": "MC: (ánh mắt sắc như dao hướng thẳng về phía Nam Kiều) Hải Thần Điện tự xưng là đại diện cho chính nghĩa đại dương, vậy mà lại dùng một bản khế ước dối trá để lừa gạt cả Long Tộc lẫn chính hậu duệ của Thủ Hộ Thế Gia?! Các ngươi sợ sự thật gì ở dưới đáy biển tới mức phải khóa chặt Long Tộc suốt ba trăm năm nay?! NAM KIỀU: (nụ cười trên môi dần biến mất, giọng nói trở nên lạnh lẽo) Chuyện của thần linh, kẻ phàm trần như ngươi không có tư cách chất vấn!",
               "bgId": "BG_STELE_BLOOD_PROJECTION",
               "bgmId": "BGM_BETRAYAL_SHOCK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n032",
+                  "optionId": "ch12.s01.n032.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10397,14 +10624,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (đưa tay ôm trán lảo đảo nửa bước, giọng nói hơi run giả vờ suy sụp) Chuyện này... quá sức tưởng tượng của ta... Tế Tư đại nhân, cho ta nửa nén nhang để chấp nhận sự thật này được không? NAM KIỀU: (khẽ nheo mắt quan sát bạn, nhưng vẫn tự tin rằng một hậu duệ gia tộc bình thường không thể thoát khỏi uy áp của mình) Ta cho ngươi ba nhịp thở. Đừng hòng giở trò. DẪN CHUYỆN: Trong khoảnh khắc Nam Kiều vừa lơi lỏng cảnh giác, ngón tay bạn giấu sau lưng khẽ ra hiệu một mật ngữ chiến đấu cho Thương Uyên. Đôi mắt rồng của hắn lập tức lóe lên tia sáng hiểu ý!",
+              "text": "MC: (đưa tay ôm trán lảo đảo nửa bước, giọng nói hơi run giả vờ suy sụp) Chuyện này... quá sức tưởng tượng của ta... Tế Tư đại nhân, cho ta nửa nén nhang để chấp nhận sự thật này được không? NAM KIỀU: (khẽ nheo mắt quan sát bạn, nhưng vẫn tự tin rằng một hậu duệ gia tộc bình thường không thể thoát khỏi uy áp của mình) Ta cho ngươi ba nhịp thở. Đừng hòng giở trò. DẪN CHUYỆN: Trong khoảnh khắc Nam Kiều vừa lơi lỏng cảnh giác, ngón tay bạn giấu sau lưng khẽ ra hiệu một mật ngữ chiến đấu cho Thương Uyên. Đôi mắt rồng của hắn lập tức lóe lên tia sáng hiểu ý!",
               "bgId": "BG_STELE_BLOOD_PROJECTION",
               "bgmId": "BGM_BETRAYAL_SHOCK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n032",
+                  "optionId": "ch12.s01.n032.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10587,14 +10819,16 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 12. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_STELE_BLOOD_PROJECTION",
               "bgmId": "BGM_BETRAYAL_SHOCK",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11119,14 +11353,16 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 13.1:",
+              "text": "",
               "bgId": "BG_CORAL_ALTAR_CHAOS",
               "bgmId": "BGM_BOSS_CONFRONTATION_OCEAN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11195,14 +11431,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (kéo mạnh Thương Uyên áp sát vào chân Hải Thần Bi tránh loạt tam xoa kích, rồi dồn toàn bộ trọng lượng cơ thể đâm phập thanh đoản kiếm thẳng vào tâm điểm biểu tượng Sợi Xích Vàng trên mặt bia!) Vỡ cho ta!! THƯƠNG UYÊN: (nhân cơ hội xiềng xích lỏng ra, bật dậy tung một quyền mang theo thủy áp kinh người đánh văng năm tên Hải Thần Vệ rơi xuống biển!) Làm tốt lắm!",
+              "text": "MC: (kéo mạnh Thương Uyên áp sát vào chân Hải Thần Bi tránh loạt tam xoa kích, rồi dồn toàn bộ trọng lượng cơ thể đâm phập thanh đoản kiếm thẳng vào tâm điểm biểu tượng Sợi Xích Vàng trên mặt bia!) Vỡ cho ta!! THƯƠNG UYÊN: (nhân cơ hội xiềng xích lỏng ra, bật dậy tung một quyền mang theo thủy áp kinh người đánh văng năm tên Hải Thần Vệ rơi xuống biển!) Làm tốt lắm!",
               "bgId": "BG_CORAL_ALTAR_CHAOS",
               "bgmId": "BGM_BOSS_CONFRONTATION_OCEAN",
               "cgId": null,
               "sfxId": "SFX_STONE_CRACK_EXPLODE - RẮC!! ĐOÀNG!! Mặt tấm Hải Thần Bi nứt toác một đường dài, làm luồng sét vàng trên người Thương Uyên lập tức chập c",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n027",
+                  "optionId": "ch13.s01.n027.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11214,14 +11455,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (siết chặt mười ngón tay đan xen vào bàn tay lạnh buốt của Thương Uyên, nhắm mắt đảo ngược chiều chảy của ấn ký hôn ước trên mu bàn tay!) Long Tộc không phải vật tế! Lấy lại sức mạnh của ngươi đi, Thương Uyên!! THƯƠNG UYÊN: (một tiếng rồng ngâm trầm hùng vang vọng từ sâu trong lồng ngực hắn! Luồng Long Lực tinh thuần vừa quay trở lại lập tức bùng nổ thành một cơn lốc nước màu xanh lam hất tung toàn bộ đám Hải Thần Vệ ra xa hàng chục trượng!)",
+              "text": "MC: (siết chặt mười ngón tay đan xen vào bàn tay lạnh buốt của Thương Uyên, nhắm mắt đảo ngược chiều chảy của ấn ký hôn ước trên mu bàn tay!) Long Tộc không phải vật tế! Lấy lại sức mạnh của ngươi đi, Thương Uyên!! THƯƠNG UYÊN: (một tiếng rồng ngâm trầm hùng vang vọng từ sâu trong lồng ngực hắn! Luồng Long Lực tinh thuần vừa quay trở lại lập tức bùng nổ thành một cơn lốc nước màu xanh lam hất tung toàn bộ đám Hải Thần Vệ ra xa hàng chục trượng!)",
               "bgId": "BG_CORAL_ALTAR_CHAOS",
               "bgmId": "BGM_BOSS_CONFRONTATION_OCEAN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n027",
+                  "optionId": "ch13.s01.n027.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11233,14 +11479,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (tung mạnh bọc bột phấn tạo màn sương dày đặc che kín tế đàn, rồi phi thân lao vút lên bậc đá chém thẳng thanh đoản kiếm vào viên trân châu trên đỉnh quyền trượng của Nam Kiều!) Tế Tư đại nhân, ngươi tính toán kỹ lắm, nhưng có tính được tới bước này không?! NAM KIỀU: (giật mình lùi lại nửa bước vung quyền trượng đỡ đòn, tia lửa bắn tóe ra giữa hai món binh khí! Trong tích tắc đối diện ở cự ly gần, ánh mắt xám bạc của hắn thoáng chút dao động kỳ lạ) ...Ngươi thật sự dám chĩa kiếm vào ta vì một con rồng sao?",
+              "text": "MC: (tung mạnh bọc bột phấn tạo màn sương dày đặc che kín tế đàn, rồi phi thân lao vút lên bậc đá chém thẳng thanh đoản kiếm vào viên trân châu trên đỉnh quyền trượng của Nam Kiều!) Tế Tư đại nhân, ngươi tính toán kỹ lắm, nhưng có tính được tới bước này không?! NAM KIỀU: (giật mình lùi lại nửa bước vung quyền trượng đỡ đòn, tia lửa bắn tóe ra giữa hai món binh khí! Trong tích tắc đối diện ở cự ly gần, ánh mắt xám bạc của hắn thoáng chút dao động kỳ lạ) ...Ngươi thật sự dám chĩa kiếm vào ta vì một con rồng sao?",
               "bgId": "BG_CORAL_ALTAR_CHAOS",
               "bgmId": "BGM_BOSS_CONFRONTATION_OCEAN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n027",
+                  "optionId": "ch13.s01.n027.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11556,14 +11807,16 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 13. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_WHIRLPOOL_CLIFF_EDGE",
               "bgmId": "BGM_BOSS_CONFRONTATION_OCEAN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11955,14 +12208,16 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 14.1:",
+              "text": "",
               "bgId": "BG_UNDERWATER_ABYSS_GLOW",
               "bgmId": "BGM_DEEP_SEA_PEACE_NEW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12031,14 +12286,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (khẽ lật ngược bàn tay nắm lấy những ngón tay thon dài nhưng đầy vết chai sẹo của Thương Uyên, ánh mắt chân thành rực sáng trong hang động đáy biển) Không hối hận một chút nào. Hôn ước giả dối kia vỡ rồi thì bỏ đi. Còn lời thề mới... từ hôm nay, ta không phải kẻ giữ khóa của ngươi nữa, ta là đồng minh đứng ngang hàng cùng ngươi. THƯƠNG UYÊN: (đôi mắt rồng khẽ rung động dữ dội, bàn tay hắn siết nhẹ lấy tay bạn như một lời đáp lại thầm lặng) ...Được. Ta nhớ kỹ lời ngươi nói hôm nay rồi đấy.",
+              "text": "MC: (khẽ lật ngược bàn tay nắm lấy những ngón tay thon dài nhưng đầy vết chai sẹo của Thương Uyên, ánh mắt chân thành rực sáng trong hang động đáy biển) Không hối hận một chút nào. Hôn ước giả dối kia vỡ rồi thì bỏ đi. Còn lời thề mới... từ hôm nay, ta không phải kẻ giữ khóa của ngươi nữa, ta là đồng minh đứng ngang hàng cùng ngươi. THƯƠNG UYÊN: (đôi mắt rồng khẽ rung động dữ dội, bàn tay hắn siết nhẹ lấy tay bạn như một lời đáp lại thầm lặng) ...Được. Ta nhớ kỹ lời ngươi nói hôm nay rồi đấy.",
               "bgId": "BG_UNDERWATER_ABYSS_GLOW",
               "bgmId": "BGM_DEEP_SEA_PEACE_NEW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n020",
+                  "optionId": "ch14.s01.n020.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12050,14 +12310,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (ngước nhìn về phía cửa hang tối thẫm dẫn sâu hơn vào lòng vực Quy Khư, giọng nói đầy quyết tâm) Hối hận làm gì với một gia tộc dối trá? Bây giờ điều quan trọng nhất là tìm tới Long Cung cổ dưới đáy biển này, giải trừ hoàn toàn những sợi Long Tỏa đang khóa chặt sức mạnh của ngươi! THƯƠNG UYÊN: (khẽ gật đầu, ánh mắt lóe lên tia kiêu hãnh của Long Tử hoàng tộc) Đi thôi. Long Cung chỉ cách nơi này không xa nữa đâu.",
+              "text": "MC: (ngước nhìn về phía cửa hang tối thẫm dẫn sâu hơn vào lòng vực Quy Khư, giọng nói đầy quyết tâm) Hối hận làm gì với một gia tộc dối trá? Bây giờ điều quan trọng nhất là tìm tới Long Cung cổ dưới đáy biển này, giải trừ hoàn toàn những sợi Long Tỏa đang khóa chặt sức mạnh của ngươi! THƯƠNG UYÊN: (khẽ gật đầu, ánh mắt lóe lên tia kiêu hãnh của Long Tử hoàng tộc) Đi thôi. Long Cung chỉ cách nơi này không xa nữa đâu.",
               "bgId": "BG_UNDERWATER_ABYSS_GLOW",
               "bgmId": "BGM_DEEP_SEA_PEACE_NEW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n020",
+                  "optionId": "ch14.s01.n020.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12069,14 +12334,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (khẽ nhíu mày nhớ lại ánh mắt xám bạc đầy phức tạp của Nam Kiều trên mỏm đá san hô trước khi nhảy xuống) Nam Kiều chắc chắn đã mang tin chúng ta phá vỡ Thệ Ước Thạch báo về Hải Thần Điện và gia tộc ta rồi. Cuộc truy sát ở Hồi 2 sẽ còn khốc liệt hơn gấp bội, chúng ta phải tranh thủ hồi phục thương thế ngay tại đây trước khi lên đường.",
+              "text": "MC: (khẽ nhíu mày nhớ lại ánh mắt xám bạc đầy phức tạp của Nam Kiều trên mỏm đá san hô trước khi nhảy xuống) Nam Kiều chắc chắn đã mang tin chúng ta phá vỡ Thệ Ước Thạch báo về Hải Thần Điện và gia tộc ta rồi. Cuộc truy sát ở Hồi 2 sẽ còn khốc liệt hơn gấp bội, chúng ta phải tranh thủ hồi phục thương thế ngay tại đây trước khi lên đường.",
               "bgId": "BG_UNDERWATER_ABYSS_GLOW",
               "bgmId": "BGM_DEEP_SEA_PEACE_NEW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n020",
+                  "optionId": "ch14.s01.n020.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12453,14 +12723,16 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 14 - Hết Hồi 1.)",
+              "text": "",
               "bgId": "BG_SUNKEN_DRAGON_PALACE_SILHOUETTE",
               "bgmId": "BGM_DEEP_SEA_PEACE_NEW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12920,7 +13192,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s02.n003",
+                  "optionId": "ch15.s02.n003.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13531,7 +13808,7 @@
               "text": "(Lấy hai lá bùa ẩn khí dán lên người cả hai) Lũ thú đó đang ngủ say quanh chân trụ. Nếu chúng ta di chuyển thật nhẹ theo dòng hải lưu, có thể phá được lớp kết giới ngoài cùng trước khi chúng kịp tỉnh giấc!",
               "bgId": "y_bi_n___ng_H_i______s_u_n_m_tr_m_tr__ng",
               "bgmId": "BGM_UNDERWATER_REVERIE",
-              "cgId": null,
+              "cgId": "CG_W2021_01_ABYSS_SACRIFICE_FALL",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],

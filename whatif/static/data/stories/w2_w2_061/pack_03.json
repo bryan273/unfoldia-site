@@ -816,7 +816,7 @@
               "text": "Lục Minh khẽ rung động trước lời khẳng định mạnh mẽ của tôi, ánh mắt anh ánh lên sự dịu dàng sâu thẳm: \"Chỉ cần có em ở đây, tôi không còn sợ màn sương dưới đáy hồ nữa.\"",
               "bgId": "Ban_c_ng____c_m_th_ch_nh_n_ra_m_t_h__s__ng_m__c_a_Bi_t_Th__Ven_H__l_c_23_30___nh_tr_ng_b_c_r_i_th_ng_xu_ng_khung_tranh_s_n_d_u_c__v_a____c_gh_p_m_nh_cu_i_c_ng",
               "bgmId": "Tiếng đàn cello hòa cùng tiếng dương cầm u sầu, huyền ảo",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -840,7 +840,7 @@
               "text": "Lục Cẩn siết chặt tập nhật ký vào lòng, ánh mắt kiên định: \"Anh sẽ không để tên tuổi của anh họ Lục Minh bị vấy bẩn thêm một ngày nào nữa.\"",
               "bgId": "Ban_c_ng____c_m_th_ch_nh_n_ra_m_t_h__s__ng_m__c_a_Bi_t_Th__Ven_H__l_c_23_30___nh_tr_ng_b_c_r_i_th_ng_xu_ng_khung_tranh_s_n_d_u_c__v_a____c_gh_p_m_nh_cu_i_c_ng",
               "bgmId": "Tiếng đàn cello hòa cùng tiếng dương cầm u sầu, huyền ảo",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -864,7 +864,7 @@
               "text": "Chiếc nhẫn cưới bạc trên tay tôi khẽ ấm lên lạ thường, báo hiệu giao ước giữa hai thế giới sắp bước vào thời khắc quyết định nhất.",
               "bgId": "Ban_c_ng____c_m_th_ch_nh_n_ra_m_t_h__s__ng_m__c_a_Bi_t_Th__Ven_H__l_c_23_30___nh_tr_ng_b_c_r_i_th_ng_xu_ng_khung_tranh_s_n_d_u_c__v_a____c_gh_p_m_nh_cu_i_c_ng",
               "bgmId": "Tiếng đàn cello hòa cùng tiếng dương cầm u sầu, huyền ảo",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1019,14 +1019,16 @@
               "sceneId": "ch33.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn Mở Khóa",
+              "text": "",
               "bgId": "Ph_ng_t_n_h_n_c__k_nh_t_ng_2_c_a_Bi_t_Th__Ven_H____nh_tr_ng_r_i_qua_c_a_s__hoa_v_n_soi_s_ng_chi_c_gi__ng_g__ch_m_kh_c_v__chi_c_nh_n_c__i_b_c___t_tr_n_h_p_nhung",
               "bgmId": "Tiếng đàn dương cầm chậm rãi, da diết và đầy giằng xé tình cảm",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1095,14 +1097,16 @@
               "sceneId": "ch33.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn Lựa chọn miễn phí (Nhánh B)",
+              "text": "",
               "bgId": "Ph_ng_t_n_h_n_c__k_nh_t_ng_2_c_a_Bi_t_Th__Ven_H____nh_tr_ng_r_i_qua_c_a_s__hoa_v_n_soi_s_ng_chi_c_gi__ng_g__ch_m_kh_c_v__chi_c_nh_n_c__i_b_c___t_tr_n_h_p_nhung",
               "bgmId": "Tiếng đàn dương cầm chậm rãi, da diết và đầy giằng xé tình cảm",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1308,7 +1312,7 @@
               "text": "Ánh sáng bạc từ bức tranh và chiếc nhẫn cưới hòa làm một mũi tên ánh sáng xuyên thủng tâm trận! Thẩm Uyển hét lên thảm thiết khi toàn bộ trận pháp đỏ thẫm vỡ tan thành tro bụi trên mặt hồ!",
               "bgId": "B_n_thuy_n_g__m_c_n_t_b_n_b__h__s__ng_m__l_c_01_30_s_ng__b_y_ng_n___n_d_u_xanh_ma_qu_i_x_p_th_nh_v_ng_tr_n_tr_n_ph_p_quanh_m_t_n__c__en_ng_m____gi_a_l__Th_m_Uy_n_trong_b___o_d_i____th_m",
               "bgmId": "Nhạc giao hưởng kinh dị cao trào dồn dập, tiếng sóng hồ gầm réo dữ dội",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1332,7 +1336,7 @@
               "text": "Lục Cẩn và tôi chia hai hướng dập tắt toàn bộ bảy ngọn đèn dầu chỉ trong chớp mắt, khiến vòng xoáy nước giữa hồ lập tức sụp đổ hoàn toàn!",
               "bgId": "B_n_thuy_n_g__m_c_n_t_b_n_b__h__s__ng_m__l_c_01_30_s_ng__b_y_ng_n___n_d_u_xanh_ma_qu_i_x_p_th_nh_v_ng_tr_n_tr_n_ph_p_quanh_m_t_n__c__en_ng_m____gi_a_l__Th_m_Uy_n_trong_b___o_d_i____th_m",
               "bgmId": "Nhạc giao hưởng kinh dị cao trào dồn dập, tiếng sóng hồ gầm réo dữ dội",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1356,7 +1360,7 @@
               "text": "Dù giật được chiếc trâm phong ấn, nhưng luồng âm khí phản chấn từ lòng hồ vẫn kịp quất mạnh vào vai tôi khiến tôi suýt ngã xuống mép nước sâu.",
               "bgId": "B_n_thuy_n_g__m_c_n_t_b_n_b__h__s__ng_m__l_c_01_30_s_ng__b_y_ng_n___n_d_u_xanh_ma_qu_i_x_p_th_nh_v_ng_tr_n_tr_n_ph_p_quanh_m_t_n__c__en_ng_m____gi_a_l__Th_m_Uy_n_trong_b___o_d_i____th_m",
               "bgmId": "Nhạc giao hưởng kinh dị cao trào dồn dập, tiếng sóng hồ gầm réo dữ dội",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1567,7 +1571,7 @@
               "text": "Lục Minh khẽ mỉm cười dịu dàng, bước lại gần nắm lấy tay tôi lần nữa dưới ánh nắng rực rỡ.",
               "bgId": "B_n_thuy_n_g__b_n_b__h__l_c_05_45_s_ng__l_p_s__ng_m__d_y___c_su_t_nhi_u_th_p_k__tan_bi_n_ho_n_to_n____l__m_t_n__c_xanh_bi_c_ph_n_chi_u__nh_n_ng_b_nh_minh_v_ng_r_c",
               "bgmId": "Tiếng đàn dương cầm hòa cùng tiếng sáo dịu dàng, thanh thoát sau cơn bão",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1591,7 +1595,7 @@
               "text": "Lục Cẩn khẽ siết chặt bàn tay bạn truyền hơi ấm, trong khi Lục Minh mỉm cười thanh thản gật đầu chúc phúc cho cả hai.",
               "bgId": "B_n_thuy_n_g__b_n_b__h__l_c_05_45_s_ng__l_p_s__ng_m__d_y___c_su_t_nhi_u_th_p_k__tan_bi_n_ho_n_to_n____l__m_t_n__c_xanh_bi_c_ph_n_chi_u__nh_n_ng_b_nh_minh_v_ng_r_c",
               "bgmId": "Tiếng đàn dương cầm hòa cùng tiếng sáo dịu dàng, thanh thoát sau cơn bão",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1615,7 +1619,7 @@
               "text": "Tôi nhìn mặt hồ phẳng lặng phản chiếu bầu trời xanh ngắt, lòng dâng lên một sự bình yên kỳ lạ.",
               "bgId": "B_n_thuy_n_g__b_n_b__h__l_c_05_45_s_ng__l_p_s__ng_m__d_y___c_su_t_nhi_u_th_p_k__tan_bi_n_ho_n_to_n____l__m_t_n__c_xanh_bi_c_ph_n_chi_u__nh_n_ng_b_nh_minh_v_ng_r_c",
               "bgmId": "Tiếng đàn dương cầm hòa cùng tiếng sáo dịu dàng, thanh thoát sau cơn bão",
-              "cgId": null,
+              "cgId": "CG_W2061_VEIL_MIRROR_CLIMAX",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1934,7 +1938,7 @@
               "sceneId": "ch37.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A & B",
+              "text": "",
               "bgId": "Ban_c_ng_bi_t_th__ven_h__ng_p_tr_n__nh_tr_ng_b_c_d_u_d_ng_c_a___m_m_a_thu_m_i__m_t_h__ph_ng_l_ng_ph_n_chi_u_b_u_tr_i___y_sao__tr_n_b_n___t_b_nh_hoa_h_ng_tr_ng",
               "bgmId": "Bản hòa tấu đàn dây và dương cầm lãng mạn, huyền ảo và tràn ngập sự bình yên",
               "cgId": null,
@@ -1942,8 +1946,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 1
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -1964,8 +1967,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 1
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 1
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s01.n005",
+                          "optionId": "ch37.s01.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s01.n005",
+                          "optionId": "ch37.s01.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -1998,8 +2021,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 2
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 2
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s01.n005",
+                          "optionId": "ch37.s01.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s01.n005",
+                          "optionId": "ch37.s01.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2130,7 +2173,7 @@
               "sceneId": "ch37.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A & B",
+              "text": "",
               "bgId": "Khu_v__n_hoa_h_ng_r_c_r__n_ng_ban_mai_b_n_c_nh_Bi_t_Th__Ven_H________c_s_n_s_a_s_ng_s_a__m_t_h__xanh_bi_c_l_p_l_nh__nh_m_t_tr_i_bu_i_s_m",
               "bgmId": "Tiếng guitar acoustic hòa cùng piano tươi sáng, ấm áp và tràn đầy hy vọng",
               "cgId": null,
@@ -2138,8 +2181,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 2
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2160,8 +2202,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 2
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 2
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s02.n005",
+                          "optionId": "ch37.s02.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s02.n005",
+                          "optionId": "ch37.s02.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2194,8 +2256,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 3
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 3
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s02.n005",
+                          "optionId": "ch37.s02.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s02.n005",
+                          "optionId": "ch37.s02.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2326,7 +2408,7 @@
               "sceneId": "ch37.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A & B",
+              "text": "",
               "bgId": "i_s_nh_Bi_t_Th__Ven_H__r_c_s_ng_h_ng_tr_m_ng_n_n_n_tr_ng_v__hoa_lan_h___i_p_v_o___m_tr_ng_tr_n__c_nh_c_a_g__l_n___ng_k_n_t_ch_bi_t_ho_n_to_n_v_i_th__gi_i_b_n_ngo_i",
               "bgmId": "Tiếng đàn tranh hòa cùng tiếng sáo trúc ma mị, trang nghiêm và đầy quyến luyến",
               "cgId": null,
@@ -2334,8 +2416,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 3
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2356,8 +2437,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 3
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 3
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s03.n005",
+                          "optionId": "ch37.s03.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s03.n005",
+                          "optionId": "ch37.s03.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2390,8 +2491,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 4
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 4
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s03.n005",
+                          "optionId": "ch37.s03.n005.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s03.n005",
+                          "optionId": "ch37.s03.n005.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2500,7 +2621,7 @@
               "sceneId": "ch37.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A & B",
+              "text": "",
               "bgId": "C_n_h__th_nh_ph__v_o_m_t_bu_i_chi_u_m_a_r__r_ch__tr_n_gi__v____t_b_c_tranh_s_n_d_u_Bi_t_Th__Ven_H_____ho_n_thi_n__b_n_c_nh_l__chi_c_h_p_nhung______ng_chi_c_nh_n_b_c_c_m_l_ng",
               "bgmId": "Tiếng piano chậm rãi, cô đơn và man mác buồn",
               "cgId": null,
@@ -2508,8 +2629,7 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 4
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2530,8 +2650,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 4
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 4
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s04.n004",
+                          "optionId": "ch37.s04.n004.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s04.n004",
+                          "optionId": "ch37.s04.n004.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},
@@ -2564,8 +2704,28 @@
               "spriteExpression": null,
               "choices": [],
               "conditions": {
-                "flag": "ENDING",
-                "eq": 5
+                "all": [
+                  {
+                    "flag": "ENDING",
+                    "eq": 5
+                  },
+                  {
+                    "any": [
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s04.n004",
+                          "optionId": "ch37.s04.n004.c_a"
+                        }
+                      },
+                      {
+                        "branchOf": {
+                          "choiceId": "ch37.s04.n004",
+                          "optionId": "ch37.s04.n004.c_b"
+                        }
+                      }
+                    ]
+                  }
+                ]
               },
               "statDeltas": {},
               "relDeltas": {},

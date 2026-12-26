@@ -198,7 +198,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s01.n004",
+                  "optionId": "ch16.s01.n004.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -473,7 +478,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch16.s02.n003",
+                  "optionId": "ch16.s02.n003.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1052,7 +1062,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch17.s02.n001",
+                  "optionId": "ch17.s02.n001.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1159,14 +1174,16 @@
               "sceneId": "ch17.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "(KẾT THÚC CHƯƠNG 17 - ÁNH BÌNH MINH SAU 98 VÒNG LẶP)",
+              "text": "",
               "bgId": "BG_W2045_17B",
               "bgmId": "BGM_NEW_TOMORROW_DAWN",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1496,7 +1513,7 @@
               "text": "Tôi đeo một bên tai nghe kết nối vào máy chủ và bấm phát tệp ghi âm mới nhất được lưu lúc 01:00 sáng nay. Một giọng nam trầm ấm, điềm đạm đến rợn người vang lên qua loa tai nghe: \"Thử nghiệm thay thế ký ức tại vòng lặp 99 đạt độ ổn định 94%. Nếu chủ thể tiếp tục chống cự, kích hoạt giao thức reset toàn bộ toa tàu.\" Tôi giật mình tháo tai nghe ra-giọng nói này quá quen thuộc!",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_EERIE_CHRONOS_LAB",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -1520,7 +1537,7 @@
               "text": "Tôi lướt nhanh xuống phần cấu hình của vòng lặp thứ 99. Hóa ra vụ nổ ở toa số 04 lúc 04:00 sáng không phải tai nạn, mà là một lệnh kích nổ từ xa nhằm thu thập sóng não cận tử của \"kẻ chết thay\" để duy trì năng lượng cho cỗ máy thời gian!",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_EERIE_CHRONOS_LAB",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1544,7 +1561,7 @@
               "text": "Tôi rút con dao găm phòng thân ra đứng tựa sát vào khung cửa thép, mắt quan sát mọi chuyển động qua khe kính mờ: \"Thẩm Tu, cậu sao chép nhanh lên! Tôi vừa thấy bóng đèn hành lang toa số 01 chớp sáng hai lần-có người đang tiến về phía này!\" Thẩm Tu gật đầu dứt khoát, tăng tốc độ gõ phím: \"Còn hai mươi phần trăm nữa thôi!\"",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_EERIE_CHRONOS_LAB",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1568,7 +1585,7 @@
               "text": "Thanh tiến trình trên màn hình vừa chạm mốc 100% thì đèn trần trong phòng thí nghiệm đột ngột bật sáng rực, chiếu rõ từng ngóc ngách không một bóng tối để ẩn nấp.",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_EERIE_CHRONOS_LAB",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -1882,7 +1899,7 @@
               "text": "Tôi bước lên ngang hàng với Thẩm Tu, ánh mắt sắc lạnh nhìn thẳng vào mắt kính của ông ta: \"Trong hàng trăm hành khách trên chuyến tàu này, tại sao cứ phải là tôi? Chín mươi tám lần chết thảm dưới đủ mọi hình thức-ông có bao giờ coi tôi là con người không?\" Bác Sĩ Tần bật cười khẽ: \"Vì tần số não bộ của cậu là cá thể duy nhất chịu được áp lực tái tạo ký ức qua chín mươi chín lần sụp đổ. Đáng lẽ cậu nên tự hào vì sự đặc biệt của mình mới phải.\"",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_VILLAIN_REVEAL_COLD",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1906,7 +1923,7 @@
               "text": "Bác Sĩ Tần nhận ra ánh mắt tôi liếc về phía lối thoát, nụ cười trên môi ông ta lập tức tắt ngấm, thay vào đó là vẻ tàn nhẫn tuyệt đối.",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_VILLAIN_REVEAL_COLD",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -1930,7 +1947,7 @@
               "text": "\"Xem ra hai vị không muốn hợp tác nhẹ nhàng rồi. Vậy thì... tôi đành đẩy nhanh tiến độ vòng lặp thứ 99 sớm hơn hai tiếng vậy.\"",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_VILLAIN_REVEAL_COLD",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2258,7 +2275,7 @@
               "text": "Tôi cài chặt khuy túi áo ngực giữ lấy con chip thủy tinh lạnh buốt, hít sâu một hơi rồi lao về phía trước: \"Chỉ cần mang được con chip này đến toa cuối cùng có bộ phát tín hiệu vệ tinh, toàn bộ dữ liệu vòng lặp sẽ bị phơi bày!\" Thẩm Tu chạy sát bên cạnh tôi, ánh mắt sáng rực: \"Đi! Tôi mở đường cho cậu!\"",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_ALARM_CHAOS",
-              "cgId": null,
+              "cgId": "CG_W2045_LAB_ESCAPE_GRAB",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -2282,7 +2299,7 @@
               "text": "Giữa tiếng còi báo động chát chúa và mặt sàn rung lắc dữ dội của con tàu đang tăng tốc, tôi siết chặt bàn tay Thẩm Tu kéo cậu ấy vượt qua khớp nối kim loại đang chao đảo: \"Đừng tách ra! Vòng lặp này chúng ta nhất định phải sống sót cùng nhau!\" Thẩm Tu siết chặt lại tay tôi, giọng vang lên dứt khoát giữa tiếng gió rít: \"Chết cũng không buông!\"",
               "bgId": "BG_W2045_CHRONOS_LAB_CAR",
               "bgmId": "BGM_ALARM_CHAOS",
-              "cgId": null,
+              "cgId": "CG_W2045_LAB_ESCAPE_GRAB",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2614,7 +2631,7 @@
               "text": "Tôi rút thanh dùi cui tích điện lấy được ở vòng lặp trước nhét vào tay Thẩm Tu: \"Dùng cái này nếu bọn chúng áp sát! Tôi lên mở cửa sập nóc toa số 05 ngay!\" Thẩm Tu gật đầu chắc nịch, xoay người vung thanh sắt đánh văng mũi súng gây mê vừa chĩa tới trong khi tôi đẩy tung nắp cửa thông gió leo ra ngoài.",
               "bgId": "BG_W2045_DINING_AND_CARGO_CAR",
               "bgmId": "BGM_HIGH_SPEED_CHASE",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2638,7 +2655,7 @@
               "text": "Tôi nắm chặt cổ tay Thẩm Tu kéo thẳng về phía chân thang: \"Không đời nào! Vòng lặp này không có chuyện một người ở lại chặn hậu cho người kia chạy! Lên cùng lúc!\" Thẩm Tu khẽ sững người trước sự cố chấp của tôi rồi bật cười khẽ: \"Được, vậy thì cùng lên!\"",
               "bgId": "BG_W2045_DINING_AND_CARGO_CAR",
               "bgmId": "BGM_HIGH_SPEED_CHASE",
-              "cgId": null,
+              "cgId": "CG_W2045_CH17_98_LOOPS_EMBRACE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -2947,7 +2964,7 @@
               "text": "Toa số 05 mất lực kéo dần giảm tốc độ và dừng hẳn lại bên một nhà ga ngầm bỏ hoang đầy ánh sáng mờ ảo từ những ngọn đèn khẩn cấp.",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2971,7 +2988,7 @@
               "text": "Tôi ngồi dậy trên nóc toa, rút con chip thủy tinh vẫn còn nguyên vẹn ra khỏi túi áo. Bên cạnh tôi, Thẩm Tu cũng chống tay ngồi dậy, khóe môi dính chút bụi đường hầm nhưng đôi mắt sáng rực chưa từng thấy.",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -2995,7 +3012,7 @@
               "text": "\"Thoát được khỏi ông ta rồi. Bây giờ chúng ta còn một tiếng rưỡi trước mốc bốn giờ sáng để tải toàn bộ dữ liệu trên con chip này lên máy chủ trung tâm.\"",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3098,7 +3115,7 @@
               "text": "Tôi khẽ tựa đầu vào vai Thẩm Tu một giây để lấy lại nhịp thở bình thường sau cuộc rượt đuổi sinh tử: \"Nếu không có cậu nhảy cùng tôi lúc nãy, có lẽ tôi đã chẳng thể giữ được con chip này đến bây giờ.\" Thẩm Tu đặt nhẹ tay lên đỉnh đầu tôi, giọng trầm ấm đầy kiên định: \"Từ vòng lặp thứ nhất cho đến vòng lặp thứ chín mươi chín, mục tiêu duy nhất của tôi chỉ là đưa cậu sống sót rời khỏi chuyến tàu này.\"",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -3122,7 +3139,7 @@
               "text": "\"Đi thôi, vào trong toa tìm cổng kết nối vệ tinh ngay. Tôi muốn xem bộ mặt thật của Bác Sĩ Tần khi toàn bộ thí nghiệm trái phép này bị phơi bày trước ánh sáng!\" Thẩm Tu gật đầu đồng tình, nhanh nhẹn mở nắp cửa sập dẫn xuống khoang kỹ thuật toa số 05.",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3146,7 +3163,7 @@
               "text": "Tôi đứng dậy nhìn về phía đường hầm sâu thẳm nơi ánh đèn đỏ của đoàn tàu chính vừa biến mất: \"Đây là lần cuối cùng tôi làm Kẻ Chết Thay. Từ giây phút này trở đi, người viết lại kết cục của trò chơi sẽ là chúng ta.\"",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3170,7 +3187,7 @@
               "text": "W2-045: VÒNG LẶP THỨ 99 CỦA KẺ CHẾT THAY - CHƯƠNG 23–27 (CUỐI HỒI 2)",
               "bgId": "BG_W2045_TRAIN_ROOF_TUNNEL_NIGHT",
               "bgmId": "BGM_CLIMAX_WIND_TUNNEL",
-              "cgId": null,
+              "cgId": "CG_W2045_TRAIN_ROOF_LEAP",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -3349,7 +3366,12 @@
               "sfxId": "SFX_ENERGY_SHIELD_IMPACT",
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch23.s01.n007",
+                  "optionId": "ch23.s01.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3387,7 +3409,12 @@
               "sfxId": "SFX_METAL_CLANK_SPARK",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch23.s01.n007",
+                  "optionId": "ch23.s01.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3407,7 +3434,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch23.s01.n007",
+                  "optionId": "ch23.s01.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3517,7 +3549,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch23.s01.n017",
+                  "optionId": "ch23.s01.n017.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3555,7 +3592,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch23.s01.n017",
+                  "optionId": "ch23.s01.n017.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3822,7 +3864,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n008",
+                  "optionId": "ch24.s01.n008.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3860,7 +3907,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n008",
+                  "optionId": "ch24.s01.n008.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3937,7 +3989,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n008",
+                  "optionId": "ch24.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3990,7 +4047,12 @@
               "sfxId": "SFX_NITROGEN_HISS_FREEZE",
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n019",
+                  "optionId": "ch24.s01.n019.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4029,7 +4091,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch24.s01.n019",
+                  "optionId": "ch24.s01.n019.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4272,7 +4339,12 @@
               "sfxId": "SFX_QUANTUM_RESET_WAVE",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n007",
+                  "optionId": "ch25.s01.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4310,7 +4382,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n007",
+                  "optionId": "ch25.s01.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4368,7 +4445,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n007",
+                  "optionId": "ch25.s01.n007.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4478,7 +4560,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n020",
+                  "optionId": "ch25.s01.n020.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4517,7 +4604,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch25.s01.n020",
+                  "optionId": "ch25.s01.n020.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4741,7 +4833,12 @@
               "sfxId": "SFX_DATA_DECRYPT_SUCCESS",
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s01.n005",
+                  "optionId": "ch26.s01.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4779,7 +4876,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s01.n005",
+                  "optionId": "ch26.s01.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4947,7 +5049,12 @@
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s01.n018",
+                  "optionId": "ch26.s01.n018.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4985,7 +5092,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch26.s01.n018",
+                  "optionId": "ch26.s01.n018.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5267,7 +5379,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s01.n008",
+                  "optionId": "ch27.s01.n008.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5305,7 +5422,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s01.n008",
+                  "optionId": "ch27.s01.n008.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5382,7 +5504,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s01.n008",
+                  "optionId": "ch27.s01.n008.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5454,7 +5581,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s01.n020",
+                  "optionId": "ch27.s01.n020.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5492,7 +5624,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch27.s01.n020",
+                  "optionId": "ch27.s01.n020.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5896,14 +6033,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_PLATFORM_BLUE_LIGHT",
               "bgmId": "BGM_TIME_LOOP_AWAKENING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5922,7 +6061,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5941,7 +6085,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5964,7 +6113,12 @@
                 "expression": "neutral"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5976,14 +6130,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_PLATFORM_BLUE_LIGHT",
               "bgmId": "BGM_TIME_LOOP_AWAKENING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6002,7 +6158,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6021,7 +6182,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6040,7 +6206,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6052,14 +6223,16 @@
               "sceneId": "ch28.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_PLATFORM_BLUE_LIGHT",
               "bgmId": "BGM_TIME_LOOP_AWAKENING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6078,7 +6251,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6097,7 +6275,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6116,7 +6299,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch28.s01.n012",
+                  "optionId": "ch28.s01.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6490,14 +6678,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_SERVICE_CORRIDOR",
               "bgmId": "BGM_TACTICAL_COUNTDOWN_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6516,7 +6706,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6535,7 +6730,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6558,7 +6758,12 @@
                 "expression": "neutral"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6570,14 +6775,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_SERVICE_CORRIDOR",
               "bgmId": "BGM_TACTICAL_COUNTDOWN_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6596,7 +6803,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6615,7 +6827,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6634,7 +6851,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6646,14 +6868,16 @@
               "sceneId": "ch29.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C:",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_SERVICE_CORRIDOR",
               "bgmId": "BGM_TACTICAL_COUNTDOWN_SYNTH",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6672,7 +6896,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6691,7 +6920,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6710,7 +6944,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch29.s01.n014",
+                  "optionId": "ch29.s01.n014.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6965,14 +7204,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A",
+              "text": "",
               "bgId": "BG_W2045_SUBWAY_PLATFORM_CHAOS_RED",
               "bgmId": "BGM_RESCUE_CLIMAX_ADRENALINE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6991,7 +7232,12 @@
               "sfxId": "SFX_GLASS_SHATTER_TACKLE",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7010,7 +7256,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7029,7 +7280,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7048,7 +7304,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7067,7 +7328,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7086,7 +7352,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7105,7 +7376,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7124,7 +7400,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7143,7 +7424,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7162,7 +7448,12 @@
               "sfxId": "SFX_MUFFLED_BLAST_UNDERGROUND",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7181,7 +7472,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7193,14 +7489,16 @@
               "sceneId": "ch30.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B",
+              "text": "",
               "bgId": "BG_W2045_PLATFORM_RESCUE_ACTION",
               "bgmId": "BGM_HEROIC_SYNC_ORCHESTRA",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7219,7 +7517,12 @@
               "sfxId": "SFX_SIREN_EXIT_DOORS",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -7238,7 +7541,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch30.s01.n009",
+                  "optionId": "ch30.s01.n009.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},

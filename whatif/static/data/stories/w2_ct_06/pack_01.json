@@ -748,14 +748,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Kiêu hãnh đối mặt mũi thương không chớp mắt)",
+              "text": "",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -774,7 +776,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -793,7 +800,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -805,14 +817,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Hỏi thẳng về nửa trái tim bị thiếu của Yêu Thần)",
+              "text": "",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -831,7 +845,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -850,7 +869,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -862,14 +886,16 @@
               "sceneId": "ch01.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Đánh úp thoát thân trong một giây sơ hở)",
+              "text": "",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -888,7 +914,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -919,7 +950,12 @@
               "sfxId": "SFX_SWORD_BEAM_INTERCEPT - Tiếng kiếm khí xanh lam từ phía sau chém ngang chặn đứng làn yêu khí đang tràn tới",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -938,7 +974,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s03.n012",
+                  "optionId": "ch01.s03.n012.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1106,14 +1147,16 @@
               "sceneId": "ch01.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Chủ động làm con tin đổi lấy đường sống cho Vân Diễn và thương binh)",
+              "text": "",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1132,7 +1175,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n007",
+                  "optionId": "ch01.s04.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1151,7 +1199,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n007",
+                  "optionId": "ch01.s04.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1163,14 +1216,16 @@
               "sceneId": "ch01.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Dẫn dụ Yêu Thú mở đường máu cho Vân Diễn rồi bị bắt giữ)",
+              "text": "",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1189,7 +1244,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n007",
+                  "optionId": "ch01.s04.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1220,7 +1280,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n007",
+                  "optionId": "ch01.s04.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1239,7 +1304,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch01.s04.n007",
+                  "optionId": "ch01.s04.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1326,7 +1396,7 @@
               "chapter": 1,
               "sceneId": "ch01.s05",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 1) Khi màn đêm buông xuống Hẻm Núi Huyết Nguyệt, bạn bị đưa lên chiến xa màu đen tiến sâu vào lãnh địa Yêu Vực hướng về Hắc Diệu Thành.",
+              "text": "Khi màn đêm buông xuống Hẻm Núi Huyết Nguyệt, bạn bị đưa lên chiến xa màu đen tiến sâu vào lãnh địa Yêu Vực hướng về Hắc Diệu Thành.",
               "bgId": "BG_CT06_02_BATTLEFIELD_CLASH_DUEL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
@@ -1814,14 +1884,16 @@
               "sceneId": "ch02.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Cho Thương Lan trực tiếp cảm nhận nhịp đập đồng điệu)",
+              "text": "",
               "bgId": "BG_CT06_03_OBSIDIAN_THRONE_HALL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1840,7 +1912,12 @@
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1859,7 +1936,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1871,14 +1953,16 @@
               "sceneId": "ch02.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Gạt tay Thương Lan ra giữ trọn tôn nghiêm)",
+              "text": "",
               "bgId": "BG_CT06_03_OBSIDIAN_THRONE_HALL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1897,7 +1981,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1909,14 +1998,16 @@
               "sceneId": "ch02.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Vô thức gọi khẽ cái tên 'Tiểu Bạch')",
+              "text": "",
               "bgId": "BG_CT06_03_OBSIDIAN_THRONE_HALL",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1935,7 +2026,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1958,7 +2054,12 @@
                 "expression": "shocked"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -1989,7 +2090,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s02.n010",
+                  "optionId": "ch02.s02.n010.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2152,14 +2258,16 @@
               "sceneId": "ch02.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Chất vấn động cơ thật sự của Thanh Khâu)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2178,7 +2286,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n005",
+                  "optionId": "ch02.s03.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2190,14 +2303,16 @@
               "sceneId": "ch02.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Hỏi thăm lời hứa thả quân Nhân Tộc cho Vân Diễn)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2216,7 +2331,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n005",
+                  "optionId": "ch02.s03.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2228,14 +2348,16 @@
               "sceneId": "ch02.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Vỗ về Linh Miêu Yêu Thú bị thương qua song sắt)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2254,7 +2376,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n005",
+                  "optionId": "ch02.s03.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2285,7 +2412,12 @@
               "sfxId": "SFX_WOLF_HOWL_DISTANT - Tiếng sói tru trầm buồn vọng về từ đỉnh núi xa xăm giữa đêm khuya",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch02.s03.n005",
+                  "optionId": "ch02.s03.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -2494,7 +2626,7 @@
               "chapter": 2,
               "sceneId": "ch02.s04",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 2) Đêm khuya canh Hai, khi bạn vừa được đưa vào gian phòng đá yên tĩnh ở Tây Uyển nghỉ ngơi, một tiếng gầm rung chuyển đất trời bỗng vang lên từ khu chuồng thú trung tâm của Yêu Vực!",
+              "text": "Đêm khuya canh Hai, khi bạn vừa được đưa vào gian phòng đá yên tĩnh ở Tây Uyển nghỉ ngơi, một tiếng gầm rung chuyển đất trời bỗng vang lên từ khu chuồng thú trung tâm của Yêu Vực!",
               "bgId": "BG_CT06_05_WEST_COURTYARD_BLOOD_MOON",
               "bgmId": "BGM_CT06_MOONLIGHT_YEARNING",
               "cgId": null,
@@ -3141,14 +3273,16 @@
               "sceneId": "ch03.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Đặt đinh độc vào tay Thương Lan cảnh báo nội gián)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3167,7 +3301,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3186,7 +3325,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3198,14 +3342,16 @@
               "sceneId": "ch03.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Giữ lại đinh độc làm vật chứng)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3224,7 +3370,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3236,14 +3387,16 @@
               "sceneId": "ch03.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Nhận chăm sóc Huyền Lân Thú tại Tây Uyển)",
+              "text": "",
               "bgId": "BG_CT06_04_DEMON_BEAST_COURTYARD",
               "bgmId": "BGM_CT06_HEART_RESONANCE_TRAGIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3262,7 +3415,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3293,7 +3451,12 @@
               "sfxId": "SFX_BIRD_FLUTTER_QUIET - Tiếng vỗ cánh cực khẽ của một con chim ưng nhỏ bay lướt qua ngọn tháp",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3312,7 +3475,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s03.n005",
+                  "optionId": "ch03.s03.n005.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3425,14 +3593,16 @@
               "sceneId": "ch03.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Ngăn Vân Diễn dẫn tử sĩ tới nộp mạng)",
+              "text": "",
               "bgId": "BG_CT06_05_WEST_COURTYARD_BLOOD_MOON",
               "bgmId": "BGM_CT06_MOONLIGHT_YEARNING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3451,7 +3621,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s04.n004",
+                  "optionId": "ch03.s04.n004.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3463,14 +3638,16 @@
               "sceneId": "ch03.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Hẹn mai phục tiếp ứng ngoài hẻm núi phía Tây)",
+              "text": "",
               "bgId": "BG_CT06_05_WEST_COURTYARD_BLOOD_MOON",
               "bgmId": "BGM_CT06_MOONLIGHT_YEARNING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3489,7 +3666,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s04.n004",
+                  "optionId": "ch03.s04.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3520,7 +3702,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch03.s04.n004",
+                  "optionId": "ch03.s04.n004.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -3740,7 +3927,7 @@
               "chapter": 3,
               "sceneId": "ch03.s05",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 3) Đúng lúc bạn vừa khép cửa sổ quay người lại, vầng trăng trên bầu trời Hắc Diệu Thành đột ngột hóa thành một khối ngọc đỏ rực như máu!",
+              "text": "Đúng lúc bạn vừa khép cửa sổ quay người lại, vầng trăng trên bầu trời Hắc Diệu Thành đột ngột hóa thành một khối ngọc đỏ rực như máu!",
               "bgId": "BG_CT06_05_WEST_COURTYARD_BLOOD_MOON",
               "bgmId": "BGM_CT06_MOONLIGHT_YEARNING",
               "cgId": null,
@@ -4021,14 +4208,16 @@
               "sceneId": "ch04.s01_2",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Lao tới giữ lấy bàn tay đang tự làm tổn thương mình của Thương Lan)",
+              "text": "",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_BLOOD_MOON_SURGE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4047,7 +4236,12 @@
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s01_2.n007",
+                  "optionId": "ch04.s01_2.n007.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4059,14 +4253,16 @@
               "sceneId": "ch04.s01_2",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Để lộ ánh sáng từ vết sẹo nửa trái tim xoa dịu chàng)",
+              "text": "",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_BLOOD_MOON_SURGE",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4085,7 +4281,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s01_2.n007",
+                  "optionId": "ch04.s01_2.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4104,7 +4305,12 @@
               "sfxId": "SFX_MEMORY_RESONANCE_BLAST - Tiếng chuông cổ ba trăm năm ngân vang rền rĩ, kéo theo một luồng xoáy ánh sáng vàng trắng nhấn chìm toàn bộ Tẩm",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s01_2.n007",
+                  "optionId": "ch04.s01_2.n007.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4528,14 +4734,16 @@
               "sceneId": "ch04.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Ôm lấy nỗi đau 300 năm của Thương Lan)",
+              "text": "",
               "bgId": "BG_CT06_08_FLASHBACK_BETRAYAL_FIRE",
               "bgmId": "BGM_CT06_TRAGIC_SACRIFICE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4558,7 +4766,12 @@
                 "expression": "vulnerable"
               },
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n011",
+                  "optionId": "ch04.s03.n011.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4570,14 +4783,16 @@
               "sceneId": "ch04.s03",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Giằng xé giữa ân tình Kiếp 1 và trách nhiệm Nhân Tộc hiện tại)",
+              "text": "",
               "bgId": "BG_CT06_08_FLASHBACK_BETRAYAL_FIRE",
               "bgmId": "BGM_CT06_TRAGIC_SACRIFICE_PIANO",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4596,7 +4811,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n011",
+                  "optionId": "ch04.s03.n011.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4626,7 +4846,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch04.s03.n011",
+                  "optionId": "ch04.s03.n011.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -4874,7 +5099,7 @@
               "chapter": 4,
               "sceneId": "ch04.s04",
               "type": "dialogue",
-              "text": "(Đoạn kết chung Chương 4) XOẢNG!",
+              "text": "XOẢNG!",
               "bgId": "BG_CT06_08_FLASHBACK_BETRAYAL_FIRE",
               "bgmId": "BGM_CT06_TRAGIC_SACRIFICE_PIANO",
               "cgId": null,
@@ -5172,7 +5397,7 @@
               "text": "THÌNH THỊCH…!",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5196,7 +5421,7 @@
               "text": "Ngay khoảnh khắc lồng ngực bạn áp sát vào lồng ngực rắn rỏi của Thương Lan, hai nửa trái tim bị chia cắt suốt ba trăm năm bỗng nhiên hòa nhịp làm một!",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -5220,7 +5445,7 @@
               "text": "Một dòng ấm áp dịu dàng chảy tràn khắp cơ thể cả hai người, xua tan hoàn toàn cái lạnh thấu xương của Đêm Trăng Máu! Không chỉ riêng bạn - lần này, ngay trong thức hải tối đen trống rỗng của Thương Lan, một giọng nói trầm ấm quen thuộc của chính chàng từ ba trăm năm trước bỗng vang lên rõ mồn một: \"Đừng sợ… Tiểu Bạch ở đây. Bổn tọa nguyện dùng nửa trái tim này giữ cho ngươi một đời bình an…\"",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -5244,7 +5469,7 @@
               "text": "(đồng tử vàng kim chấn động sâu sắc, bàn tay đặt sau gáy bạn khẽ siết chặt lại không nỡ buông ra, giọng nói khàn đặc gần như thì thầm bên tai bạn) \"Tiểu Bạch… Cái tên đó… hóa ra thật sự là do ngươi gọi bổn tọa… Ngươi chính là người mà bổn tọa đã tìm kiếm suốt ba trăm năm qua sao?\"",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -5268,7 +5493,7 @@
               "text": "Tuy ký ức ba trăm năm của chàng vẫn chưa khôi phục hoàn toàn ngay lập tức, nhưng sự lạnh lùng tàn khốc trong đôi mắt vàng kim của vị Yêu Thần giờ đây đã tan chảy, nhường chỗ cho một tia dịu dàng đầy trân trọng chỉ dành riêng cho bạn!",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -5292,7 +5517,7 @@
               "text": "Bạn chậm rãi hít sâu một hơi, lau sạch vết lệ còn sót lại trên má rồi đứng thẳng người dậy trước mặt vị Yêu Thần. Dù không cưỡng cầu chàng phải nhớ lại ngay trong một sớm một chiều, sự điềm tĩnh sắc bén của bạn lại khiến Thương Lan phải nhìn bạn bằng ánh mắt nể trọng sâu sắc hơn bao giờ hết.",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -5316,7 +5541,7 @@
               "text": "(giọng nói rành rọt vững vàng) \"Ký ức đã mất không thể ép nhớ lại trong một đêm. Nhưng hiện tại có một chuyện gấp hơn nhiều: chiếc đinh độc Cốt Tỏa trên cổ Huyền Lân Thú đêm qua chứng minh trong cả Yêu Vực lẫn Nhân Giới đang có một thế lực thứ ba cố tình kích động chiến tranh giữa hai tộc. Nếu Yêu Thần muốn tìm lại sự thật về nửa trái tim này… hãy cho ta một bản Hiệp Ước Đình Chiến Mười Ngày tại Hẻm Núi Huyết Nguyệt!\"",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5340,7 +5565,7 @@
               "text": "(nheo mắt nhìn sự quyết đoán không hề khuất phục của bạn, khẽ gật đầu) \"Ngươi dùng nửa trái tim của bổn tọa để mặc cả đình chiến cho Nhân Tộc? Gan không nhỏ đâu… Nhưng được, bổn tọa chấp thuận!\"",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_QUIET_DAWN_AFTER_STORM",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -5621,14 +5846,16 @@
               "sceneId": "ch05.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn A (Hẹn 10 ngày sau quay lại giải quyết món nợ Ba Kiếp Mượn Tim)",
+              "text": "",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5647,7 +5874,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n009",
+                  "optionId": "ch05.s02.n009.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5659,14 +5891,16 @@
               "sceneId": "ch05.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn B (Cảnh cáo khéo giữ vững hòa bình cho Nhân Tộc)",
+              "text": "",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5685,7 +5919,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n009",
+                  "optionId": "ch05.s02.n009.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5697,14 +5936,16 @@
               "sceneId": "ch05.s02",
               "type": "narration",
               "speakerId": null,
-              "text": "Nếu chọn C (Hẹn hợp tác điều tra Ngọc Phù Lôi Đình từ hai phía)",
+              "text": "",
               "bgId": "BG_CT06_06_DEMON_GOD_PAVILION_BLOODMOON",
               "bgmId": "BGM_CT06_FOX_SCHEMING",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5723,7 +5964,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n009",
+                  "optionId": "ch05.s02.n009.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -5754,7 +6000,12 @@
               "sfxId": "SFX_HORSE_GALLOP_GATE - Tiếng vó ngựa dồn dập khi Vân Diễn phi thẳng tới đón MC",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch05.s02.n009",
+                  "optionId": "ch05.s02.n009.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6081,7 +6332,7 @@
               "chapter": 5,
               "sceneId": "ch05.s04",
               "type": "dialogue",
-              "text": "(Đoạn kết Hồi 1 - Chương 5) Giữa tiếng gió biên ải lồng lộng, bàn tay bạn vô thức đặt lên vị trí ngực trái của mình.",
+              "text": "Giữa tiếng gió biên ải lồng lộng, bàn tay bạn vô thức đặt lên vị trí ngực trái của mình.",
               "bgId": "BG_CT06_09_WESTERN_GATE_SUNRISE",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
@@ -6120,14 +6371,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "(Hết Chương 5 - Kết thúc Hồi 1. Chuẩn bị bước vào Hồi 2: Điều Tra Ngọc Phù Lôi Đình, Mảnh Ký Ức Kiếp Thứ Hai & Cuộc Hội Ngộ Sau Mười Ngày!)",
+              "text": "",
               "bgId": "BG_CT06_09_WESTERN_GATE_SUNRISE",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6139,14 +6392,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "WHAT IF? (W2 DREAMLIFE) - STORY CT-06: BA KIẾP MƯỢN TIM YÊU THẦN",
+              "text": "",
               "bgId": "BG_CT06_09_WESTERN_GATE_SUNRISE",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6158,14 +6413,16 @@
               "sceneId": "ch05.s04",
               "type": "narration",
               "speakerId": null,
-              "text": "KỊCH BẢN CHƠI CHI TIẾT - CHƯƠNG 6 ĐẾN CHƯƠNG 10 (HỒI 1: THIÊN TƯỚNG TRUY SÁT, CỘNG HƯỞNG NHỊP TIM & KÝ ỨC KIẾP 1)",
+              "text": "",
               "bgId": "BG_CT06_09_WESTERN_GATE_SUNRISE",
               "bgmId": "BGM_CT06_WARFIELD_DRUMS",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -6743,7 +7000,7 @@
               "text": "\"Ngàn năm trước đúng sai thế nào ta chưa từng tận mắt chứng kiến. Nhưng đêm nay giữa mưa bão này, một vị Thiên Tướng lừng danh lại dẫn ba trăm tinh binh tới vây giết một kẻ đang trọng thương mất hết tu vi - nếu chuyện này truyền ra khắp nhân gian, thanh danh quang minh chính đại của Thiên Giới các ngươi để đi đâu?!\"",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6767,7 +7024,7 @@
               "text": "(Ánh mắt thoáng sững sờ trước sự sắc bén của bạn, mũi thương hơi chững lại trong không trung) \"Ngươi... Lời lẽ to gan như vậy mà cũng dám thốt ra trước mặt Thiên Tướng sao? Cẩn thận kẻo rước họa sát thân!\"",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -6791,7 +7048,7 @@
               "text": "Nhân một tích tắc Vân Diễn phân tâm ấy, Thương Lan khẽ búng ngón tay tạo ra một màn hắc vụ nổ tung đánh sập nửa mái miếu cổ xuống chặn ngang đường tiến của đám Thiên Binh, rồi vòng tay ôm lấy eo bạn lướt thẳng qua khe hở tường vỡ biến mất vào màn mưa rừng tối đen!",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6815,7 +7072,7 @@
               "text": "BÙM! Một làn khói đen pha cát bụi dày đặc cuộn trào lên che kín hoàn toàn tầm nhìn của ba trăm Thiên Binh! Những luồng điện quang vàng rực từ thương trận của Thiên Giới bắn loạn xạ vào màn khói mù, đánh sập cả hai cột đá cổ của ngôi miếu khiến gạch ngói rơi rào rào như mưa đá! Tiếng hô hoán chỉ huy vang lên chát chúa giữa cơn bão: Tiếng quát tháo hỗn loạn vang lên khắp ngôi miếu đổ: \"Cẩn thận! Yêu Thần dùng tà thuật bỏ trốn rồi! Mau phong tỏa hướng Đông!\"",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
@@ -6839,7 +7096,7 @@
               "text": "Trong màn khói dày đặc, bạn nắm chặt lấy bàn tay lạnh buốt của Thương Lan kéo mạnh chàng lách qua bức tường gạch nứt phía sau bức tượng đá, lao thẳng xuống con dốc đá trơn trượt dẫn vào khu rừng rậm mù sương! Thương Lan nhìn bàn tay nhỏ bé đang nắm chặt lấy tay mình không buông giữa cơn mưa xối xả, đáy mắt tím hổ phách lóe lên một tia sáng ấm áp kỳ lạ.",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6863,7 +7120,7 @@
               "text": "Bạn hạ thanh đoản kiếm xuống, ánh mắt sáng rực bình tĩnh bước lên đối diện trực tiếp với Vân Diễn, chỉ thẳng vào vết sẹo dài chạy dọc từ vai trái xuống ngực áo giáp bạc của vị Thiên Tướng:",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -6887,7 +7144,7 @@
               "text": "\"Vân Diễn đại nhân, vừa nãy khi nhìn thấy mặt ta, mũi thương trong tay ngài đã run lên nửa phân. Ngài nói ta bị Yêu Thần mê hoặc... vậy tại sao chính ngài lại nhìn ta bằng ánh mắt như đang tìm kiếm một cố nhân đã mất từ lâu?\"",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6911,7 +7168,7 @@
               "text": "Đồng tử của Vân Diễn chấn động dữ dội! Một cơn đau đầu như búa bổ bất ngờ ập xuống thái dương khiến chàng suýt buông rơi thanh Phá Vân Thần Thương: \"...Ngươi... Rốt cuộc ngươi là ai?!\"",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -6935,7 +7192,7 @@
               "text": "Ngay khoảnh khắc vị Thiên Tướng đứng sững tại chỗ chống trọi với cơn đau đầu kỳ lạ ấy, Thương Lan lập tức nắm cổ tay bạn kéo lùi lại, vung tay áo tạo ra một luồng gió bão hất tung cánh cửa đá phía sau rồi đưa bạn thoát khỏi vòng vây!",
               "bgId": "BG_CT06_06_RUINED_TEMPLE_STORM_NIGHT",
               "bgmId": "BGM_CT06_STORM_PURSUIT_DRUMS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -7595,7 +7852,7 @@
               "text": "Thay vì lùi lại trước ánh nhìn rực lửa đầy chấn động của vị Yêu Thần, bạn khẽ khép hàng mi, nghiêng người ghé sát lại gần hơn nữa cho đến khi vầng trán ấm áp của bạn tựa nhẹ vào trán chàng.",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7619,7 +7876,7 @@
               "text": "Bạn cắn nhẹ đầu ngón trỏ trái, nặn ra một giọt tinh huyết đỏ thẫm sáng lấp lánh đặt thẳng lên vị trí vết sẹo hình trăng khuyết ngay trên ngực Thương Lan!",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7643,7 +7900,7 @@
               "text": "VÚT! Ngay khoảnh khắc giọt máu của bạn thấm vào da thịt chàng, cả hang động băng bỗng bừng sáng rực rỡ trong một quầng sáng vàng hồng ấm áp như ánh bình minh! Toàn bộ hàn độc và Lôi Khí đang ăn mòn kinh mạch Thương Lan lập tức tan biến sạch sẽ như tuyết gặp nắng xuân!",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7667,7 +7924,7 @@
               "text": "(Hơi thở hổn hển nặng nề, vòng tay mạnh mẽ của chàng bất ngờ vòng qua eo kéo gọn bạn ngã vào lòng mình, cằm tựa lên đỉnh đầu bạn giữ chặt không buông) \"...Ngươi biết mình vừa làm gì không, tiểu ngốc tử? Một giọt tinh huyết tâm đầu của ngươi vừa nhỏ xuống ngực ta... từ nay về sau, dù là lên Cửu Trùng Thiên hay xuống Hoàng Tuyền, sống chết của hai chúng ta đã hoàn toàn trói buộc vào nhau rồi.\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -7691,7 +7948,7 @@
               "text": "Trong vòng tay rộng lớn ấm nóng trở lại của chàng, bạn lắng nghe tiếng tim đập mạnh mẽ dồn dập trong lồng ngực chàng - hoàn toàn hòa quyện với nhịp tim của chính mình không một chút sai lệch!",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
@@ -7715,7 +7972,7 @@
               "text": "Cả hai người cứ thế lặng lẽ tựa vào nhau giữa lòng hang động băng giá suốt gần một canh giờ. Ngoài kia gió tuyết vẫn gào thét dữ dội, nhưng bên trong vòng tay của Thương Lan lại ấm áp lạ thường - một hơi ấm không chỉ đến từ linh lực hay tinh huyết, mà từ sự gắn kết sâu thẳm xuyên qua ba kiếp luân hồi mà ngay cả Thiên Đạo cũng không cách nào cắt đứt nổi!",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7739,7 +7996,7 @@
               "text": "Thương Lan khẽ cúi đầu nhìn vầng trán bạn tựa trên vai mình, ngón tay thon dài nhẹ nhàng vuốt dọc theo mái tóc ẩm nước mưa của bạn, ánh mắt tím hổ phách tràn ngập sự dịu dàng xen lẫn nỗi sợ hãi vô hình: \"{name}... Nếu có thể, ta thật sự chỉ muốn giấu ngươi ở nơi không ai tìm thấy thế này mãi mãi.\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7763,7 +8020,7 @@
               "text": "Bạn giữ nguyên lòng bàn tay áp chặt lên lồng ngực Thương Lan, để dòng linh lực Thanh Mộc ấm áp tiếp tục chảy đều xua tan cơn rét buốt cho chàng, đôi mắt trong veo nhìn thẳng vào ánh mắt tím hổ phách sâu thẳm:",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7787,7 +8044,7 @@
               "text": "\"Đừng đánh trống lảng nữa, Thương Lan. Lúc nãy Thiên Tướng Vân Diễn nói ngươi cướp đi Thánh Tâm của Thiên Giới, còn ngươi vừa nói trái tim trong ngực mình là trái tim giả bằng Yêu Ngọc... Rốt cuộc ngàn năm trước đã xảy ra chuyện gì? Ai đã lấy trái tim thật của ngươi?\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7811,7 +8068,7 @@
               "text": "Thương Lan im lặng rất lâu, chỉ có bàn tay chàng vẫn nắm chặt lấy tay bạn đặt trên ngực mình không chịu buông. Trong ánh sáng xanh dịu nhẹ của vách băng ngọc, hàng mi dài của vị Yêu Thần phủ đầy sương lạnh khẽ run lên như cánh bướm bị thương giữa bão tuyết. Suốt hơn một ngàn năm qua, đây là bí mật sâu kín nhất mà chàng giấu kỹ dưới đáy lòng, chưa từng tiết lộ cho bất kỳ sinh linh nào trong Tam Giới biết - bởi chàng sợ một khi nói ra, cái bóng đẫm máu của quá khứ sẽ một lần nữa kéo người trước mặt vào vòng xoáy sinh tử không lối thoát. Cuối cùng, chàng khẽ nhắm mắt lại, giọng nói trầm buồn vang lên giữa tiếng gió rít ngoài hang băng: Thương Lan: \"...Không phải bị lấy mất. Mà là tự tay ta đào ra để cứu một kẻ phản bội - hay đúng hơn, là cứu một người đã từng dùng mạng sống của chính người ấy để đổi lấy trái tim cho ta trước đó.\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -7835,7 +8092,7 @@
               "text": "(Lắp bắp né tránh ánh mắt sâu thẳm của chàng) \"Chắc... chắc là do công pháp Thanh Mộc của ta vốn có tác dụng điều hòa kinh mạch nên mới tạo ra cảm giác cộng hưởng giả tạo thôi! Ngươi đỡ lạnh rồi thì mau ngồi khoanh chân điều tức đi, ta ra cửa hang kiểm tra xem Thiên Binh đã rút chưa!\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -7859,7 +8116,7 @@
               "text": "Nhìn hai vành tai đỏ bừng của bạn dưới ánh sáng xanh dịu của băng thạch, cơn đau đớn tột cùng trong ngực Thương Lan bỗng tan biến đi phân nửa, khóe môi tái nhợt khẽ cong lên thành một nụ cười hiếm hoi đầy cưng chiều: \"...Được, nghe lời ngươi. Nhưng đừng đi quá xa tầm mắt ta.\"",
               "bgId": "BG_CT06_07_ICE_CAVE_SHELTER_NIGHT",
               "bgmId": "BGM_CT06_INTIMATE_RESONANCE_PIANO",
-              "cgId": null,
+              "cgId": "CG_CT06_02_HEARTBEAT_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8558,7 +8815,7 @@
               "text": "(Nước mắt rơi xuống mu bàn tay chàng nóng hổi) \"Trả lời ta đi, Thương Lan! Trong ký ức vừa rồi, ngươi gào thét đau đớn như thế khi ta chết... Vậy tại sao khi gặp lại ta ở kiếp này, ngươi lại lạnh lùng hỏi ta không sợ chết sao, lại bảo ta chỉ là một tiểu tu sĩ nhân gian hèn mọn?! Ngươi tưởng ta không đau khi nhìn thấy ngươi bị Thiên Lôi đánh nát vai sao?!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8582,7 +8839,7 @@
               "text": "Gió lạnh trong thung lũng Cổ Yêu Vực thổi qua những cột đá Hắc Diệu Thạch tạo thành tiếng rít u buồn như hòa cùng nỗi đau ngàn năm bị chôn vùi dưới lớp bụi thời gian. Đứng trước ánh mắt đẫm lệ nhưng kiên cường đến nhói lòng của bạn, lớp vỏ bọc kiêu ngạo lạnh lùng mà vị Yêu Thần cố gắng dựng lên suốt những ngày qua vỡ tan thành từng mảnh vụn!",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8606,7 +8863,7 @@
               "text": "Thương Lan hoàn toàn sụp đổ trước từng câu chất vấn đẫm nước mắt ấy! Chàng nhắm chặt mắt lại, cúi gập người xuống ôm chặt lấy bạn vào lòng với sức mạnh như muốn hòa tan bạn vào trong xương máu mình: Thương Lan: (Giọng vỡ vụn khàn đặc bên tai bạn) \"...Bởi vì ta sợ! Kiếp 1 ngươi vì cứu ta mà tự móc tim chết giữa tuyết trắng; Kiếp 2 ngươi lại vì giải phong ấn cho ta mà bị Thiên Đạo đánh tan hồn phách ngay trước mặt ta! Đến kiếp thứ ba này... ta thà làm kẻ xa lạ vô tình nhìn ngươi bình an sống trọn một đời phàm nhân, cũng tuyệt đối không dám để ngươi nhớ lại quá khứ rồi chết vì ta thêm một lần nữa!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8630,7 +8887,7 @@
               "text": "Bạn hít sâu một hơi nén lại nước mắt, tự mình đứng dậy lùi lại một bước trên bậc thềm đá Tế Đàn để giữ đầu óc tỉnh táo trước sự thật quá sức chấn động:",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8654,7 +8911,7 @@
               "text": "\"Ta cần biết toàn bộ sự thật, Thương Lan - không giấu giếm nửa chữ! Kiếp 1 ta đã chết mất tim như thế, tại sao kiếp này ta vẫn còn sống và vẫn có trái tim đang đập? Còn nữa... tại sao Vân Diễn lại gọi trái tim trong ngực ngươi là Thánh Tâm của Thiên Giới? Hắn là gì của ta ở kiếp trước?!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8678,7 +8935,7 @@
               "text": "Thương Lan ngước đôi mắt đỏ hoe lên nhìn bạn, biết rằng lúc này có muốn giấu cũng không giấu nổi nữa, chàng chậm rãi đứng dậy đáp lời bằng giọng trầm khàn nặng nề: Thương Lan: \"Bởi vì sau khi ngươi chết ở Kiếp 1, ta đã dùng nửa tu vi Yêu Thần của mình nghịch chuyển luân hồi, chia nửa Yêu Đan hóa thành trái tim Yêu Ngọc đặt lại vào ngực ta để trả lại tim phàm nhân cho linh hồn ngươi chuyển sinh... Còn Vân Diễn - ở Kiếp 1, hắn chính là sư huynh đồng môn trên Thiên Giới luôn thầm thương trộm nhớ ngươi, kẻ đã dẫn Thiên Binh tới bức chết chúng ta giữa Tuyết Sơn!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8702,7 +8959,7 @@
               "text": "Bạn nhanh chóng giơ tay áo lau sạch nước mắt trên gò má, hít sâu một hơi rồi ngước lên nhìn Thương Lan bằng ánh mắt bình tĩnh đến lạ thường, khóe môi khẽ cong lên một nụ cười chua xót:",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -8726,7 +8983,7 @@
               "text": "\"Hóa ra là thế... Mấy ngày nay mỗi lần ngươi bị thương hay phát tác hàn độc, lồng ngực trái của ta lại đau thắt lên không rõ nguyên nhân - ta còn tưởng mình mắc bệnh hiểm nghèo gì. Thì ra đây chính là cái giá của việc từng tự tay móc tim cho một Yêu Thần mượn ở Kiếp 1!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -8750,7 +9007,7 @@
               "text": "Sự tự chủ kiên cường nhưng đầy khoảng cách ấy của bạn càng khiến lòng Thương Lan đau như cắt! Chàng thà để bạn gào khóc đánh mắng chàng như trong nhánh A, còn hơn nhìn thấy bạn cố gắng mỉm cười bình thản nuốt ngược mọi nỗi đau vào trong như thế này!",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -8774,7 +9031,7 @@
               "text": "Nhìn vẻ bình tĩnh đến nhói lòng của bạn, trái tim Thương Lan như bị hàng ngàn mũi kim đâm xuyên qua! Chàng bước tới nắm lấy hai vai bạn, giọng nói khẩn thiết hiếm thấy: \"{name}... Kiếp này ngươi không nợ ta bất kỳ thứ gì cả! Ngươi là người đã cứu mạng ta - cả ba kiếp này đều là ta nợ ngươi!\"",
               "bgId": "BG_CT06_09_ANCIENT_DEMON_ALTAR_RUINS",
               "bgmId": "BGM_CT06_HEARTBREAK_CELLO",
-              "cgId": null,
+              "cgId": "CG_CT06_03_PASTLIFE_GIVING_HEART_IN_SNOW",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9205,7 +9462,7 @@
               "text": "Bạn nhanh chóng lấy ra một viên ngọc bội bình thường, nhỏ một giọt linh lực Thanh Mộc vào tạo thành ánh sáng tương tự như Tâm Ngọc Ba Kiếp rồi quay sang nhìn Thương Lan dứt khoát:",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9229,7 +9486,7 @@
               "text": "\"Nghe ta nói đây, Thương Lan! Huyết Ấn của Vân Diễn chỉ cảm ứng được luồng khí tức của Tâm Ngọc và ta. Nếu ta chạy về hướng Đông thu hút sự chú ý của tiền đội Thiên Binh, ngươi sẽ có đủ thời gian an toàn tới Vực Sâu Huyết Nguyệt khôi phục hoàn toàn Yêu Lực...\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9253,7 +9510,7 @@
               "text": "Chưa kịp để bạn nói hết câu, Thương Lan đã vươn tay bóp nát viên ngọc giả trong lòng bàn tay bạn thành tro bụi! Đôi mắt tím hổ phách của chàng đỏ rực đầy giận dữ pha lẫn nỗi sợ hãi không che giấu: Thương Lan: (Kéo mạnh bạn sát vào lồng ngực mình, giọng nói trầm đục như sấm rền) \"Ngươi muốn lặp lại chuyện của Kiếp 1 và Kiếp 2 thêm một lần nữa đúng không?! Nghe cho kỹ đây, {name}: đời này ta có chết tan xương nát thịt cũng tuyệt đối không bao giờ để ngươi làm mồi nhử chạy một mình thêm một lần nào nữa! Đi là đi cùng nhau, sống chết cũng ở cạnh nhau!\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
@@ -9277,7 +9534,7 @@
               "text": "\"Một mình ngươi mới hồi phục bốn phần tu vi, nhưng nếu mượn thêm linh lực Thanh Mộc tinh thuần của ta cộng hưởng qua Tâm Ngọc, chúng ta hoàn toàn có thể phá tan phong ấn tạm thời và đánh lui tiền đội của Vân Diễn!\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -9301,7 +9558,7 @@
               "text": "Ngay khoảnh khắc bạn dồn linh lực qua lòng bàn tay, luồng ánh sáng vàng hồng ấm áp lập tức bao bọc lấy cả hai người! Từng luồng khí tức tinh thuần của Thanh Mộc chảy vào kinh mạch Thương Lan không hề gặp bất kỳ sự bài xích nào - trái lại còn giống như giọt nước mưa rơi xuống mảnh đất khô cằn, lập tức đánh thức sức sống mãnh liệt đang ngủ yên trong Yêu Đan của vị Yêu Thần! Đôi mắt tím hổ phách của chàng sáng rực lên tia lửa kiêu hùng, mái tóc bạc pha đen bay tung trong gió tạo nên một khí thế áp đảo khiến ngay cả màn sương độc xung quanh cũng phải dạt ra nhường lối! Từng sợi ma văn bị phong ấn trên cánh tay Thương Lan bừng sáng rực rỡ, khí thế Yêu Thần tăng vọt mạnh mẽ khiến mặt đất dưới chân rung chuyển dữ dội! Thương Lan: (Cảm nhận nguồn sức mạnh ấm áp quen thuộc tràn ngập kinh mạch, khóe môi cong lên nụ cười kiêu ngạo năm xưa) \"Tuyệt lắm... Với sức mạnh này, ba trăm Thiên Binh kia chẳng qua chỉ là một lũ kiến hôi!\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9325,7 +9582,7 @@
               "text": "Bạn nhìn thẳng vào quầng sáng vàng phía Bắc đang tiến lại gần từng khắc, giọng nói bình tĩnh đến kinh ngạc:",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -9349,7 +9606,7 @@
               "text": "\"Vân Diễn đuổi tới tận Cổ Yêu Vực không chỉ vì lệnh của Thiên Đế - mà vì chấp niệm ngàn năm trong lòng hắn vẫn nghĩ ngươi đã cưỡng đoạt trái tim ta. Nếu hắn không nghe một lời giải thích rõ ràng từ chính miệng ta, dù chúng ta có trốn vào Vực Sâu Huyết Nguyệt hôm nay, ngày mai hắn cũng sẽ dẫn mười vạn Thiên Binh tới san phẳng nơi này!\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
@@ -9373,7 +9630,7 @@
               "text": "Bầu không khí bên bờ đống lửa bỗng trở nên căng thẳng tột độ. Ánh mắt tím hổ phách của Thương Lan ánh lên tia nguy hiểm lạnh lẽo khi nghe bạn nhắc tới việc chủ động bước ra đối mặt trực diện với Vân Diễn - kẻ thù không đội trời chung đã từng bức chết bạn ở Tuyết Sơn!",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9397,7 +9654,7 @@
               "text": "Thương Lan khẽ nhíu mày sâu sắc, bàn tay đặt trên chuôi kiếm siết chặt lại đầy không cam lòng nhưng biết lời bạn nói hoàn toàn có lý: \"Ngươi muốn gặp hắn... Nhưng ta tuyệt đối không để ngươi bước ra đối mặt với tên đạo đức giả đó một mình!\"",
               "bgId": "BG_CT06_11_DEMON_ALTAR_CAMPFIRE_NIGHT",
               "bgmId": "BGM_CT06_QUIET_CONFESSION_STRINGS",
-              "cgId": null,
+              "cgId": "CG_CT06_01_BATTLEFIELD_HEART_RESONANCE",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9803,7 +10060,7 @@
               "sceneId": "ch10.s02",
               "type": "choice",
               "speakerId": "mc",
-              "text": "ĐỨNG GIỮA CUỘC QUYẾT CHIẾN CỦA THƯƠNG LAN VÀ VÂN DIỄN (KẾT THÚC HỒI 1)",
+              "text": "ĐỨNG GIỮA CUỘC QUYẾT CHIẾN CỦA THƯƠNG LAN VÀ VÂN DIỄN",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
               "cgId": null,
@@ -9894,7 +10151,7 @@
               "text": "(Giọng nói vang vọng xé tan tiếng gió rít của vực sâu) \"Đủ rồi, Vân Diễn! Ngươi luôn miệng nói muốn trả lại công đạo cho Thánh Tâm Dược Tiên... Vậy ngươi có từng hỏi xem ta muốn gì không?! Ngàn năm trước tại Tuyết Sơn, không ai ép buộc ta cả - chính ta tự nguyện móc trái tim mình trao cho Thương Lan sống tiếp! Nếu hôm nay ngươi nhất quyết đòi giết chàng để lập công với Thiên Giới, vậy thì bước qua xác ta trước đi!\"",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9918,7 +10175,7 @@
               "text": "Cả bầu trời Huyết Nguyệt như đông cứng lại trong giây lát! Ngay cả tiếng gió rít gào từ đáy vực sâu vạn trượng bên dưới cũng như ngừng bặt trước lời tuyên bố đanh thép đầy bi thương của bạn. Ba mươi tên Thiên Binh phía sau lưng Vân Diễn đều kinh hãi hạ thấp cung nỏ xuống nửa tấc, không ai dám tự ý buông tên khi thấy vị Thiên Tướng đứng đầu của mình bỗng nhiên sững sờ như mất hồn! Vân Diễn trợn tròn mắt nhìn khuôn mặt kiên quyết không chút sợ hãi của bạn, thanh Phá Vân Thần Thương trong tay chàng run lên bần bật rồi hạ xuống nửa tấc: \"...Chính ngươi... tự nguyện sao?! Không thể nào... Chẳng lẽ suốt ngàn năm qua ta đã...\"",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -9942,7 +10199,7 @@
               "text": "Nhân lúc Vân Diễn thất thần hoàn toàn trước sự thật tàn khốc ấy, Thương Lan lập tức ôm gọn lấy eo bạn lướt qua cầu đá bước thẳng vào màn sương kết giới Cổ Yêu Tộc!",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9966,7 +10223,7 @@
               "text": "VÚT! Một vòng sóng ánh sáng vàng hồng dịu êm nhưng mang theo uy năng cổ xưa của Thánh Tâm Dược Tiên lan tỏa ra khắp bờ vực, nhẹ nhàng gạt phăng cả thanh Hắc Huyết Ma Kiếm lẫn Phá Vân Thần Thương sang hai bên!",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -9990,7 +10247,7 @@
               "text": "(Nhìn thẳng vào đôi mắt chấn động của Vân Diễn) \"Vân Diễn, hãy nhìn kỹ ánh sáng cộng hưởng này đi! Đây không phải tà thuật mê hoặc, mà là Khế Ước Ba Kiếp do chính ta tự tay lập nên! Thiên Đế nói với ngươi rằng Thương Lan cướp Thánh Tâm để gây họa nhân gian - nhưng ngươi đã bao giờ tự hỏi tại sao sau khi ta chết ở Kiếp 1, Thiên Đế lại vội vã xóa sạch ký ức của ngươi và giam lỏng linh hồn ta suốt hai kiếp không?!\"",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -10014,7 +10271,7 @@
               "text": "Vân Diễn sững sờ lùi lại một bước, thanh thương trên tay phát ra tiếng ngân trầm buồn: \"...Xóa sạch ký ức của ta? Không... Ta...\" Lợi dụng khoảnh khắc hàng phòng ngự của ba mươi Thiên Binh rối loạn vì câu hỏi ấy, bạn nắm tay Thương Lan nhảy qua cầu đá tiến vào kết giới Cổ Yêu Vực bình an vô sự!",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
@@ -10038,7 +10295,7 @@
               "text": "Cùng lúc đó, tay trái bạn tung ra ba lá Băng Phong Cấm Trận Phù thượng phẩm ném thẳng xuống mặt cầu đá Hắc Diệu Thạch! RẮC! RẮC! Một bức tường băng khổng lồ cao hơn năm trượng lập tức mọc lên từ đáy vực chắn ngang toàn bộ lối đi, đóng băng mũi thương đầu tiên của Vân Diễn ngay bên ngoài kết giới!",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "vulnerable",
               "choices": [],
@@ -10062,7 +10319,7 @@
               "text": "(Đứng bên trong làn sương tím an toàn của Cổ Yêu Vực, ngoái đầu nhìn vị Thiên Tướng qua lớp băng trong suốt, giọng nói vang lên lạnh lẽo mà đầy uy nghiêm) \"Vân Diễn, hãy giữ lấy mạng sống của ngươi cho tốt! Đợi tới ngày ta khôi phục hoàn toàn ký ức của cả hai kiếp còn lại, ta sẽ tự mình bước lên Cửu Trùng Thiên đòi lại món nợ máu năm xưa với từng kẻ một!\"",
               "bgId": "BG_CT06_12_BLOOD_MOON_ABYSS_CLIFF",
               "bgmId": "BGM_CT06_CLIMAX_THREE_WAY_STANDOFF",
-              "cgId": null,
+              "cgId": "CG_CT06_04_DEMON_GOD_SHIELDING_MC_AT_ABYSS",
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
@@ -10722,14 +10979,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 11.1:",
+              "text": "",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10798,14 +11057,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (chắp tay hành lễ đúng mực, ánh mắt bình tĩnh) Tại hạ biết Thanh Khâu không phải nơi cứu tế. Chỉ cần Hồ Đế cho phép tại hạ tra xét bí mật trên Tam Sinh Thạch, sau này nếu Thanh Khâu có việc cần dùng tới trái tim này hoặc mạng sống của tại hạ, tuyệt đối không chối từ. CỬU VĨ HỒ ĐẾ: (bật cười khẽ, dừng bước cách bạn chỉ hai bước chân) Khẩu khí không nhỏ chút nào! Được, bản đế thích người sòng phẳng như ngươi.",
+              "text": "MC: (chắp tay hành lễ đúng mực, ánh mắt bình tĩnh) Tại hạ biết Thanh Khâu không phải nơi cứu tế. Chỉ cần Hồ Đế cho phép tại hạ tra xét bí mật trên Tam Sinh Thạch, sau này nếu Thanh Khâu có việc cần dùng tới trái tim này hoặc mạng sống của tại hạ, tuyệt đối không chối từ. CỬU VĨ HỒ ĐẾ: (bật cười khẽ, dừng bước cách bạn chỉ hai bước chân) Khẩu khí không nhỏ chút nào! Được, bản đế thích người sòng phẳng như ngươi.",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n025",
+                  "optionId": "ch11.s01.n025.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10817,14 +11081,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (đặt tay lên ngực trái, ánh mắt kiên nghị không hề né tránh ánh nhìn sắc bén của vị quân chủ Yêu Tộc) Thiên Giới bảo ta trộm tim, nhưng ta biết rõ nó đập hòa cùng nhịp máu của ta. Ta tới Thanh Khâu chỉ để tìm sự thật, không phải để xin xỏ sự thương hại của bất kỳ ai! CỬU VĨ HỒ ĐẾ: (đôi mắt hổ phách ánh lên tia tán thưởng rõ rệt) Đúng là khí chất giống hệt người năm xưa... Không uổng công nó tự nguyện chọn ngươi làm vật chứa!",
+              "text": "MC: (đặt tay lên ngực trái, ánh mắt kiên nghị không hề né tránh ánh nhìn sắc bén của vị quân chủ Yêu Tộc) Thiên Giới bảo ta trộm tim, nhưng ta biết rõ nó đập hòa cùng nhịp máu của ta. Ta tới Thanh Khâu chỉ để tìm sự thật, không phải để xin xỏ sự thương hại của bất kỳ ai! CỬU VĨ HỒ ĐẾ: (đôi mắt hổ phách ánh lên tia tán thưởng rõ rệt) Đúng là khí chất giống hệt người năm xưa... Không uổng công nó tự nguyện chọn ngươi làm vật chứa!",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n025",
+                  "optionId": "ch11.s01.n025.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10836,14 +11105,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (quan sát kỹ tia dao động thoáng qua trong đáy mắt Hồ Đế, khẽ hỏi) Lúc nãy vừa nhìn thấy trái tim này, ánh mắt Đế Quân thoáng có chút hoài niệm lẫn xót xa... Phải chăng Đế Quân và Yêu Thần năm xưa từng là bằng hữu sinh tử? CỬU VĨ HỒ ĐẾ: (khẽ khựng lại một thoáng rồi thu lại nụ cười trên môi, giọng nói trầm xuống) Bằng hữu sinh tử... Cũng có thể nói như vậy. Ba ngàn năm trước, nếu không có vị kia đứng chắn trước Vực Sâu Thần Ma, Thanh Khâu này e rằng đã sớm chìm trong biển lửa rồi.",
+              "text": "MC: (quan sát kỹ tia dao động thoáng qua trong đáy mắt Hồ Đế, khẽ hỏi) Lúc nãy vừa nhìn thấy trái tim này, ánh mắt Đế Quân thoáng có chút hoài niệm lẫn xót xa... Phải chăng Đế Quân và Yêu Thần năm xưa từng là bằng hữu sinh tử? CỬU VĨ HỒ ĐẾ: (khẽ khựng lại một thoáng rồi thu lại nụ cười trên môi, giọng nói trầm xuống) Bằng hữu sinh tử... Cũng có thể nói như vậy. Ba ngàn năm trước, nếu không có vị kia đứng chắn trước Vực Sâu Thần Ma, Thanh Khâu này e rằng đã sớm chìm trong biển lửa rồi.",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n025",
+                  "optionId": "ch11.s01.n025.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10893,14 +11167,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 11.2:",
+              "text": "",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10969,14 +11245,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (ngửa cổ uống cạn chén rượu lưu ly trong ánh nhìn ngạc nhiên của Bạch Ly. Một luồng hỏa khí nóng rực lập tức bùng lên trong bụng rồi nhanh chóng bị nhịp đập mạnh mẽ của Trái Tim Yêu Thần hấp thụ sạch sẽ!) Rượu ngon! Đa tạ Đế Quân ban thưởng! CỬU VĨ HỒ ĐẾ: (cười lớn đầy sảng khoái) Ha ha ha! Hào khí lắm! Ngay cả Tứ Hải Long Vương tới đây uống chén rượu này cũng phải say mất ba ngày, vậy mà ngươi uống như uống nước suối!",
+              "text": "MC: (ngửa cổ uống cạn chén rượu lưu ly trong ánh nhìn ngạc nhiên của Bạch Ly. Một luồng hỏa khí nóng rực lập tức bùng lên trong bụng rồi nhanh chóng bị nhịp đập mạnh mẽ của Trái Tim Yêu Thần hấp thụ sạch sẽ!) Rượu ngon! Đa tạ Đế Quân ban thưởng! CỬU VĨ HỒ ĐẾ: (cười lớn đầy sảng khoái) Ha ha ha! Hào khí lắm! Ngay cả Tứ Hải Long Vương tới đây uống chén rượu này cũng phải say mất ba ngày, vậy mà ngươi uống như uống nước suối!",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n034",
+                  "optionId": "ch11.s01.n034.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -10988,14 +11269,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (nhúng nhẹ đầu ngón tay vào rượu kiểm tra xem có ấn ký huyễn thuật không, xác nhận chỉ là linh tửu thuần túy mới nâng chén uống một ngụm vừa đủ) Tửu lực quả nhiên hùng hậu, nhưng tại hạ còn phải giữ sức để giải mã Tam Sinh Thạch, xin mạn phép chỉ uống một phần. CỬU VĨ HỒ ĐẾ: (nhướng mày tán thưởng sự cẩn trọng của bạn) Biết tiến biết lui, không mù quáng uống rượu của Yêu Tộc, rất thông minh.",
+              "text": "MC: (nhúng nhẹ đầu ngón tay vào rượu kiểm tra xem có ấn ký huyễn thuật không, xác nhận chỉ là linh tửu thuần túy mới nâng chén uống một ngụm vừa đủ) Tửu lực quả nhiên hùng hậu, nhưng tại hạ còn phải giữ sức để giải mã Tam Sinh Thạch, xin mạn phép chỉ uống một phần. CỬU VĨ HỒ ĐẾ: (nhướng mày tán thưởng sự cẩn trọng của bạn) Biết tiến biết lui, không mù quáng uống rượu của Yêu Tộc, rất thông minh.",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n034",
+                  "optionId": "ch11.s01.n034.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11007,14 +11293,19 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (chắp tay khẽ đẩy nhẹ chén rượu lại trên khay ngọc) Đa tạ Đế Quân hậu ái, nhưng hiện giờ Thiên Đình đang truy sát gắt gao bên ngoài, tại hạ không dám để tửu lực làm chậm phản ứng của bản thân. Xin Đế Quân thứ lỗi. CỬU VĨ HỒ ĐẾ: (thu lại chén rượu, ánh mắt thoáng chút tôn trọng) Cũng phải, kẻ đang bị cả Cửu Trùng Thiên truy nã mà vẫn giữ được cái đầu lạnh như ngươi quả thực hiếm thấy.",
+              "text": "MC: (chắp tay khẽ đẩy nhẹ chén rượu lại trên khay ngọc) Đa tạ Đế Quân hậu ái, nhưng hiện giờ Thiên Đình đang truy sát gắt gao bên ngoài, tại hạ không dám để tửu lực làm chậm phản ứng của bản thân. Xin Đế Quân thứ lỗi. CỬU VĨ HỒ ĐẾ: (thu lại chén rượu, ánh mắt thoáng chút tôn trọng) Cũng phải, kẻ đang bị cả Cửu Trùng Thiên truy nã mà vẫn giữ được cái đầu lạnh như ngươi quả thực hiếm thấy.",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch11.s01.n034",
+                  "optionId": "ch11.s01.n034.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11121,14 +11412,16 @@
               "sceneId": "ch11.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 11. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_QINGQIU_CRYSTAL_PALACE",
               "bgmId": "BGM_FOX_EMPEROR_MAJESTY",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11406,7 +11699,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 1A - Kết quả chuẩn) MC: (chạm vào luồng sáng đỏ máu, cảm nhận nỗi đau xé tim nhưng lại ấm áp đến lạ thường ùa vào tâm trí) Không phải ta đánh cắp... Chính hắn đã tự tay chia nửa trái tim cho ta để ta không tan biến giữa chiến trường Thần Ma!",
+              "text": "MC: (chạm vào luồng sáng đỏ máu, cảm nhận nỗi đau xé tim nhưng lại ấm áp đến lạ thường ùa vào tâm trí) Không phải ta đánh cắp... Chính hắn đã tự tay chia nửa trái tim cho ta để ta không tan biến giữa chiến trường Thần Ma!",
               "bgId": "BG_MOONLIT_FOX_POOL_NIGHT",
               "bgmId": "BGM_THREE_LIVES_ECHO",
               "cgId": null,
@@ -11425,7 +11718,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 1B - Kết quả sai) MC: (bị luồng linh lực từ Tam Sinh Thạch dội ngược lại làm lùi một bước, lồng ngực nhói đau) Sai rồi! Nếu ta là kẻ trộm, tại sao trong mảnh ký ức này ta lại thấy đôi mắt hắn dịu dàng đến thế khi nhìn ta?!",
+              "text": "MC: (bị luồng linh lực từ Tam Sinh Thạch dội ngược lại làm lùi một bước, lồng ngực nhói đau) Sai rồi! Nếu ta là kẻ trộm, tại sao trong mảnh ký ức này ta lại thấy đôi mắt hắn dịu dàng đến thế khi nhìn ta?!",
               "bgId": "BG_MOONLIT_FOX_POOL_NIGHT",
               "bgmId": "BGM_THREE_LIVES_ECHO",
               "cgId": null,
@@ -11482,7 +11775,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 2A - Kết quả chuẩn) MC: (nhìn thấy tia sét vàng chói lòa giáng xuống giữa rừng đào trong ảo ảnh, tiếng khóc xé lòng vang vọng bên tai) Là Thiên Đế ra tay... Hắn sợ khi hai nửa trái tim hợp nhất sẽ tạo ra sức mạnh uy hiếp Cửu Trùng Thiên, nên đã xóa sạch ký ức của ta ở kiếp thứ hai!",
+              "text": "MC: (nhìn thấy tia sét vàng chói lòa giáng xuống giữa rừng đào trong ảo ảnh, tiếng khóc xé lòng vang vọng bên tai) Là Thiên Đế ra tay... Hắn sợ khi hai nửa trái tim hợp nhất sẽ tạo ra sức mạnh uy hiếp Cửu Trùng Thiên, nên đã xóa sạch ký ức của ta ở kiếp thứ hai!",
               "bgId": "BG_MOONLIT_FOX_POOL_NIGHT",
               "bgmId": "BGM_THREE_LIVES_ECHO",
               "cgId": null,
@@ -11539,7 +11832,7 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Nếu chọn 3B - Kết quả sai) MC: (lắc đầu ngay lập tức khi luồng ánh sáng trắng bạc dội ngược lại làm tê rần cánh tay) Không! Nếu Thiên Đình thực sự muốn hòa bình, tại sao suốt ba kiếp luân hồi bọn chúng lại giết sạch những người vô tội từng che chở cho ta?! Bọn chúng chỉ muốn tiêu diệt vĩnh viễn sự tồn tại của Yêu Thần!",
+              "text": "MC: (lắc đầu ngay lập tức khi luồng ánh sáng trắng bạc dội ngược lại làm tê rần cánh tay) Không! Nếu Thiên Đình thực sự muốn hòa bình, tại sao suốt ba kiếp luân hồi bọn chúng lại giết sạch những người vô tội từng che chở cho ta?! Bọn chúng chỉ muốn tiêu diệt vĩnh viễn sự tồn tại của Yêu Thần!",
               "bgId": "BG_MOONLIT_FOX_POOL_NIGHT",
               "bgmId": "BGM_THREE_LIVES_ECHO",
               "cgId": null,
@@ -11843,14 +12136,16 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 12.1:",
+              "text": "",
               "bgId": "BG_THREE_LIVES_VISION",
               "bgmId": "BGM_SORROW_ETERNAL_VOW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11919,14 +12214,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (siết chặt tay thành nắm đấm đặt lên mặt đá Tam Sinh Thạch) Ba kiếp luân hồi bị lừa dối, nợ máu này ta nhất định phải đòi lại đủ từ Cửu Trùng Thiên! Dù Ma Vực có nguy hiểm tới đâu, ta cũng sẽ đưa nửa trái tim này trở về bên chủ nhân thật sự của nó!",
+              "text": "MC: (siết chặt tay thành nắm đấm đặt lên mặt đá Tam Sinh Thạch) Ba kiếp luân hồi bị lừa dối, nợ máu này ta nhất định phải đòi lại đủ từ Cửu Trùng Thiên! Dù Ma Vực có nguy hiểm tới đâu, ta cũng sẽ đưa nửa trái tim này trở về bên chủ nhân thật sự của nó!",
               "bgId": "BG_THREE_LIVES_VISION",
               "bgmId": "BGM_SORROW_ETERNAL_VOW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n037",
+                  "optionId": "ch12.s01.n037.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11938,14 +12238,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (cúi người hành lễ trang trọng trước Cửu Vĩ Hồ Đế) Đa tạ Đế Quân đã cho tại hạ nhìn thấy chân tướng ba kiếp. Đây là ân oán riêng giữa tại hạ, Yêu Thần và Thiên Giới - tại hạ tuyệt đối không để Thanh Khâu phải chịu cảnh binh đao vì mình. CỬU VĨ HỒ ĐẾ: (khẽ cười nhạt) Ngươi nghĩ Thiên Giới kéo tới đây chỉ vì một mình ngươi sao? Lũ người trên Cửu Trùng Thiên kia từ lâu đã muốn nhân cơ hội này san bằng Thanh Khâu rồi.",
+              "text": "MC: (cúi người hành lễ trang trọng trước Cửu Vĩ Hồ Đế) Đa tạ Đế Quân đã cho tại hạ nhìn thấy chân tướng ba kiếp. Đây là ân oán riêng giữa tại hạ, Yêu Thần và Thiên Giới - tại hạ tuyệt đối không để Thanh Khâu phải chịu cảnh binh đao vì mình. CỬU VĨ HỒ ĐẾ: (khẽ cười nhạt) Ngươi nghĩ Thiên Giới kéo tới đây chỉ vì một mình ngươi sao? Lũ người trên Cửu Trùng Thiên kia từ lâu đã muốn nhân cơ hội này san bằng Thanh Khâu rồi.",
               "bgId": "BG_THREE_LIVES_VISION",
               "bgmId": "BGM_SORROW_ETERNAL_VOW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n037",
+                  "optionId": "ch12.s01.n037.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -11957,14 +12262,19 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) MC: (hít sâu lấy lại sự điềm tĩnh, ánh mắt quét qua địa hình thung lũng Nguyệt Ảnh Hồ) Nếu Thiên Giới đã đánh hơi được vị trí của ta, bọn họ chắc chắn đã phong tỏa các cửa ngõ thông thường. Đế Quân, ở Thanh Khâu liệu có lối đi bí mật nào dẫn thẳng ra biên giới Ma Vực không?",
+              "text": "MC: (hít sâu lấy lại sự điềm tĩnh, ánh mắt quét qua địa hình thung lũng Nguyệt Ảnh Hồ) Nếu Thiên Giới đã đánh hơi được vị trí của ta, bọn họ chắc chắn đã phong tỏa các cửa ngõ thông thường. Đế Quân, ở Thanh Khâu liệu có lối đi bí mật nào dẫn thẳng ra biên giới Ma Vực không?",
               "bgId": "BG_THREE_LIVES_VISION",
               "bgmId": "BGM_SORROW_ETERNAL_VOW",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch12.s01.n037",
+                  "optionId": "ch12.s01.n037.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12071,14 +12381,16 @@
               "sceneId": "ch12.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 12. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_THREE_LIVES_VISION",
               "bgmId": "BGM_SORROW_ETERNAL_VOW",
               "cgId": null,
               "sfxId": "SFX_SKY_SHATTER_BOOM - ĐOÀNG!! Đúng lúc này, một tiếng nổ kinh thiên động địa vang vọng từ tầng mây phía trên rừng đào Thanh Khâu! Bầu trời ",
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12451,14 +12763,16 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 13.1:",
+              "text": "",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12527,14 +12841,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) DẪN CHUYỆN: Không còn thời gian để do dự trước áp lực khủng khiếp từ mười tòa Tru Ma Pháo đang liên tục dội hỏa lực xuống mái vòm ánh sáng. Bạn hít sâu một hơi, để Trái Tim Yêu Thần đập rộn ràng rồi phóng người lên đài cao đứng song hành cùng Cửu Vĩ Hồ Đế giữa cơn mưa ánh sáng chói lòa.",
+              "text": "DẪN CHUYỆN: Không còn thời gian để do dự trước áp lực khủng khiếp từ mười tòa Tru Ma Pháo đang liên tục dội hỏa lực xuống mái vòm ánh sáng. Bạn hít sâu một hơi, để Trái Tim Yêu Thần đập rộn ràng rồi phóng người lên đài cao đứng song hành cùng Cửu Vĩ Hồ Đế giữa cơn mưa ánh sáng chói lòa.",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12553,7 +12872,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12565,14 +12889,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (chỉ tay về phía sườn núi phía Tây đang có sương mù dày đặc) Đế Quân! Đội hình của Lôi Chấn đang dồn toàn bộ Tru Ma Pháo về phía Đông. Nếu chúng ta mở một khe nứt ảo ở phía Tây để thả một phân thân mang khí tức của trái tim Yêu Thần chạy trốn, Lôi Chấn chắc chắn sẽ tách nửa số chiến thuyền ra truy đuổi! DẪN CHUYỆN: Đề xuất của bạn lập tức khiến đôi mắt hổ phách của Cửu Vĩ Hồ Đế sáng bừng lên. Trên chiến trường, việc lấy yếu thắng mạnh chưa bao giờ nằm ở việc liều mạng đối đầu trực diện, mà nằm ở khả năng điều khiển tâm lý kẻ địch và tạo ra kẽ hở trong đội hình vững chắc nhất của chúng.",
+              "text": "MC: (chỉ tay về phía sườn núi phía Tây đang có sương mù dày đặc) Đế Quân! Đội hình của Lôi Chấn đang dồn toàn bộ Tru Ma Pháo về phía Đông. Nếu chúng ta mở một khe nứt ảo ở phía Tây để thả một phân thân mang khí tức của trái tim Yêu Thần chạy trốn, Lôi Chấn chắc chắn sẽ tách nửa số chiến thuyền ra truy đuổi! DẪN CHUYỆN: Đề xuất của bạn lập tức khiến đôi mắt hổ phách của Cửu Vĩ Hồ Đế sáng bừng lên. Trên chiến trường, việc lấy yếu thắng mạnh chưa bao giờ nằm ở việc liều mạng đối đầu trực diện, mà nằm ở khả năng điều khiển tâm lý kẻ địch và tạo ra kẽ hở trong đội hình vững chắc nhất của chúng.",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12591,7 +12920,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12603,14 +12937,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) DẪN CHUYỆN: Gió bão từ các vụ nổ năng lượng thổi tung mái tóc và vạt áo của bạn, nhưng từng bước chân bạn đặt lên mặt đá tường thành đều vững chãi như bàn thạch. Trước hàng vạn ánh mắt khinh miệt của Thiên Đình trên bầu trời, bạn chọn cách ngẩng cao đầu đối diện trực tiếp với kẻ đứng đầu đạo quân xâm lược.",
+              "text": "DẪN CHUYỆN: Gió bão từ các vụ nổ năng lượng thổi tung mái tóc và vạt áo của bạn, nhưng từng bước chân bạn đặt lên mặt đá tường thành đều vững chãi như bàn thạch. Trước hàng vạn ánh mắt khinh miệt của Thiên Đình trên bầu trời, bạn chọn cách ngẩng cao đầu đối diện trực tiếp với kẻ đứng đầu đạo quân xâm lược.",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12629,7 +12968,12 @@
               "sfxId": null,
               "spriteExpression": "shocked",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12648,7 +12992,12 @@
               "sfxId": null,
               "spriteExpression": "angry",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n019",
+                  "optionId": "ch13.s01.n019.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12812,14 +13161,16 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 13.2:",
+              "text": "",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12869,14 +13220,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) MC: (không chút do dự lao thẳng về phía trước, ôm gọn lấy Tiểu Hồ Vệ lăn mạnh qua bãi cỏ ngọc ngay trước khi tia sét vàng đánh sập cả một đoạn tường thành!) Không sao rồi, mau rút vào phía sau Thủy Tinh Cung đi! TIỂU HỒ VỆ: (rưng rưng nước mắt cảm kích) Đa... đa tạ đại nhân cứu mạng!!",
+              "text": "MC: (không chút do dự lao thẳng về phía trước, ôm gọn lấy Tiểu Hồ Vệ lăn mạnh qua bãi cỏ ngọc ngay trước khi tia sét vàng đánh sập cả một đoạn tường thành!) Không sao rồi, mau rút vào phía sau Thủy Tinh Cung đi! TIỂU HỒ VỆ: (rưng rưng nước mắt cảm kích) Đa... đa tạ đại nhân cứu mạng!!",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n038",
+                  "optionId": "ch13.s01.n038.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12888,14 +13244,19 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (vung tay phóng ra một đạo kiếm khí sắc bén chém tan tia sét vàng ngay trên không trung trước khi nó kịp chạm đất, đồng thời quát lớn) Mau rút lui vào bên trong kết giới thứ hai! DẪN CHUYỆN: Nhờ phản ứng nhanh nhạy và đường kiếm chuẩn xác của bạn, cậu tiểu hồ vệ trẻ tuổi may mắn thoát khỏi cái chết trong gang tấc. Cả đội phòng ngự cổng Đông như được tiếp thêm dũng khí, đồng loạt hò reo vang dậy tiếp tục chống trả đợt tấn công thứ hai.",
+              "text": "MC: (vung tay phóng ra một đạo kiếm khí sắc bén chém tan tia sét vàng ngay trên không trung trước khi nó kịp chạm đất, đồng thời quát lớn) Mau rút lui vào bên trong kết giới thứ hai! DẪN CHUYỆN: Nhờ phản ứng nhanh nhạy và đường kiếm chuẩn xác của bạn, cậu tiểu hồ vệ trẻ tuổi may mắn thoát khỏi cái chết trong gang tấc. Cả đội phòng ngự cổng Đông như được tiếp thêm dũng khí, đồng loạt hò reo vang dậy tiếp tục chống trả đợt tấn công thứ hai.",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch13.s01.n038",
+                  "optionId": "ch13.s01.n038.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -12983,14 +13344,16 @@
               "sceneId": "ch13.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 13. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_QINGQIU_GATE_DEFENSE",
               "bgmId": "BGM_HEAVENLY_SIEGE_EPIC",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13496,14 +13859,16 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 14.1:",
+              "text": "",
               "bgId": "BG_QINGQIU_RUINED_COURTYARD_FIRE",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13572,14 +13937,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) DẪN CHUYỆN: Giữa ranh giới mong manh của sự hủy diệt và tái sinh, bạn bất chợt nhớ lại ánh mắt dịu dàng nhưng đầy kiên quyết của Yêu Thần trong ảo ảnh Tam Sinh Thạch. Hắn đã giao phó nửa mạng sống này cho bạn không phải để bạn gục ngã trước lũ Thiên Binh kia!",
+              "text": "DẪN CHUYỆN: Giữa ranh giới mong manh của sự hủy diệt và tái sinh, bạn bất chợt nhớ lại ánh mắt dịu dàng nhưng đầy kiên quyết của Yêu Thần trong ảo ảnh Tam Sinh Thạch. Hắn đã giao phó nửa mạng sống này cho bạn không phải để bạn gục ngã trước lũ Thiên Binh kia!",
               "bgId": "BG_QINGQIU_RUINED_COURTYARD_FIRE",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13598,7 +13968,12 @@
               "sfxId": "SFX_PHOENIX_DEMON_ROAR - Một tiếng gầm vang vọng từ sâu thẳm linh hồn, luồng ma hỏa đỏ vàng lập tức thu gọn lại thành một vòng hào quang rực",
               "spriteExpression": "vulnerable",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13610,14 +13985,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) DẪN CHUYỆN: Trong khoảnh khắc sinh tử khi đội quân tiên phong của Thiên Giới chỉ còn cách vài bước chân, ánh mắt bạn và Cửu Vĩ Hồ Đế giao nhau một nhịp đầy ăn ý. Không cần bất kỳ lời giải thích thừa thãi nào, cả hai đều hiểu rằng chỉ có sự kết hợp hoàn mỹ giữa hai nguồn linh lực cổ xưa mới có thể xoay chuyển cục diện tuyệt vọng này.",
+              "text": "DẪN CHUYỆN: Trong khoảnh khắc sinh tử khi đội quân tiên phong của Thiên Giới chỉ còn cách vài bước chân, ánh mắt bạn và Cửu Vĩ Hồ Đế giao nhau một nhịp đầy ăn ý. Không cần bất kỳ lời giải thích thừa thãi nào, cả hai đều hiểu rằng chỉ có sự kết hợp hoàn mỹ giữa hai nguồn linh lực cổ xưa mới có thể xoay chuyển cục diện tuyệt vọng này.",
               "bgId": "BG_QINGQIU_RUINED_COURTYARD_FIRE",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13636,7 +14016,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13655,7 +14040,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13667,14 +14057,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) DẪN CHUYỆN: Dù luồng ma hỏa cuồng bạo trong lồng ngực không ngừng gào thét đòi bùng nổ nuốt chửng mọi thứ xung quanh, bạn vẫn dùng ý chí kiên định như sắt thép của bản thân để ghìm chặt lấy ngọn lửa ấy, biến sức mạnh hỗn độn thành một đường kiếm khí sắc bén và tinh khiết nhất.",
+              "text": "DẪN CHUYỆN: Dù luồng ma hỏa cuồng bạo trong lồng ngực không ngừng gào thét đòi bùng nổ nuốt chửng mọi thứ xung quanh, bạn vẫn dùng ý chí kiên định như sắt thép của bản thân để ghìm chặt lấy ngọn lửa ấy, biến sức mạnh hỗn độn thành một đường kiếm khí sắc bén và tinh khiết nhất.",
               "bgId": "BG_QINGQIU_RUINED_COURTYARD_FIRE",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13693,7 +14088,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13712,7 +14112,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13731,7 +14136,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n026",
+                  "optionId": "ch14.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13762,14 +14172,16 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 14.2:",
+              "text": "",
               "bgId": "BG_QINGQIU_SKY_EXPLOSION",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13819,14 +14231,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) DẪN CHUYỆN: Toàn bộ luồng ma hỏa đỏ vàng từ lồng ngực bạn dường như tìm thấy cửa thoát, cuồn cuộn chảy dọc theo cánh tay phải truyền thẳng vào thân kiếm khiến lưỡi thép phát ra tiếng ngân vang trầm đục đầy uy lực. Dưới chân bạn, những cánh hoa đào cháy xém bỗng nhiên xoay tròn theo luồng khí nóng tạo thành một cơn lốc hoa lửa rực rỡ!",
+              "text": "DẪN CHUYỆN: Toàn bộ luồng ma hỏa đỏ vàng từ lồng ngực bạn dường như tìm thấy cửa thoát, cuồn cuộn chảy dọc theo cánh tay phải truyền thẳng vào thân kiếm khiến lưỡi thép phát ra tiếng ngân vang trầm đục đầy uy lực. Dưới chân bạn, những cánh hoa đào cháy xém bỗng nhiên xoay tròn theo luồng khí nóng tạo thành một cơn lốc hoa lửa rực rỡ!",
               "bgId": "BG_QINGQIU_SKY_EXPLOSION",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n040",
+                  "optionId": "ch14.s01.n040.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13845,7 +14262,12 @@
               "sfxId": "SFX_CLASH_THUNDER_FIRE - KENG!! Tiếng kim loại va chạm chói tai vang vọng cả bầu trời, luồng sấm sét vàng của Lôi Chấn bị chém tan tác thành",
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n040",
+                  "optionId": "ch14.s01.n040.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13857,14 +14279,19 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) MC: (xoay người kết ấn cùng Cửu Vĩ Hồ Đế, dựng lên tấm khiên lửa trắng bạc pha lẫn ánh đỏ vàng hất ngược toàn bộ luồng sét của Lôi Chấn bay thẳng lên đánh sập mũi một chiếc chiến thuyền Thiên Đình!)",
+              "text": "MC: (xoay người kết ấn cùng Cửu Vĩ Hồ Đế, dựng lên tấm khiên lửa trắng bạc pha lẫn ánh đỏ vàng hất ngược toàn bộ luồng sét của Lôi Chấn bay thẳng lên đánh sập mũi một chiếc chiến thuyền Thiên Đình!)",
               "bgId": "BG_QINGQIU_SKY_EXPLOSION",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n040",
+                  "optionId": "ch14.s01.n040.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13883,7 +14310,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n040",
+                  "optionId": "ch14.s01.n040.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13902,7 +14334,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch14.s01.n040",
+                  "optionId": "ch14.s01.n040.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -13914,14 +14351,16 @@
               "sceneId": "ch14.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 14. Tổng kết chỉ số cập nhật theo lựa chọn của người chơi.)",
+              "text": "",
               "bgId": "BG_QINGQIU_SKY_EXPLOSION",
               "bgmId": "BGM_DESPERATE_STAND",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14427,14 +14866,16 @@
               "sceneId": "ch15.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "LỰA CHỌN NHÁNH 15.1:",
+              "text": "",
               "bgId": "BG_QINGQIU_PEACH_FOREST_RUINED",
               "bgmId": "BGM_BITTERSWEET_FAREWELL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14503,14 +14944,19 @@
               "sceneId": "ch15.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh A) DẪN CHUYỆN: Nhìn sâu vào đôi mắt hổ phách ấm áp nhưng đầy uy nghiêm của Cửu Vĩ Hồ Đế, bạn biết rằng dù hành trình phía trước tại Thượng Cổ Ma Vực có gian nan và cô độc đến đâu, ít nhất tại nhân gian này vẫn còn một vùng đất đào hoa đang chờ ngày bạn bình an trở về.",
+              "text": "DẪN CHUYỆN: Nhìn sâu vào đôi mắt hổ phách ấm áp nhưng đầy uy nghiêm của Cửu Vĩ Hồ Đế, bạn biết rằng dù hành trình phía trước tại Thượng Cổ Ma Vực có gian nan và cô độc đến đâu, ít nhất tại nhân gian này vẫn còn một vùng đất đào hoa đang chờ ngày bạn bình an trở về.",
               "bgId": "BG_QINGQIU_PEACH_FOREST_RUINED",
               "bgmId": "BGM_BITTERSWEET_FAREWELL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14529,7 +14975,12 @@
               "sfxId": null,
               "spriteExpression": "warm",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_a"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14541,14 +14992,19 @@
               "sceneId": "ch15.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh B) DẪN CHUYỆN: Ngọn gió lạnh từ khe nứt không gian thổi tung mái tóc và vạt áo của bạn, nhưng ngọn lửa phẫn nộ trong lồng ngực lại cháy rực hơn bao giờ hết. Mối thù ba kiếp bị Thiên Đình lừa dối và chia cắt hôm nay mới chỉ bắt đầu tính sổ!",
+              "text": "DẪN CHUYỆN: Ngọn gió lạnh từ khe nứt không gian thổi tung mái tóc và vạt áo của bạn, nhưng ngọn lửa phẫn nộ trong lồng ngực lại cháy rực hơn bao giờ hết. Mối thù ba kiếp bị Thiên Đình lừa dối và chia cắt hôm nay mới chỉ bắt đầu tính sổ!",
               "bgId": "BG_QINGQIU_PEACH_FOREST_RUINED",
               "bgmId": "BGM_BITTERSWEET_FAREWELL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14567,7 +15023,12 @@
               "sfxId": null,
               "spriteExpression": "cold",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_b"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14579,14 +15040,19 @@
               "sceneId": "ch15.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Xử lý kết quả nhánh C) DẪN CHUYỆN: Tiếng nhịp đập trầm hùng trong lồng ngực bạn như đang cộng hưởng mạnh mẽ với khe nứt không gian dẫn tới Thượng Cổ Ma Vực. Dường như ở phía bên kia cánh cổng tối thẫm ấy, nửa trái tim còn lại cũng đang lặng lẽ chờ đợi ngày đoàn tụ.",
+              "text": "DẪN CHUYỆN: Tiếng nhịp đập trầm hùng trong lồng ngực bạn như đang cộng hưởng mạnh mẽ với khe nứt không gian dẫn tới Thượng Cổ Ma Vực. Dường như ở phía bên kia cánh cổng tối thẫm ấy, nửa trái tim còn lại cũng đang lặng lẽ chờ đợi ngày đoàn tụ.",
               "bgId": "BG_QINGQIU_PEACH_FOREST_RUINED",
               "bgmId": "BGM_BITTERSWEET_FAREWELL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14605,7 +15071,12 @@
               "sfxId": null,
               "spriteExpression": "neutral",
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14624,7 +15095,12 @@
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "branchOf": {
+                  "choiceId": "ch15.s01.n026",
+                  "optionId": "ch15.s01.n026.c_c"
+                }
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
@@ -14887,14 +15363,16 @@
               "sceneId": "ch15.s01",
               "type": "narration",
               "speakerId": null,
-              "text": "(Kết thúc Chương 15 - Hết Hồi 1.)",
+              "text": "",
               "bgId": "BG_DIMENSIONAL_RIFT_ABYSS",
               "bgmId": "BGM_BITTERSWEET_FAREWELL",
               "cgId": null,
               "sfxId": null,
               "spriteExpression": null,
               "choices": [],
-              "conditions": null,
+              "conditions": {
+                "flag": "__W2_SKIP_PURE_STAGE_CUE__"
+              },
               "statDeltas": {},
               "relDeltas": {},
               "setFlags": {},
