@@ -216,7 +216,7 @@
         "light": "#F5F0E6",
         "deep": "#1A2E2B"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_ct_09",
@@ -247,7 +247,7 @@
         "light": "#F4F1EA",
         "deep": "#234E52"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_w2_016",
@@ -340,7 +340,7 @@
         "light": "#E8ECEF",
         "deep": "#2B4C4F"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_w2_019",
@@ -526,7 +526,7 @@
         "light": "#EAE6DF",
         "deep": "#1E4D5C"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_w2_021",
@@ -743,7 +743,7 @@
         "light": "#F2F4F7",
         "deep": "#0F1E36"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_s07",
@@ -1056,7 +1056,7 @@
         "light": "#D9E2EC",
         "deep": "#1B3B6F"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_s06",
@@ -1679,7 +1679,7 @@
         "light": "#EDE6D6",
         "deep": "#6B1D2F"
       },
-      "comicReady": false
+      "comicReady": true
     },
     {
       "storyId": "w2_w2_053",
